@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.0.7 – 26/11/2026 · Yomi-Applied Astrology
+### Đổi tên, logo, repo mới (Creat & Update)
+- Tên ứng dụng thêm tiền tố **Yomi-**: `Yomi-Applied Astrology` / `Yomi-Tử Vi Ứng Dụng` – 68 ngôn ngữ (`tools/i18n_v7`), nhãn launcher Android, tiêu đề cửa sổ, AppxManifest, Setup.exe, MSI, thông tin gỡ lỗi.
+- **Logo Yomi** (YomiHub-Project/Yomi-Logo): vẽ vector trong app (Android `MainActivity.Logo`, Windows `Icons.Logo`, không cấp phát khi vẽ); mipmap Android, `app_icon.ico` 8 cỡ 16–256 px (bản cũ: 1 cỡ 16 màu), ảnh appx, `assets/logo_*.png`, `logo.svg` sinh bằng `tools/make_icons_v7.py`.
+- **Repo chuyển sang `YomiHub-Project/Applied-Astrology-T-Vi-`**: kiểm tra cập nhật, báo lỗi, giấy phép, Trang chủ (`yomihub-project.github.io`), mục About. Tệp phát hành `Yomi-AppliedAstrology-0.0.7-*`; giữ package, thư mục cài, `AppliedAstrology.exe`, khóa lưu trữ → cài đè không mất dữ liệu; bản 0.0.6 vẫn tìm thấy bản mới (GitHub chuyển hướng repo cũ).
+- **Gỡ thẻ "Mạng & VPN"** (Cloudflare trace / IP / VPN) – không còn công cụ mạng; selftest 23 thành `23_no_network_tools`; trang Chính sách bỏ mục Cloudflare.
+- **README** viết lại theo mẫu *The-Documentation-Compendium – Standard*, có bảng tải v0.0.7.
+- **Sắp xếp thư mục**: script/bat cũ → `build_scripts/archive/`; `WORK_PROGRESS_*`, `AG_REPORT_*` → `reports/`; tệp nháp → `_scratch/` (gitignore). Trên máy: tệp rời của dự án trong `D:\yh` → `aa_archive/<bản>/`.
+### Sửa lỗi
+- **Windows: cửa sổ hẹp (< 720 px) bị cắt** phần phải của thanh tiêu đề, thanh tab, hộp thoại – bố cục theo kích thước thật (`LayoutSize`), cửa sổ hẹp chuyển sang thanh tab dưới.
+- **Âm lịch: ô chi tiết ngày ở chế độ 2 cột trên điện thoại** (màn hình lớn/DeX) – số dương và âm dính nhau ("2618"), nhãn âm lịch bị cắt (lỗi có từ 0.0.6) → nhóm Dương | Âm tự xuống dòng (Android `Ui.Flow`, Windows `Box.Dir.Wrap`).
+- **Setup.exe** dọn lối tắt "Applied Astrology" cũ khi nâng cấp, tạo lối tắt "Yomi-Applied Astrology"; gỡ cài xóa cả hai.
+- Câu hướng dẫn cấp quyền cài đặt / mã QR nhắc đúng tên mới (68 ngôn ngữ).
+- Gói Windows không còn chép thừa `app_icon.ico` (biểu tượng đã nhúng trong exe).
+### Kiểm thử
+- Tự kiểm thử **56 bước** (thêm `55_safe_area` – thanh trạng thái/điều hướng không che nội dung, cả cửa sổ Windows hẹp; `56_branding` – tên Yomi- 68/68 + repo mới; bước 24 kiểm ô chi tiết Âm lịch không bị cắt).
+- Lượt 1 (09:49–10:25): Note 9, Android 17, Android 6.0 – 56/56; Windows chế độ Win7, Setup.exe, MSI x64, appxbundle – 56/56; portable 55/56 (`46_perf_scroll` 68,2 ms, lần chạy đầu khi máy bận).
+- Lượt 2 – bản phát hành (10:29–11:09): Note 9, Android 17, Android 6.0 – **56/56**; Windows 6 gói 55/56 – chỉ `46_perf_scroll` 61–73 ms, bản 0.0.6 đối chứng cùng lúc 60,0 ms (cũng không đạt).
+- Chạy lại Windows (11:12–11:29): Win7 56/56 (59,0 ms); portable/Setup/MSI/appx 55/56; 0.0.6 đối chứng 64,4 ms. Kết luận: không hồi quy, ngưỡng giữ nguyên.
+- Galaxy Note 9 khung giật (gfxinfo, cùng lượt): lượt 1 6,69% ↔ 7,17%; lượt 2 7,42% ↔ 1,33%. Số liệu emulator dao động mạnh giữa các lần đo.
+
 ## 0.0.6 – 18/11/2026
 ### Sửa lỗi lag Windows (Creat & Update mục 4) – đo trên cùng máy, bản 0.0.5 ↔ 0.0.6
 - **Cuộn**: 94,6 ms/khung → **39,2 ms/khung** (bản portable, 120 thẻ kết quả, 60 khung).

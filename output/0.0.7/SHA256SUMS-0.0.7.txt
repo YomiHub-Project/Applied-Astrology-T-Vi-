@@ -1,0 +1,11 @@
+a711f1f1ecb3959318e4f30bbab193d337920c17231d4a45e15709d5443b0915 *Yomi-AppliedAstrology-0.0.7-arm64-v8a.apk
+045a53047cabaee16a5a2e5eff887cba805e6a2568480f5ef6ddb85e9caf2f59 *Yomi-AppliedAstrology-0.0.7-armeabi-v7a.apk
+2d208698cad1bf9672284d91571c0f74d5dafd93ad7fecef3b0d86f75a52fe73 *Yomi-AppliedAstrology-0.0.7-signing-certificate.cer
+a6801275e9fa4be7bfd8061329bc4a4e079cbab72ca9af9a6344cc534e1b500a *Yomi-AppliedAstrology-0.0.7-windows.appxbundle
+fa5766e204c963515546f1ec93c847b162511f7cdf188245501420c73c264a26 *Yomi-AppliedAstrology-0.0.7-windows-appx-install.bat
+6f03f2bd8276925e1ab5e2d7e483e63b0460c34178d9a0c07dbb607547527489 *Yomi-AppliedAstrology-0.0.7-windows-arm64.msi
+104f64f07e31a045ea0776dcaf900fe07876fb10aec0a8b233a8d519e6df1a86 *Yomi-AppliedAstrology-0.0.7-windows-portable.zip
+3bf9dea07ccec4ae05c3c793960ba8105c0a83ca2c657e3fd5f03d8da5331242 *Yomi-AppliedAstrology-0.0.7-windows-Setup.exe
+7da5ad2d172699b5ab03f6ed8d8dafd75705e6041b7414ffd526187e58f99241 *Yomi-AppliedAstrology-0.0.7-windows-x64.msi
+d9ce2e408a6ce3ddf8d080164291ad013686cfc47bd9992d23297f2475128fce *Yomi-AppliedAstrology-0.0.7-windows-x86.msi
+c98ded5d21b9065d2c9dd152ab631c522cf9845c7aedb4a35883a89e50f74acb *Yomi-AppliedAstrology-0.0.7-x86_64.apk

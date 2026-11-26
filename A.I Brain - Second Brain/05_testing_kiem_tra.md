@@ -69,3 +69,10 @@
 - `test_reports/<ver>/all_results.json` có BOM UTF-8, nên đọc bằng `encoding='utf-8-sig'`.
 - Log: `grep -aE "SELFTEST|    FAIL [0-9]|\[ERR\]|gfx 0|upgrade test"` trên `build_logs/build_<ver>_*.log`.
 - Kết quả 0.0.6 cuối: **54/54** trên Note 9, Android 17, Android 6.0, Windows portable/win7/Setup/MSI/appx; no-browser 1/1.
+
+## Bổ sung v0.0.7 – selftest 56 bước
+- `23_no_network_tools` (thay `23_network_check`): thẻ "Mạng & VPN" (`sNet`, `netOut`) phải **không** còn.
+- `24_calendar_view`: thêm kiểm tra nhóm Dương | Âm (`calBig`) nằm trọn trong ô chi tiết, cột chữ ≥ 24 dp (Android) / > 0 (Windows).
+- `55_safe_area`: Android – thanh tiêu đề + thanh tab nằm trong `getWindowVisibleDisplayFrame` (không bị thanh trạng thái/điều hướng/tai thỏ che); Windows – thanh tiêu đề/thanh tab/vùng cuộn trong cửa sổ, không chồng nhau, ở cỡ thường **và** cửa sổ hẹp (`MinimumSize + 40`), hộp thoại vừa khung.
+- `56_branding`: `app_name` bắt đầu bằng `Yomi-` ở 68/68 ngôn ngữ, nhãn launcher / tiêu đề cửa sổ có `Yomi-`, `API_LATEST`/`REPO_URL` trỏ `YomiHub-Project`.
+- Kiểm thử Windows thêm `windows_setup_shortcuts`: sau khi cài đè 0.0.6 → bản mới phải có lối tắt "Yomi-Applied Astrology", lối tắt "Applied Astrology" cũ đã bị dọn, ARP `DisplayName` bắt đầu bằng `Yomi-`.

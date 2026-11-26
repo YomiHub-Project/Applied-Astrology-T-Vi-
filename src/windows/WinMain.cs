@@ -35,7 +35,7 @@ namespace AppliedAstrology
 
         public MainForm()
         {
-            Text = "Applied Astrology " + Program.Version + " – Tử Vi Ứng Dụng";
+            Text = "Yomi-Applied Astrology " + Program.Version + " – Yomi-Tử Vi Ứng Dụng";
             try { Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch { }
             using (var g = CreateGraphics()) Dpi = Math.Max(1f, g.DpiX / 96f);
             Width = (int)(1280 * Dpi); Height = (int)(860 * Dpi); MinimumSize = new Size((int)(420 * Dpi), (int)(520 * Dpi)); StartPosition = FormStartPosition.CenterScreen;
@@ -122,6 +122,9 @@ namespace AppliedAstrology
         }
         /// <summary>v0.0.6: kích thước nền dùng chung cho form và bố cục (0.0.5 dùng 2 kích thước khác nhau → có thể co giãn lại ảnh nền liên tục)</summary>
         internal Size GlassSize { get { return new Size(Math.Max(D(720), ClientSize.Width), Math.Max(D(520), ClientSize.Height)); } }
+        /// <summary>v0.0.7: kích thước thật để bố cục (0.0.6 bố cục theo GlassSize ≥ 720 px nên cửa sổ hẹp (tối thiểu 420 px) bị cắt mất phần phải của
+        /// thanh tiêu đề / thanh tab / hộp thoại, và chế độ thanh tab dưới không bao giờ bật). Thu nhỏ (ClientSize = 0) thì dùng GlassSize.</summary>
+        internal Size LayoutSize { get { var c = ClientSize; return c.Width > 0 && c.Height > 0 ? c : GlassSize; } }
         protected override void OnPaintBackground(PaintEventArgs e)
         {
             G.Ensure(GlassSize);
@@ -137,7 +140,7 @@ namespace AppliedAstrology
         internal void DoLayout()
         {
             if (Header == null) return;
-            var gs = GlassSize; int cw = gs.Width, ch = gs.Height;
+            var gs = GlassSize; var ls = LayoutSize; int cw = ls.Width, ch = ls.Height;   // v0.0.7: bố cục theo cửa sổ thật, nền kính vẫn theo GlassSize
             G.Ensure(gs);
             Wide = cw >= D(720) || IsDesktop;
             int m = G.On ? D(8) : 0, w = cw - m * 2, hh = Header.PrefHeight(w), nh = D(Wide ? 52 : 58);
@@ -299,7 +302,7 @@ namespace AppliedAstrology
         {
             Close();
             // v0.0.5: chụp nhanh bằng BitBlt màn hình (DrawToBitmap toàn cửa sổ mất hàng trăm ms khi có nhiều điều khiển)
-            int cw = Math.Max(f.D(720), f.ClientSize.Width), ch = Math.Max(f.D(520), f.ClientSize.Height);
+            var ls = f.LayoutSize; int cw = ls.Width, ch = ls.Height;   // v0.0.7: hộp thoại vừa cửa sổ hẹp
             try
             {
                 shot = new Bitmap(cw, ch, PixelFormat.Format32bppPArgb); bool ok = false;

@@ -385,11 +385,16 @@ public final class Screens {
     String hours(List<Cal.Hour> l) { StringBuilder b = new StringBuilder(); for (Cal.Hour h : l) { if (b.length() > 0) b.append("   "); b.append(h.name).append(" (").append(h.range).append(')'); } return b.toString(); }
     Cal.DayInfo calDetail(LinearLayout box) {
         Cal.DayInfo inf = Cal.dayInfo(calD, calM, calY); Lunar.LDate lu = inf.lunar;
-        LinearLayout big = ui.row();
-        big.addView(ui.text(String.valueOf(calD), 38, th().gold2, true)); LinearLayout l1 = ui.col(); l1.setPadding(ui.dp(10), 0, 0, 0);
-        l1.addView(ui.body(wdFull(inf.weekday))); l1.addView(ui.body(pad(calD) + "/" + pad(calM) + "/" + calY)); big.addView(l1, Ui.weight(1));
-        LinearLayout l2 = ui.col(); l2.setGravity(Gravity.END); l2.addView(ui.text(String.valueOf(lu.day), 38, th().gold2, true)); big.addView(l2);
-        LinearLayout l3 = ui.col(); l3.setPadding(ui.dp(8), 0, 0, 0); l3.addView(ui.body(t("lunar_date"))); l3.addView(ui.body(lu.day + "/" + lu.month + (lu.leap ? " " + t("cal_leap") : "") + "/" + lu.year)); big.addView(l3);
+        // v0.0.7: 2 nhóm Dương | Âm trong Ui.Flow (tự xuống dòng). 0.0.6 xếp cứng 4 khối trên 1 hàng: khi ô chi tiết hẹp (2 cột trên điện thoại /
+        // chế độ màn hình lớn) khối thứ/ngày bị ép về 0 → hai số dính nhau ("2618") và nhãn âm lịch bị cắt ở mép phải.
+        Ui.Flow big = new Ui.Flow(a, ui.dp(18)); big.setTag("calBig");
+        LinearLayout sol = ui.row(); sol.setGravity(Gravity.CENTER_VERTICAL);
+        sol.addView(ui.text(String.valueOf(calD), 38, th().gold2, true)); LinearLayout l1 = ui.col(); l1.setPadding(ui.dp(10), 0, 0, 0);
+        l1.addView(ui.body(wdFull(inf.weekday))); l1.addView(ui.body(pad(calD) + "/" + pad(calM) + "/" + calY)); sol.addView(l1);
+        LinearLayout lun = ui.row(); lun.setGravity(Gravity.CENTER_VERTICAL);
+        lun.addView(ui.text(String.valueOf(lu.day), 38, th().gold2, true));
+        LinearLayout l3 = ui.col(); l3.setPadding(ui.dp(10), 0, 0, 0); l3.addView(ui.body(t("lunar_date"))); l3.addView(ui.body(lu.day + "/" + lu.month + (lu.leap ? " " + t("cal_leap") : "") + "/" + lu.year)); lun.addView(l3);
+        big.addView(sol); big.addView(lun);
         box.addView(big, Ui.fill());
         box.addView(kv(t("day_cc"), inf.dayCC + "  (" + inf.napAmDay + ")"));
         box.addView(kv(t("month_cc"), inf.monthCC + (inf.monthLeap ? " (" + t("cal_leap") + ")" : "")));
@@ -676,10 +681,7 @@ public final class Screens {
         final String[] leaps = {"same", "next"};
         f = setting(p, t("s_leap"), null);
         f.addView(tag(ui.spinner(Arrays.asList(t("s_leap_same"), t("s_leap_next")), idxOf(leaps, a.s("leap")), new Ui.OnPick() { public void pick(int pos) { setS("leap", leaps[pos]); if (chart != null) { form.leapMode = leaps[pos]; try { chart = Engine.build(form); } catch (Exception ignored) { } } } }), "sLeap"), Ui.fill());
-        f = setting(p, t("s_network"), t("s_network_d"));
-        final TextView netOut = ui.body(""); netOut.setTag("netOut");
-        f.addView(tag(ui.button(t("s_check"), false, new View.OnClickListener() { public void onClick(View v) { checkNetwork(netOut); } }), "sNet"));
-        f.addView(netOut);
+        // v0.0.7: đã gỡ thẻ "Mạng" (kiểm tra Cloudflare trace / IP / VPN) theo yêu cầu bỏ hết cài đặt công cụ mạng
         f = setting(p, t("s_backup"), null);
         Ui.Flow bb = ui.flow();
         bb.addView(tag(ui.button(t("s_export"), false, new View.OnClickListener() { public void onClick(View v) { exportBackup(); } }), "sExport"));
@@ -721,20 +723,6 @@ public final class Screens {
     }
     void resetGlass() { Map<String, Object> d = MainActivity.defaults(); for (String k : d.keySet()) if (k.startsWith("lg")) a.S.put(k, d.get(k)); a.save(); a.applySettings(); a.toast(t("lg_reset")); }
     void setLang(String code) { setS("lang", code); a.i18n.setLang(code); a.applySettings(); }
-    void checkNetwork(final TextView out) {
-        out.setText(t("net_checking"));
-        new Thread(new Runnable() { public void run() {
-            final Host.Resp r = a.host.httpGet("https://www.cloudflare.com/cdn-cgi/trace", 8000);
-            a.runOnUiThread(new Runnable() { public void run() {
-                if (!r.ok) { out.setText(t("net_fail")); out.setTextColor(th().bad); a.host.log("net fail " + r.status); return; }
-                Map<String, String> kv = new java.util.HashMap<String, String>();
-                for (String l : r.body.split("\n")) { int i = l.indexOf('='); if (i > 0) kv.put(l.substring(0, i), l.substring(i + 1)); }
-                boolean warp = kv.get("warp") != null && !"off".equals(kv.get("warp"));
-                out.setText(t("net_ok") + " · " + t("net_latency") + ": " + r.ms + " ms\n" + t("net_ip") + ": " + kv.get("ip") + " · " + t("net_loc") + ": " + kv.get("loc") + (kv.get("colo") != null ? " · PoP " + kv.get("colo") : "") + " · " + (warp ? t("net_vpn_on") : t("net_vpn_off")));
-                out.setTextColor(th().good); a.host.log("net " + r.ms + "ms ip=" + kv.get("ip") + " warp=" + kv.get("warp"));
-            } });
-        } }).start();
-    }
     Map<String, Object> exportBackup() {
         Map<String, Object> d = Json.map("app", "Applied Astrology", "version", Host.VERSION, "date", new java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss", java.util.Locale.US).format(new Date()), "settings", a.S,
             "saved", a.host.list("aa.saved"), "bookmarks", a.host.list("aa.bookmarks"), "recent", a.host.list("aa.recent"));
@@ -774,7 +762,7 @@ public final class Screens {
         LinearLayout p = page();
         Frame hd = card(p); hd.setTag("aboutHead");
         LinearLayout hr = ui.row(); MainActivity.Logo lg = new MainActivity.Logo(a); hr.addView(lg, ui.margins(Ui.lp(ui.dp(64), ui.dp(64)), 0, 0, 12, 0));
-        LinearLayout ht = ui.col(); ht.addView(ui.text(t("app_name"), 19, th().gold2, true)); ht.addView(ui.hint("Applied Astrology · " + t("s_version") + " " + Host.VERSION + " (" + Host.BUILD_DATE + ") · native")); ht.addView(ui.hint(t("s_about_d")));
+        LinearLayout ht = ui.col(); ht.addView(ui.text(t("app_name"), 19, th().gold2, true)); ht.addView(ui.hint("Yomi-Applied Astrology · " + t("s_version") + " " + Host.VERSION + " (" + Host.BUILD_DATE + ") · native")); ht.addView(ui.hint(t("s_about_d")));
         hr.addView(ht, Ui.weight(1)); hd.addView(hr, Ui.fill());
         hd.addView(tag(ui.small("← " + t("tab_settings"), new View.OnClickListener() { public void onClick(View v) { a.show("settings"); } }), "aboutBack"), ui.margins(Ui.wrap(), 0, 8, 0, 0));
         // cập nhật

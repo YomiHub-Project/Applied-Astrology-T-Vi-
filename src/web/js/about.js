@@ -6,7 +6,7 @@
 (function (root) {
   'use strict';
   var H = root.AAHost;
-  var OWNER = 'kiritokmn1403', REPO = 'Applied-Astrology-T-Vi-';
+  var OWNER = 'YomiHub-Project', REPO = 'Applied-Astrology-T-Vi-';
   var REPO_URL = 'https://github.com/' + OWNER + '/' + REPO;
   var RELEASES_URL = REPO_URL + '/releases';
   var API_LATEST = 'https://api.github.com/repos/' + OWNER + '/' + REPO + '/releases/latest';

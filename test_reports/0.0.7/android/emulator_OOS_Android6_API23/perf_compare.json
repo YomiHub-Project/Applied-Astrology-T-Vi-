@@ -1,0 +1,23 @@
+﻿{
+    "device":  "emulator_OOS_Android6_API23",
+    "prev":  {
+                 "what":  "0.0.6",
+                 "frames":  623,
+                 "janky":  1,
+                 "jankyPct":  0.16,
+                 "p50":  null,
+                 "p90":  10,
+                 "p95":  10,
+                 "p99":  12
+             },
+    "new":  {
+                "what":  "0.0.7",
+                "frames":  635,
+                "janky":  49,
+                "jankyPct":  7.72,
+                "p50":  null,
+                "p90":  11,
+                "p95":  19,
+                "p99":  21
+            }
+}

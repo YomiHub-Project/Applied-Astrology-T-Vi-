@@ -1,6 +1,6 @@
 # 10 – Cấu trúc thư mục dự án
 
-## 1. Thư mục dự án (repo GitHub `kiritokmn1403/Applied-Astrology-T-Vi-`)
+## 1. Thư mục dự án (repo GitHub `YomiHub-Project/Applied-Astrology-T-Vi-`, trước 0.0.7: `kiritokmn1403/…`)
 `D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\`
 
 ```
@@ -21,11 +21,11 @@
 │  ├─ legacy_0.0.3/                mã Windows WebView2 cũ (tham khảo)
 │  ├─ webx/                        (trống)
 │  └─ shared/                      SINH LÚC BUILD (gitignore): data/lib, data/lang, langs.json, changelog.json
-├─ tools/                          build_native_data.js, zip_recompress.js, zopfli_vendor/, i18n_v3…v6/, i18n_src/,
-│                                  changelog_v4…v6.json, swf_extract/, tests/ (+ tests/native/ bộ đối chiếu)
+├─ tools/                          build_native_data.js, zip_recompress.js, zopfli_vendor/, i18n_v3…v7/, i18n_src/, make_icons_v7.py,
+│                                  changelog_v4…v7.json, swf_extract/, tests/ (+ tests/native/ bộ đối chiếu)
 ├─ translations/                   (0.0.6, Antigravity) glossary.json, PROGRESS.md, lib/<mã>/NN.json – chưa đóng gói
 ├─ docs/                           GitHub Pages: index.html (Trang chủ + #download), privacy.html; RELEASE_NOTES_<ver>.md
-├─ assets/                         logo.svg, logo_*.png, app_icon.ico
+├─ assets/                         (0.0.7) yomi_logo_source.png (logo Yomi gốc), logo.svg (vector), logo_*.png, app_icon.ico (8 cỡ)
 ├─ output/<ver>/                   tệp cài đặt + SHA256SUMS (0.0.1 … 0.0.6) – được commit
 ├─ test_reports/<ver>/             TEST_REPORT.md, all_results.json, perf_compare*.json, native_crosscheck.txt,
 │                                  android/<thiết bị>/selftest/*.png, windows/<gói>/*.png, *.mp4 (mp4 không commit)
@@ -33,16 +33,16 @@
 ├─ build_logs/                     build_<ver>_<ngày>_<giờ>.log, status.json (gitignore)
 ├─ screenshots/                    ảnh minh họa cũ cho README
 ├─ .github/workflows/scala.yml     do Kiệt thêm trên github.com (16/11/2026)
-├─ android/ , windows/             (trống, lịch sử)
-├─ build_release_0.0.2 … 0.0.6.ps1 script build/test/phát hành từng bản
-├─ BUILD_ONLY_/BUILD_TEST_/BUILD_/PUBLISH_v<ver>.bat
+├─ build_release_<ver>.ps1 + BUILD_ONLY_/BUILD_TEST_/BUILD_/PUBLISH_v<ver>.bat   CHỈ bản hiện tại (0.0.7)
+├─ build_scripts/archive/          (0.0.7) script + .bat của 0.0.2 → 0.0.6
+├─ reports/work_progress/          (0.0.7) WORK_PROGRESS_v0.0.4 … v0.0.7.md
+├─ reports/antigravity/            (0.0.7) AG_REPORT_v<ver>.md của các bản đã xong (bản đang làm để ở gốc tới khi xong)
 ├─ README.md, CHANGELOG.md, LICENSE (GPL-3.0)
-├─ TECHNICAL_UPDATE_NOTES.md       nhật ký kỹ thuật mọi bản (0.0.1 → 0.0.6)
-├─ WORK_PROGRESS_v0.0.4/5/6.md     tiến độ theo thời gian từng bản
-├─ AG_REPORT_v0.0.6.md             báo cáo của Google Antigravity
-└─ _note9_*, _check_ie11.bat       tệp phụ trợ thủ công từ 0.0.2–0.0.3
+├─ TECHNICAL_UPDATE_NOTES.md       nhật ký kỹ thuật mọi bản (0.0.1 → 0.0.7)
+├─ AG_REPORT_v<ver>.md, AG_DRAFT_*.md   báo cáo/nháp của Antigravity cho bản đang làm (AG_DRAFT_* gitignore)
+└─ _scratch/                       (gitignore) tệp phụ trợ thủ công cũ (_note9_*, _check_ie11.bat) + 2 thư mục trống cũ
 ```
-- `.gitignore`: `build_logs/`, `*.jks`, `*.pfx`, `*.idsig`, `*.mp4`, `src/shared/`, `__pycache__/`, `src/web/qa_selftest.html`.
+- `.gitignore`: `build_logs/`, `*.jks`, `*.pfx`, `*.idsig`, `*.mp4`, `src/shared/`, `__pycache__/`, `src/web/qa_selftest.html`, `_scratch/`, `AG_DRAFT_*.md`.
 
 ## 2. Thư mục build & công cụ (`D:\yh` = junction tới `D:\A.I Project\yh`)
 ```
@@ -52,8 +52,10 @@ D:\yh\
 ├─ aa002_keys\           KHÓA KÝ (jks, pfx, mật khẩu) – không bao giờ commit/in ra
 ├─ aa006_refs\           repo tham chiếu clone nông (liquid-glass, LunarCalendar, aniyomi, mangayomi, Nekoyomi…)
 ├─ tools\                android-sdk, jdk, wix314, nuget, ffmpeg-9.0.2…, git, scrcpy, flutter, mingw64, cargo, rustup
-├─ aa006_progress.sh     ghi tiến độ vào WORK_PROGRESS_v0.0.6.md
-├─ aa00N_src_/sync_/docs_<timestamp>.tgz   gói đồng bộ giữa cloud và máy (có thể dọn khi cần)
+├─ aa007\                build 0.0.7 (+ shots_note9\ ảnh chọn gửi Kiệt)
+├─ aa007_progress.sh     ghi tiến độ vào reports/work_progress/WORK_PROGRESS_v0.0.7.md
+├─ aa_archive\<bản>\     (0.0.7) gói đồng bộ tgz + tệp phụ của từng bản; brain\ bản sao A.I Brain
+├─ (D:\yh dùng chung với dự án YomiHub – chỉ đụng tệp tiền tố aa)
 └─ avd\, build*\, emu*.log, *.zip …        phụ trợ/lịch sử
 ```
 

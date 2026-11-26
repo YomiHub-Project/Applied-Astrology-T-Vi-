@@ -45,8 +45,8 @@ import java.util.Map;
  */
 public final class Host implements Library.Source {
     public static final String TAG = "AppliedAstrology";
-    public static final String VERSION = "0.0.6";
-    public static final String BUILD_DATE = "2026-11-18";
+    public static final String VERSION = "0.0.7";
+    public static final String BUILD_DATE = "2026-11-26";
     final Activity act; final SharedPreferences prefs;
     public Host(Activity a) { act = a; prefs = a.getSharedPreferences("aa_store", Context.MODE_PRIVATE); }
 
@@ -103,7 +103,7 @@ public final class Host implements Library.Source {
     public void writeCrash(String where, Throwable ex) {
         try {
             StringWriter sw = new StringWriter(); ex.printStackTrace(new PrintWriter(sw));
-            String head = "Applied Astrology " + VERSION + " (native)\nAndroid " + Build.VERSION.RELEASE + " (API " + Build.VERSION.SDK_INT + ")\nDevice: " + Build.MANUFACTURER + " " + Build.MODEL +
+            String head = "Yomi-Applied Astrology " + VERSION + " (native)\nAndroid " + Build.VERSION.RELEASE + " (API " + Build.VERSION.SDK_INT + ")\nDevice: " + Build.MANUFACTURER + " " + Build.MODEL +
                 "\nABI: " + NativeCore.abi() + "\nWhere: " + where + "\nTime: " + new Date() + "\n\n";
             FileOutputStream fo = new FileOutputStream(new File(crashDir(), "crash_" + new SimpleDateFormat("yyyyMMdd_HHmmss_SSS", Locale.US).format(new Date()) + ".txt"));
             fo.write((head + sw).getBytes("UTF-8")); fo.close();

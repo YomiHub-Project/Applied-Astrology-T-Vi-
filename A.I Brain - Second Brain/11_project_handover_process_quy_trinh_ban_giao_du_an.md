@@ -36,7 +36,7 @@ Mục tiêu: người nhận **không phải hỏi lại** mà vẫn biết đã
   - Kết quả từng lượt kiểm thử, so sánh với bản trước.
   - Giới hạn / việc tiếp theo, phát hành, bảng SHA-256, **ngày giờ**.
 - [ ] `CHANGELOG.md`, `docs/RELEASE_NOTES_<ver>.md`, `tools/changelog_v<N>.json` (mục "Có gì mới" trong app).
-- [ ] `WORK_PROGRESS_v<ver>.md` có mục **"HOÀN THÀNH"** (kết quả cuối, việc còn lại); dừng ghi 5 phút/lần.
+- [ ] `reports/work_progress/WORK_PROGRESS_v<ver>.md` có mục **"HOÀN THÀNH"** (kết quả cuối, việc còn lại); dừng ghi 5 phút/lần.
 - [ ] A.I Brain:
   - Bài học mới vào đúng tệp (04/05/07/08/09).
   - Cập nhật trạng thái trong `00`.
@@ -52,7 +52,7 @@ Mục tiêu: người nhận **không phải hỏi lại** mà vẫn biết đã
 - Ảnh chụp: vài ảnh tiêu biểu đã xem trước. Video: đã nằm trong Release.
 
 ## 2. Bàn giao khi dừng giữa chừng
-Ghi ngay vào cuối `WORK_PROGRESS_v<ver>.md` một mục **"TRẠNG THÁI KHI TẠM DỪNG (<ngày giờ>)"** (mẫu có ở `WORK_PROGRESS_v0.0.5.md`):
+Ghi ngay vào cuối `reports/work_progress/WORK_PROGRESS_v<ver>.md` một mục **"TRẠNG THÁI KHI TẠM DỪNG (<ngày giờ>)"** (mẫu có ở `WORK_PROGRESS_v0.0.5.md`):
 - **Đã xong trong mã nguồn** (đã đồng bộ lên máy hay chưa).
 - **Đang chạy:**
   - Tệp `.bat` nào, bắt đầu lúc mấy giờ, log nào (`build_logs/build_<ver>_<giờ>.log`).
@@ -74,3 +74,8 @@ Thêm một dòng vào `12_session log`. **Không** để thay đổi chỉ nằ
 ## 4. Những thứ KHÔNG bàn giao qua tài liệu
 - Khóa ký, mật khẩu, token GitHub, email: chỉ nằm ở `D:\yh\aa002_keys` và Git Credential Manager của máy. Không chép vào tài liệu, chat hay commit.
 - Quyền điều khiển máy, quyền xóa tệp: mỗi phiên tự xin lại.
+
+## 5. Bổ sung v0.0.7
+- Khi xong bản: chuyển `AG_REPORT_v<ver>.md` vào `reports/antigravity/`, xoá/để `_scratch/` các `AG_DRAFT_*`.
+- Xem ảnh selftest (ít nhất 1 Android + 1 Windows) trước khi báo "xong" – lỗi bố cục không làm FAIL bước nào (bài học ô Âm lịch 0.0.7).
+- Báo Kiệt rõ những gì **có từ bản trước** nhưng mới phát hiện (ví dụ 0.0.7: cửa sổ Windows hẹp bị cắt, ô Âm lịch 2 cột).

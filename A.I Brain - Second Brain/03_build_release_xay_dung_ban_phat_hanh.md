@@ -2,7 +2,7 @@
 
 ## 1. Đường dẫn
 - **Thư mục dự án:** `D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)`
-- **Thư mục build ASCII:** `D:\yh\aa00N` (0.0.6: `D:\yh\aa006`).
+- **Thư mục build ASCII:** `D:\yh\aa00N` (0.0.6: `D:\yh\aa006`, 0.0.7: `D:\yh\aa007`).
   - `D:\yh` là junction tới `D:\A.I Project\yh`.
   - adb, apksigner và NDK lỗi với đường dẫn có dấu tiếng Việt, nên mọi bước build chạy trong `D:\yh`.
   - `D:\yh\aa006\stage\` bị xóa và tạo lại ở mỗi lần build (bước 01).
@@ -76,3 +76,14 @@
 | 0.0.4 | 16/11/2026 | **Native hoàn toàn**, Liquid Glass, 44 bước | 4001–4003 |
 | 0.0.5 | 17/11/2026 | Sửa lag (kính bất đồng bộ), công tắc kính, lỗi "mùng 0", zopfli, 52 bước | 5001–5003 |
 | 0.0.6 | 18/11/2026 | Sửa lag Windows, phân trang, Android 6, Trang chủ + Chính sách, 54 bước | 6001–6003 |
+
+## 7. Thay đổi từ v0.0.7
+- **Repo:** `YomiHub-Project/Applied-Astrology-T-Vi-` (chuyển từ `kiritokmn1403/…`; GitHub chuyển hướng 301 link cũ). Script đặt `$Owner = "YomiHub-Project"`, bước 30 tự `git remote set-url origin` sang repo mới. Pages: `https://yomihub-project.github.io/Applied-Astrology-T-Vi-/`.
+- **Tên tệp đầu ra:** `$Pre = "Yomi-AppliedAstrology"` → `Yomi-AppliedAstrology-<ver>-*`. Tệp **bản trước** (để kiểm thử nâng cấp) dùng `$PrevPre` (0.0.6 trở về trước: `AppliedAstrology`). Bản 0.0.8 phải đặt `$PrevPre = "Yomi-AppliedAstrology"`.
+- **Giữ nguyên để nâng cấp tại chỗ:** package `com.appliedastrology.tuvi`, AppX `Identity Name` + Publisher `CN=Applied Astrology`, MSI `UpgradeCode`, thư mục cài `%LOCALAPPDATA%\Programs\Applied Astrology`, tên `AppliedAstrology.exe`, khóa ARP `AppliedAstrology`, khóa lưu trữ. Chỉ đổi **tên hiển thị**.
+- **Script bản cũ** nằm ở `build_scripts/archive/`; bản hiện tại phải ở thư mục gốc (script lấy `$Repo` theo vị trí của chính nó).
+- Bước 30: `git add … reports build_scripts …` + `git add -u .` (ghi nhận tệp đã chuyển chỗ).
+- Bước 21 chờ 30 s trước khi đo Windows (lượt 1 của 0.0.7: lần đo đầu ngay sau khi tắt emulator chậm gần gấp đôi).
+- `app_icon.ico` chỉ nhúng vào exe (`/win32icon`) và MSI (`<Icon>` lấy từ `$Stage\assets`), **không** chép vào layout.
+- Biểu tượng: chạy `python3 tools/make_icons_v7.py` khi đổi logo (nguồn `assets/yomi_logo_source.png`).
+- Bảng phiên bản: | 0.0.7 | 26/11/2026 | Yomi-, logo Yomi, repo YomiHub-Project, gỡ thẻ Mạng, sửa bố cục Windows hẹp + ô Âm lịch, 56 bước | 7001–7003 |

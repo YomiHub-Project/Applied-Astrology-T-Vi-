@@ -45,3 +45,10 @@
 - Kiệt có thể ngắt giữa chừng (Request interrupted) để thêm yêu cầu. Đọc yêu cầu mới, làm tiếp từ chỗ dừng, **không** chạy lại thao tác đã có tác dụng phụ (build, push).
 - Câu trả lời giữa chừng ngắn gọn, có số liệu. Gửi ảnh và tệp bằng `SendUserFile` (xem ảnh trước khi gửi).
 - Kết thúc phiên: bảng kết quả, link Release/Trang chủ, việc chưa làm (đầy đủ ở `11`); thêm 1 mục vào `12_session log`.
+
+## 8. Bổ sung v0.0.7
+- Thư mục chia sẻ trong phiên 0.0.7 khác 0.0.6: `$HOME/mnt/Applied Astrology (Tử Vi)/Applied Astrology (Tử Vi)` mới là thư mục dự án (mount là thư mục cha). Luôn `ls $HOME/mnt` và tìm `TECHNICAL_UPDATE_NOTES.md` lớn để xác định đúng.
+- `D:\yh` **dùng chung với dự án khác** (YomiHub: `ov1xx`, `qa0xx`, `symbols_*`, `yomihub-release.jks`…). Chỉ đụng tệp tiền tố `aa`. Tệp rời của dự án gom ở `D:\yh\aa_archive\<bản>\`.
+- Sau `computer_release_lock`, quyền clipboard có thể bị thu lại → gõ thẳng (`computer_type`) vào Antigravity. Khi gõ đường dẫn Windows, `\\` có thể mất một dấu → dùng `/`.
+- Nhả khóa màn hình (`computer_release_lock`) trong lúc BUILD_TEST chạy để cửa sổ app/emulator hiển thị bình thường (selftest Windows chụp ảnh từ màn hình).
+- Tiến độ 0.0.7: `bash $HOME/mnt/yh/aa007_progress.sh "<ghi chú>"` → `reports/work_progress/WORK_PROGRESS_v0.0.7.md`.

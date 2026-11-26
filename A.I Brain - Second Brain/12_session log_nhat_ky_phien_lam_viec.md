@@ -13,6 +13,17 @@ Chi tiết theo phút nằm trong `WORK_PROGRESS_v<ver>.md`; chi tiết kỹ thu
 
 ---
 
+## 26/11/2026 09:11–~11:50 · Claude (+ Google Antigravity qua /swarm) · v0.0.7 · Yomi-, logo Yomi, repo YomiHub-Project, gỡ công cụ mạng
+- Đã làm:
+  - Đọc A.I Brain + 2 tệp Excel; tóm tắt yêu cầu, Kiệt xác nhận + bổ sung (repo mới, chia việc Antigravity, bỏ công cụ mạng, dịch làm dần).
+  - Mã (script biến đổi có assert): tên Yomi- 68 ngôn ngữ, logo Yomi vector Java/C# + bộ biểu tượng (`tools/make_icons_v7.py`), repo YomiHub-Project, gỡ thẻ Mạng & VPN, sửa Windows cửa sổ hẹp bị cắt (`LayoutSize`), sửa ô chi tiết Âm lịch 2 cột (Flow/Wrap), Setup.exe tên hiển thị + dọn lối tắt cũ, selftest 56 bước.
+  - Script `build_release_0.0.7.ps1` (`$Pre/$PrevPre`, remote mới, `-ReportTag`), sắp xếp thư mục repo + `D:\yh\aa_archive`.
+  - BUILD_ONLY 1 lần, BUILD_TEST 2 lượt, chạy lại riêng Windows 1 lần; README theo mẫu Standard, CHANGELOG, RELEASE_NOTES, TECHNICAL_UPDATE_NOTES.
+- Antigravity: kiểm tra môi trường + repo mới (xác nhận repo được chuyển, có quyền push), tải logo, Trang chủ/Chính sách (Claude sửa 3 lỗi), nháp README; dịch thư viện chờ tín hiệu `D:/yh/aa007/AG_RESUME.txt` (hạn mức thấp).
+- Kết quả: Android 3 cấu hình 56/56; Windows 55/56 (chỉ `46_perf_scroll` khi máy chậm, 0.0.6 cùng lúc cũng không đạt). SHA-256 11/11.
+- Phát hành: xem `TECHNICAL_UPDATE_NOTES.md` §7 phần v0.0.7.
+- Bài học đã ghi vào: 03 §7, 04 §8, 05, 07 §B2, 08 §8, 09 §7, 10, 11 §5.
+
 ## 18/11/2026 21:21–21:50 · Claude · A.I Brain · Sắp xếp lại bộ nhớ dự án
 - Đã làm: viết lại A.I Brain theo danh mục Kiệt đặt:
   - 00 bắt buộc đọc, 01 kiến trúc, 02 quy trình, 03 phát hành, 04 bài học kỹ thuật, 05 kiểm tra, 06 công cụ.

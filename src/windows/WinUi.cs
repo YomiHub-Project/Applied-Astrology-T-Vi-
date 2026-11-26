@@ -512,15 +512,37 @@ namespace AppliedAstrology
             }
             g.Restore(st);
         }
+        // v0.0.7: logo Yomi-Applied Astrology (YomiHub-Project/Yomi-Logo) vẽ vector 0..100, cùng hình học với MainActivity.Logo (Java)
+        // và tools/make_icons_v7.py. Path/Brush dựng một lần (quy tắc 07 §A2: không cấp phát trong OnPaint).
+        static GraphicsPath logoBox, logoYin; static LinearGradientBrush logoGrad; static Pen logoBorder, logoRing;
+        const float L_DISK = 41.5f, L_RING = 39.0f, L_RING_W = 1.2f, L_YY_OUT = 27.4f, L_YY_IN = 25.1f, L_DOT_OFF = 12.4f, L_DOT_R = 4.0f, L_CORNER = 15f;
+        static void EnsureLogo()
+        {
+            if (logoBox != null) return;
+            var bx = new GraphicsPath(); float x = 0.3f, y = 0.3f, w = 99.4f, d = L_CORNER * 2;
+            bx.AddArc(x, y, d, d, 180, 90); bx.AddArc(x + w - d, y, d, d, 270, 90); bx.AddArc(x + w - d, y + w - d, d, d, 0, 90); bx.AddArc(x, y + w - d, d, d, 90, 90); bx.CloseFigure();
+            float r = L_YY_IN / 2f; var yy = new GraphicsPath();
+            yy.AddArc(50 - L_YY_IN, 50 - L_YY_IN, L_YY_IN * 2, L_YY_IN * 2, -90, -180);   // nửa trái: trên → dưới
+            yy.AddArc(50 - r, 50, L_YY_IN, L_YY_IN, 90, -180);                             // đầu dưới phồng sang phải
+            yy.AddArc(50 - r, 50 - L_YY_IN, L_YY_IN, L_YY_IN, 90, 180);                    // đầu trên lõm sang trái
+            yy.CloseFigure();
+            var gb = new LinearGradientBrush(new PointF(15, 85), new PointF(85, 15), Color.FromArgb(0x1A, 0x9B, 0xB0), Color.FromArgb(0x50, 0x38, 0xCC));
+            gb.InterpolationColors = new ColorBlend { Colors = new[] { Color.FromArgb(0x1A, 0x9B, 0xB0), Color.FromArgb(0x1F, 0x7B, 0xD6), Color.FromArgb(0x50, 0x38, 0xCC) }, Positions = new[] { 0f, .5f, 1f } };
+            gb.WrapMode = WrapMode.TileFlipXY;
+            logoBorder = new Pen(Color.FromArgb(0xD9, 0xD9, 0xDE), 0.6f); logoRing = new Pen(Color.White, L_RING_W);
+            logoYin = yy; logoGrad = gb; logoBox = bx;
+        }
         public static void Logo(Graphics g, RectangleF r)
         {
-            var st = g.Save(); g.SmoothingMode = SmoothingMode.AntiAlias; g.TranslateTransform(r.X, r.Y); g.ScaleTransform(r.Width / 100f, r.Height / 100f);
-            using (var p = new GraphicsPath()) { p.AddEllipse(2, 2, 96, 96); using (var b = new PathGradientBrush(p) { CenterColor = Color.FromArgb(0x3B, 0x2A, 0x6B), SurroundColors = new[] { Color.FromArgb(0x0A, 0x05, 0x18) } }) g.FillPath(b, p); }
-            using (var pen = new Pen(Color.FromArgb(0xF2, 0xB8, 0x4B), 2)) g.DrawEllipse(pen, 2, 2, 96, 96);
-            using (var b = new SolidBrush(Color.FromArgb(230, 0xF2, 0xB8, 0x4B))) g.FillPolygon(b, new[] { new PointF(50, 8), new PointF(56, 40), new PointF(88, 50), new PointF(56, 60), new PointF(50, 92), new PointF(44, 60), new PointF(12, 50), new PointF(44, 40) });
-            using (var b = new SolidBrush(Color.FromArgb(0x0A, 0x05, 0x18))) g.FillEllipse(b, 37, 37, 26, 26);
-            using (var pen = new Pen(Color.FromArgb(0xFF, 0xE7, 0xA3), 2)) g.DrawEllipse(pen, 37, 37, 26, 26);
-            using (var p = new GraphicsPath()) using (var b = new SolidBrush(Color.FromArgb(0xFF, 0xE7, 0xA3))) { p.AddArc(37, 37, 26, 26, -90, 180); p.AddArc(43.5f, 50, 13, 13, 90, 180); p.AddArc(43.5f, 37, 13, 13, 90, -180); p.CloseFigure(); g.FillPath(b, p); }
+            EnsureLogo();
+            var st = g.Save(); g.SmoothingMode = SmoothingMode.AntiAlias; g.TranslateTransform(r.X, r.Y); float s = Math.Min(r.Width, r.Height) / 100f; g.ScaleTransform(s, s);
+            g.FillPath(Brushes.White, logoBox); g.DrawPath(logoBorder, logoBox);
+            g.FillEllipse(logoGrad, 50 - L_DISK, 50 - L_DISK, L_DISK * 2, L_DISK * 2);
+            float rr = L_RING - L_RING_W / 2; g.DrawEllipse(logoRing, 50 - rr, 50 - rr, rr * 2, rr * 2);
+            g.FillEllipse(Brushes.White, 50 - L_YY_OUT, 50 - L_YY_OUT, L_YY_OUT * 2, L_YY_OUT * 2);
+            g.FillPath(logoGrad, logoYin);
+            g.FillEllipse(logoGrad, 50 - L_DOT_R, 50 - L_DOT_OFF - L_DOT_R, L_DOT_R * 2, L_DOT_R * 2);
+            g.FillEllipse(Brushes.White, 50 - L_DOT_R, 50 + L_DOT_OFF - L_DOT_R, L_DOT_R * 2, L_DOT_R * 2);
             g.Restore(st);
         }
     }

@@ -1,0 +1,78 @@
+﻿Applications Graphics Acceleration Info:
+Uptime: 126391 Realtime: 126391
+
+** Graphics info for pid 3732 [com.appliedastrology.tuvi] **
+
+Stats since: 114507593209ns
+Total frames rendered: 585
+Janky frames: 54 (9.23%)
+Janky frames (legacy): 496 (84.79%)
+50th percentile: 30ms
+90th percentile: 42ms
+95th percentile: 48ms
+99th percentile: 69ms
+Number Missed Vsync: 4
+Number High input latency: 1040
+Number Slow UI thread: 19
+Number Slow bitmap uploads: 2
+Number Slow issue draw commands: 54
+Number Frame deadline missed: 54
+Number Frame deadline missed (legacy): 53
+HISTOGRAM: 5ms=0 6ms=0 7ms=1 8ms=0 9ms=0 10ms=0 11ms=0 12ms=1 13ms=0 14ms=0 15ms=0 16ms=5 17ms=44 18ms=20 19ms=3 20ms=6 21ms=5 22ms=10 23ms=13 24ms=10 25ms=17 26ms=30 27ms=26 28ms=31 29ms=37 30ms=34 31ms=28 32ms=63 34ms=58 36ms=42 38ms=25 40ms=10 42ms=10 44ms=7 46ms=7 48ms=18 53ms=6 57ms=2 61ms=6 65ms=2 69ms=4 73ms=1 77ms=1 81ms=0 85ms=1 89ms=1 93ms=0 97ms=0 101ms=0 105ms=0 109ms=0 113ms=0 117ms=0 121ms=0 125ms=0 129ms=0 133ms=0 150ms=0 200ms=0 250ms=0 300ms=0 350ms=0 400ms=0 450ms=0 500ms=0 550ms=0 600ms=0 650ms=0 700ms=0 750ms=0 800ms=0 850ms=0 900ms=0 950ms=0 1000ms=0 1050ms=0 1100ms=0 1150ms=0 1200ms=0 1250ms=0 1300ms=0 1350ms=0 1400ms=0 1450ms=0 1500ms=0 1550ms=0 1600ms=0 1650ms=0 1700ms=0 1750ms=0 1800ms=0 1850ms=0 1900ms=0 1950ms=0 2000ms=0 2050ms=0 2100ms=0 2150ms=0 2200ms=0 2250ms=0 2300ms=0 2350ms=0 2400ms=0 2450ms=0 2500ms=0 2550ms=0 2600ms=0 2650ms=0 2700ms=0 2750ms=0 2800ms=0 2850ms=0 2900ms=0 2950ms=0 3000ms=0 3050ms=0 3100ms=0 3150ms=0 3200ms=0 3250ms=0 3300ms=0 3350ms=0 3400ms=0 3450ms=0 3500ms=0 3550ms=0 3600ms=0 3650ms=0 3700ms=0 3750ms=0 3800ms=0 3850ms=0 3900ms=0 3950ms=0 4000ms=0 4050ms=0 4100ms=0 4150ms=0 4200ms=0 4250ms=0 4300ms=0 4350ms=0 4400ms=0 4450ms=0 4500ms=0 4550ms=0 4600ms=0 4650ms=0 4700ms=0 4750ms=0 4800ms=0 4850ms=0 4900ms=0 4950ms=0
+50th gpu percentile: 19ms
+90th gpu percentile: 4950ms
+95th gpu percentile: 4950ms
+99th gpu percentile: 4950ms
+GPU HISTOGRAM: 1ms=0 2ms=0 3ms=0 4ms=3 5ms=3 6ms=5 7ms=3 8ms=3 9ms=6 10ms=13 11ms=14 12ms=26 13ms=32 14ms=40 15ms=25 16ms=32 17ms=38 18ms=35 19ms=50 20ms=39 21ms=32 22ms=41 23ms=26 24ms=19 25ms=32 4950ms=68
+
+Pipeline=Skia (OpenGL)
+Memory policy:
+  Max surface area: 2592000
+  Max resource usage: 124.42MB (x48)
+  Background retention: 50% (altUiHidden = true)
+  GPU Context timeout: 10
+Contexts: 1 (stopped = 0)
+CPU Caches:
+  Glyph Cache: 288.30 KB (1 entry)
+  Glyph Count: 56 
+Total CPU memory usage:
+  295217 bytes, 288.30 KB (0.00 bytes is purgeable)
+GPU Caches:
+  Other:
+    Other: 64.58 KB (1 entry)
+    Buffer Object: 2.57 KB (6 entries)
+    StencilAttachment: 256.00 KB (1 entry)
+  Image:
+    Texture: 4.46 MB (16 entries)
+  Scratch:
+    RenderTarget: 8.55 MB (2 entries)
+    Buffer Object: 208.00 KB (6 entries)
+    Texture: 2.00 MB (2 entries)
+Total GPU memory usage:
+  16278156 bytes, 15.52 MB (12.55 MB is purgeable)
+Pipeline Cache: inactive
+GraphicBufferAllocator buffers:
+            Handle |         Size |     W (Stride) x H | Layers |   Format |      Usage | Requestor
+    0x79a3680043f0 |      unknown | 1080 (   0) x 2400 |      1 |        1 | 0x     b00 | VRI[MainActivity]#0(BLAST Consumer)0
+    0x79a36800ad60 |      unknown | 1080 (   0) x 2400 |      1 |        1 | 0x     b00 | VRI[MainActivity]#0(BLAST Consumer)0
+    0x79a3680132d0 |      unknown | 1080 (   0) x 2400 |      1 |        1 | 0x     b00 | VRI[MainActivity]#0(BLAST Consumer)0
+Total allocated by GraphicBufferAllocator (estimate): 0.00 KB
+Imported gralloc buffers:
++ name:VRI[MainActivity]#0(BLAST Consumer)0, id:108, size:10135.31KiB, w/h:1080x2400, usage: 0xb00, req fmt:1, fourcc/mod:875708993/0, dataspace: 0x8810000, compressed: false
++ name:VRI[MainActivity]#0(BLAST Consumer)0, id:107, size:10135.31KiB, w/h:1080x2400, usage: 0xb00, req fmt:1, fourcc/mod:875708993/0, dataspace: 0x8810000, compressed: false
++ name:VRI[MainActivity]#0(BLAST Consumer)0, id:106, size:10135.31KiB, w/h:1080x2400, usage: 0xb00, req fmt:1, fourcc/mod:875708993/0, dataspace: 0x8810000, compressed: false
+Total imported by gralloc: 30405.94KiB
+
+Profile data in ms:
+
+	com.appliedastrology.tuvi/com.appliedastrology.tuvi.MainActivity/android.view.ViewRootImpl@cce194d (visibility=0)
+View hierarchy:
+
+  com.appliedastrology.tuvi/com.appliedastrology.tuvi.MainActivity/android.view.ViewRootImpl@cce194d
+  125 views, 268.84 kB of render nodes
+
+
+Total ViewRootImpl   : 1
+Total attached Views : 125
+Total RenderNode     : 268.84 kB (used) / 854.01 kB (capacity)
+

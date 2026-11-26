@@ -190,9 +190,16 @@ namespace AppliedAstrology
         internal DayInfo CalDetail(Box box)
         {
             var inf = Cal.DayInfo(CalD, CalM, CalY); var lu = inf.Lunar;
-            var big = new Box { Direction = Box.Dir.H, Gap = D(10) };
-            big.Add(Txt(CalD.ToString(), 26, G.Th.Gold2, true, false)); var c1 = new Box { Direction = Box.Dir.V }; c1.Add(Body(WdFull(inf.Weekday))); c1.Add(Body(Pad2(CalD) + "/" + Pad2(CalM) + "/" + CalY)); big.Add(c1, 1);
-            big.Add(Txt(lu.Day.ToString(), 26, G.Th.Gold2, true, false)); var c2 = new Box { Direction = Box.Dir.V }; c2.Add(Body(T("lunar_date"))); c2.Add(Body(lu.Day + "/" + lu.Month + (lu.Leap ? " " + T("cal_leap") : "") + "/" + lu.Year)); c2.FixedWidth = D(120); c2.Width = D(120); big.Add(c2);
+            // v0.0.7: 2 nhóm Dương | Âm tự xuống dòng khi ô chi tiết hẹp (0.0.6: cột âm lịch cố định 120 px ép cột thứ/ngày, chữ bị cắt)
+            var big = new Box { Direction = Box.Dir.Wrap, Gap = D(18), Tag = "calBig" };
+            Func<string, string, string, Box> grp = (num, a1, a2) =>
+            {   // Box con không tự đo chiều rộng → FixedWidth = chiều rộng chữ thật (để xếp/xuống dòng đúng)
+                var n = Txt(num, 26, G.Th.Gold2, true, false); var t1 = Body(a1); var t2 = Body(a2);
+                var col = new Box { Direction = Box.Dir.V }; col.Add(t1); col.Add(t2); col.FixedWidth = Math.Max(t1.PrefWidth(), t2.PrefWidth()) + D(2);
+                var g = new Box { Direction = Box.Dir.H, Gap = D(10) }; g.Add(n); g.Add(col); g.FixedWidth = n.PrefWidth() + D(10) + col.FixedWidth; return g;
+            };
+            big.Add(grp(CalD.ToString(), WdFull(inf.Weekday), Pad2(CalD) + "/" + Pad2(CalM) + "/" + CalY));
+            big.Add(grp(lu.Day.ToString(), T("lunar_date"), lu.Day + "/" + lu.Month + (lu.Leap ? " " + T("cal_leap") : "") + "/" + lu.Year));
             box.Add(big);
             box.Add(KV(T("day_cc"), inf.DayCC + "  (" + inf.NapAmDay + ")")); box.Add(KV(T("month_cc"), inf.MonthCC + (inf.MonthLeap ? " (" + T("cal_leap") + ")" : ""))); box.Add(KV(T("year_cc"), inf.YearCC + "  (" + inf.NapAmYear + ")"));
             box.Add(KV(T("cal_tiet"), inf.Tiet + (inf.TietStart ? " · " + T("cal_tiet_start") : ""))); box.Add(KV(T("cal_daytype"), (inf.HoangDao ? T("cal_hd") : T("cal_hkd")) + " (" + inf.Than + ") · " + T("cal_truc") + " " + inf.Truc)); box.Add(KV(T("cal_hour0"), inf.HourZero));
@@ -386,7 +393,7 @@ namespace AppliedAstrology
             f = Setting(p, T("s_paper"), T("s_paper_d")); f.Add(Combo(Theme.PAPERS.Select(x => T("paper_" + x)), IdxOf(Theme.PAPERS, S("paper")), i => SetS("paper", Theme.PAPERS[i]), "sPaper"));
             var leaps = new[] { "same", "next" };
             f = Setting(p, T("s_leap"), null); f.Add(Combo(new[] { T("s_leap_same"), T("s_leap_next") }, IdxOf(leaps, S("leap")), i => { SetS("leap", leaps[i]); if (Chart != null) { Form0.LeapMode = leaps[i]; try { Chart = Engine.Build(Form0); } catch { } } }, "sLeap"));
-            f = Setting(p, T("s_network"), T("s_network_d")); var netOut = Body(""); netOut.Tag = "netOut"; f.Add(Flow(Btn(T("s_check"), false, () => CheckNetwork(netOut), "sNet"))); f.Add(netOut);
+            // v0.0.7: đã gỡ thẻ "Mạng" (kiểm tra Cloudflare trace / IP / VPN) theo yêu cầu bỏ hết cài đặt công cụ mạng
             f = Setting(p, T("s_backup"), null);
             f.Add(Flow(Btn(T("s_export"), false, () => ExportBackup(), "sExport"), Btn(T("s_import"), false, ImportFile, "sImport")));
             var imp = Edit("", false, "sImportText", true); f.Add(imp);
@@ -418,24 +425,6 @@ namespace AppliedAstrology
         }
         internal void ResetGlass() { foreach (var kv in Defaults().Where(k => k.Key.StartsWith("lg"))) St[kv.Key] = kv.Value; Save(); ApplySettings(); Toast(T("lg_reset")); }
         internal void SetLang(string code) { SetS("lang", code); I18n.SetLang(code); ApplySettings(); }
-        internal void CheckNetwork(TextBlock o)
-        {
-            o.Text = T("net_checking");
-            ThreadPool.QueueUserWorkItem(_ =>
-            {
-                var r = Host.HttpGet("https://www.cloudflare.com/cdn-cgi/trace", 8000);
-                BeginInvoke(new MethodInvoker(() =>
-                {
-                    if (o.IsDisposed) return;
-                    if (!r.Ok) { o.Text = T("net_fail"); o.Color = Gfx.C(G.Th.Bad); Host.Log("net fail " + r.Status); return; }
-                    var kv = r.Body.Split('\n').Where(l => l.Contains('=')).ToDictionary(l => l.Substring(0, l.IndexOf('=')), l => l.Substring(l.IndexOf('=') + 1).Trim());
-                    Func<string, string> Get = k2 => { string v; return kv.TryGetValue(k2, out v) ? v : "?"; };
-                    bool warp = kv.ContainsKey("warp") && kv["warp"] != "off";
-                    o.Text = T("net_ok") + " · " + T("net_latency") + ": " + r.Ms + " ms\n" + T("net_ip") + ": " + Get("ip") + " · " + T("net_loc") + ": " + Get("loc") + (kv.ContainsKey("colo") ? " · PoP " + kv["colo"] : "") + " · " + (warp ? T("net_vpn_on") : T("net_vpn_off"));
-                    o.Color = Gfx.C(G.Th.Good); Host.Log("net " + r.Ms + "ms ip=" + Get("ip") + " warp=" + Get("warp")); Root.PerformLayout(); LayoutRoot();
-                }));
-            });
-        }
         internal Dictionary<string, object> ExportBackup()
         {
             var d = Json.Map("app", "Applied Astrology", "version", Program.Version, "date", DateTime.Now.ToString("yyyy-MM-ddTHH:mm:ss"), "settings", St, "saved", Host.List("aa.saved"), "bookmarks", Host.List("aa.bookmarks"), "recent", Host.List("aa.recent"));

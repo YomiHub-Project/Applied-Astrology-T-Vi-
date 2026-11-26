@@ -1,4 +1,4 @@
-// Applied Astrology v0.0.5 - Bộ cài đặt .exe (ứng dụng native, không WebView) (một tệp cho x86 / x64 / ARM64, Windows 7 SP1+)
+// Yomi-Applied Astrology v0.0.7 - Bộ cài đặt .exe (ứng dụng native, không WebView) (một tệp cho x86 / x64 / ARM64, Windows 7 SP1+)
 // Cài theo người dùng (không cần quyền Administrator) vào %LOCALAPPDATA%\Programs\Applied Astrology,
 // tạo lối tắt, đăng ký "Apps & features" (HKCU) và tự làm trình gỡ cài đặt (uninstall.exe /uninstall).
 // Dòng lệnh: /S (cài im lặng)  /D=<thư mục>  /uninstall  /uninstall /S
@@ -11,9 +11,9 @@ using System.Reflection;
 using System.Windows.Forms;
 using Microsoft.Win32;
 
-[assembly: AssemblyTitle("Applied Astrology Setup")]
-[assembly: AssemblyProduct("Applied Astrology (Tử Vi Ứng Dụng)")]
-[assembly: AssemblyCompany("Applied Astrology")]
+[assembly: AssemblyTitle("Yomi-Applied Astrology Setup")]
+[assembly: AssemblyProduct("Yomi-Applied Astrology (Yomi-Tử Vi Ứng Dụng)")]
+[assembly: AssemblyCompany("YomiHub Project")]
 [assembly: AssemblyVersion("0.0.6.0")]
 [assembly: AssemblyFileVersion("0.0.6.0")]
 
@@ -21,8 +21,9 @@ namespace AppliedAstrologySetup
 {
     static class Program
     {
-        internal const string AppName = "Applied Astrology";
-        internal const string Version = "0.0.6";
+        internal const string AppName = "Applied Astrology";          // tên thư mục cài – giữ nguyên để nâng cấp tại chỗ
+        internal const string Title = "Yomi-Applied Astrology";       // v0.0.7: tên hiển thị (lối tắt, Apps & features)
+        internal const string Version = "0.0.7";
         internal const string RegKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\AppliedAstrology";
         internal static string DefaultDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", AppName);
 
@@ -72,18 +73,19 @@ namespace AppliedAstrologySetup
             string exe = Path.Combine(target, "AppliedAstrology.exe");
             // Trình gỡ cài đặt = chính tệp setup
             File.Copy(Assembly.GetExecutingAssembly().Location, Path.Combine(target, "uninstall.exe"), true);
-            if (desktop) Shortcut(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), AppName + ".lnk"), exe);
+            RemoveShortcuts(AppName);   // v0.0.7: lối tắt "Applied Astrology" của bản ≤ 0.0.6
+            if (desktop) Shortcut(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), Title + ".lnk"), exe);
             if (startMenu)
             {
-                string sm = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), AppName);
+                string sm = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), Title);
                 Directory.CreateDirectory(sm);
-                Shortcut(Path.Combine(sm, AppName + ".lnk"), exe);
+                Shortcut(Path.Combine(sm, Title + ".lnk"), exe);
             }
             using (RegistryKey k = Registry.CurrentUser.CreateSubKey(RegKey))
             {
-                k.SetValue("DisplayName", AppName + " (Tử Vi Ứng Dụng)");
+                k.SetValue("DisplayName", Title + " (Yomi-Tử Vi Ứng Dụng)");
                 k.SetValue("DisplayVersion", Version);
-                k.SetValue("Publisher", AppName);
+                k.SetValue("Publisher", "YomiHub Project");
                 k.SetValue("DisplayIcon", exe);
                 k.SetValue("InstallLocation", target);
                 k.SetValue("UninstallString", "\"" + Path.Combine(target, "uninstall.exe") + "\" /uninstall");
@@ -93,6 +95,12 @@ namespace AppliedAstrologySetup
                 k.SetValue("EstimatedSize", 20000, RegistryValueKind.DWord);
             }
             if (progress != null) progress(100, "OK");
+        }
+
+        static void RemoveShortcuts(string name)
+        {
+            try { File.Delete(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), name + ".lnk")); } catch { }
+            try { string d = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), name); if (Directory.Exists(d)) Directory.Delete(d, true); } catch { }
         }
 
         static void Shortcut(string lnk, string target)
@@ -106,7 +114,7 @@ namespace AppliedAstrologySetup
                 st.InvokeMember("TargetPath", BindingFlags.SetProperty, null, sc, new object[] { target });
                 st.InvokeMember("WorkingDirectory", BindingFlags.SetProperty, null, sc, new object[] { Path.GetDirectoryName(target) });
                 st.InvokeMember("IconLocation", BindingFlags.SetProperty, null, sc, new object[] { target + ",0" });
-                st.InvokeMember("Description", BindingFlags.SetProperty, null, sc, new object[] { "Applied Astrology – Tử Vi Ứng Dụng" });
+                st.InvokeMember("Description", BindingFlags.SetProperty, null, sc, new object[] { "Yomi-Applied Astrology – Yomi-Tử Vi Ứng Dụng" });
                 st.InvokeMember("Save", BindingFlags.InvokeMethod, null, sc, null);
             }
             catch { }
@@ -118,14 +126,13 @@ namespace AppliedAstrologySetup
             using (RegistryKey k = Registry.CurrentUser.OpenSubKey(RegKey))
                 if (k != null) dir = k.GetValue("InstallLocation") as string;
             if (dir == null) dir = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
-            if (!silent && MessageBox.Show("Gỡ cài đặt Applied Astrology " + Version + "?\nUninstall Applied Astrology?", AppName, MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return 1;
-            try { File.Delete(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), AppName + ".lnk")); } catch { }
-            try { Directory.Delete(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), AppName), true); } catch { }
+            if (!silent && MessageBox.Show("Gỡ cài đặt " + Title + " " + Version + "?\nUninstall " + Title + "?", Title, MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return 1;
+            RemoveShortcuts(Title); RemoveShortcuts(AppName);
             try { Registry.CurrentUser.DeleteSubKeyTree(RegKey); } catch { }
             // Xóa thư mục sau khi tiến trình này thoát
             var psi = new ProcessStartInfo("cmd.exe", "/c ping 127.0.0.1 -n 3 > nul & rmdir /s /q \"" + dir + "\"") { CreateNoWindow = true, UseShellExecute = false };
             Process.Start(psi);
-            if (!silent) MessageBox.Show("Đã gỡ cài đặt. / Uninstalled.", AppName);
+            if (!silent) MessageBox.Show("Đã gỡ cài đặt. / Uninstalled.", Title);
             return 0;
         }
     }
@@ -135,12 +142,12 @@ namespace AppliedAstrologySetup
         TextBox path; CheckBox desk, start, launch; ProgressBar bar; Label status; Button go;
         public SetupForm()
         {
-            Text = "Applied Astrology " + Program.Version + " – Cài đặt / Setup";
+            Text = Program.Title + " " + Program.Version + " – Cài đặt / Setup";
             ClientSize = new Size(560, 330); FormBorderStyle = FormBorderStyle.FixedDialog; MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen; BackColor = Color.FromArgb(14, 20, 40); ForeColor = Color.White;
             try { Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch { }
             var banner = new Panel { Dock = DockStyle.Top, Height = 74, BackColor = Color.FromArgb(27, 36, 66) };
-            banner.Controls.Add(new Label { Text = "Applied Astrology " + Program.Version, Font = new Font("Segoe UI", 16, FontStyle.Bold), ForeColor = Color.FromArgb(255, 231, 163), AutoSize = true, Location = new Point(18, 10) });
+            banner.Controls.Add(new Label { Text = Program.Title + " " + Program.Version, Font = new Font("Segoe UI", 16, FontStyle.Bold), ForeColor = Color.FromArgb(255, 231, 163), AutoSize = true, Location = new Point(18, 10) });
             banner.Controls.Add(new Label { Text = "Tử Vi Ứng Dụng – Bửu Đình · Windows 7/8.1/10/11 · x86 / x64 / ARM64", ForeColor = Color.FromArgb(154, 166, 196), AutoSize = true, Location = new Point(20, 46) });
             Controls.Add(banner);
             Controls.Add(new Label { Text = "Thư mục cài đặt / Install folder:", AutoSize = true, Location = new Point(20, 90) });
@@ -167,7 +174,7 @@ namespace AppliedAstrologySetup
                 Program.Install(path.Text.Trim(), desk.Checked, start.Checked, (p, f) => { bar.Value = Math.Min(100, p); status.Text = f; Application.DoEvents(); });
                 status.Text = "Hoàn tất / Done.";
                 if (launch.Checked) Process.Start(Path.Combine(path.Text.Trim(), "AppliedAstrology.exe"));
-                MessageBox.Show(this, "Đã cài đặt Applied Astrology " + Program.Version + ".", Program.AppName);
+                MessageBox.Show(this, "Đã cài đặt " + Program.Title + " " + Program.Version + ".", Program.Title);
                 Close();
             }
             catch (Exception ex) { MessageBox.Show(this, ex.Message, Program.AppName, MessageBoxButtons.OK, MessageBoxIcon.Error); go.Enabled = true; }

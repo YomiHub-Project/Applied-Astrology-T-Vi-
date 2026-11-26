@@ -14,7 +14,7 @@ import java.util.Map;
  * báo cáo lỗi qua GitHub Issues. Bố cục & luồng tham khảo Aniyomi (AppUpdateChecker, CrashLogUtil) và Mangayomi (check_for_update).
  */
 public final class Updates {
-    public static final String OWNER = "kiritokmn1403", REPO = "Applied-Astrology-T-Vi-";
+    public static final String OWNER = "YomiHub-Project", REPO = "Applied-Astrology-T-Vi-";   // v0.0.7: repo chuyển sang tổ chức YomiHub-Project
     public static final String REPO_URL = "https://github.com/" + OWNER + "/" + REPO, RELEASES_URL = REPO_URL + "/releases";
     public static final String API_LATEST = "https://api.github.com/repos/" + OWNER + "/" + REPO + "/releases/latest";
     final MainActivity a;
@@ -99,7 +99,7 @@ public final class Updates {
 
     public String debugInfo() {
         StringBuilder s = new StringBuilder();
-        s.append("App: Applied Astrology ").append(Host.VERSION).append(" (build ").append(Host.BUILD_DATE).append(", native)\n");
+        s.append("App: Yomi-Applied Astrology ").append(Host.VERSION).append(" (build ").append(Host.BUILD_DATE).append(", native)\n");
         s.append("Platform: android\nOS: ").append(a.host.os()).append("\nDevice: ").append(a.host.device()).append("\nABI: ").append(a.host.abi());
         s.append("\nEngine: ").append(a.host.engine()).append("\nLanguage: ").append(a.i18n.current()).append(" · Screen: ").append(a.host.screen());
         s.append("\nLiquid Glass: ").append(a.s("lgMode")).append(" · DeX: ").append(a.host.isDex()).append(" · Insets: ").append(a.insetL).append(',').append(a.insetT).append(',').append(a.insetR).append(',').append(a.insetB);
@@ -114,7 +114,7 @@ public final class Updates {
     }
     public String logText() { return "=== " + debugInfo().split("\n")[0] + " ===\n" + debugInfo() + "\n\n=== Native log ===\n" + a.host.readLog(); }
     static final String[][] LICENSES = {
-        {"Applied Astrology", "GPL-3.0", REPO_URL},
+        {"Yomi-Applied Astrology", "GPL-3.0", REPO_URL},
         {"Âm lịch Việt Nam – thuật toán Hồ Ngọc Đức", "Free for non-commercial use", "https://www.informatik.uni-leipzig.de/~duc/amlich/"},
         {"hochanh/amlich, copthuy/amlich, wolfhong/LunarCalendar (giờ hoàng đạo, tiết khí, ngày lễ)", "MIT", "https://github.com/copthuy/amlich"},
         {"QR Code generator – Project Nayuki", "MIT", "https://github.com/nayuki/QR-Code-generator"},

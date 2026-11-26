@@ -84,3 +84,13 @@ Ghi theo dạng: **triệu chứng → nguyên nhân → cách sửa (bản)**. 
   - Chạy selftest **bản cũ trên cùng máy** để so sánh công bằng.
 - Sửa một lỗi mà selftest vẫn FAIL ⇒ tìm tiếp nguyên nhân thứ hai, đừng nới ngưỡng (ví dụ lag Windows 0.0.6 cần 2 lượt sửa).
 - Nội dung do AI khác viết (trang web, mô tả) phải đối chiếu với mã nguồn trước khi đăng (xem `09`).
+
+## 8. Bài học v0.0.7
+- **Windows cửa sổ hẹp bị cắt** (có từ 0.0.4): `MinimumSize` 420 px nhưng `DoLayout`/`Overlay.Open` bố cục theo `GlassSize` = max(720 px, cửa sổ) → phần phải của thanh tiêu đề/thanh tab/hộp thoại nằm ngoài cửa sổ, chế độ thanh tab dưới không bao giờ bật. → `LayoutSize` (kích thước thật; thu nhỏ = 0 thì dùng `GlassSize`). Nền kính vẫn theo `GlassSize`. Selftest 55 thu cửa sổ về `MinimumSize + 40` để kiểm.
+- **Ô chi tiết Âm lịch** (có từ 0.0.4): hàng 4 khối (số dương, thứ/ngày [trọng số 1], số âm, nhãn) trong ô 2 cột hẹp → khối có trọng số bị ép về 0 → "2618", nhãn bị cắt. → 2 nhóm Dương | Âm trong `Ui.Flow` (Android) / `Box.Dir.Wrap` (Windows). Phát hiện nhờ **xem ảnh selftest**, không phải nhờ PASS/FAIL → luôn xem vài ảnh mỗi lượt.
+- **Box (Windows) không tự đo chiều rộng Box con**: trong `Dir.H` (không trọng số) và `Dir.Wrap`, Box con dùng `FixedWidth` (hoặc `Width` hiện tại = 0). Muốn xếp nhóm phải đặt `FixedWidth` = chiều rộng chữ thật (`TextBlock.PrefWidth()`).
+- **ICO**: lượng tử hoá PNG 256 px về 256 màu → sọc/lấm tấm gradient (loại). Logo AI gốc có nhiễu nên PNG nén kém (73 KB); bản vẽ vector cùng hình học chỉ 40 KB. ICO cuối: 16–32 BMP (Windows 7), 40/48/64/256 PNG vector = 63 KB.
+- **Repo chuyển tổ chức**: GitHub chuyển hướng 301 cả link tải và API repo cũ → bản cũ vẫn thấy bản mới. API GitHub từ cloud trả 403 (không phải lỗi); kiểm API trên máy.
+- **Python đọc `.bat` ở chế độ văn bản làm mất CRLF** → đọc/ghi nhị phân khi sinh `.bat`.
+- **Đo hiệu năng Windows ngay sau khi tắt emulator** bị nhiễu (68 ms ↔ 40 ms cùng exe). Luôn so với bản trước chạy trên cùng máy, cùng lượt.
+- **appx kiểm thử**: cài gói ký báo 0x800B0109 (chứng chỉ chưa ở LocalMachine\TrustedPeople, cần Admin) → script dùng đăng ký layout chế độ nhà phát triển. Người dùng thật chạy `appx-install.bat` (tự xin Admin).

@@ -896,3 +896,153 @@ dde7d8e34152af3d17eb0a880f8cce4d85efd69db18b8d6aaf0a43e507bde0f6 *AppliedAstrolo
 93162c292114a9e85682a33c42a58b600d345dad34941ce30039d698118f25e9 *AppliedAstrology-0.0.6-windows-x86.msi
 43b1162a92be3f996b3b550904bc2eaaa3d71107c3ec513095dc20fb44562b9d *AppliedAstrology-0.0.6-x86_64.apk
 ```
+
+
+---
+
+# CẬP NHẬT v0.0.7 – Yomi-Applied Astrology (Yomi-Tử Vi Ứng Dụng) – ĐỔI TÊN YOMI-, LOGO MỚI, REPO YOMIHUB-PROJECT, GỠ CÔNG CỤ MẠNG, SỬA BỐ CỤC WINDOWS
+
+- **Ngày thực hiện:** 26/11/2026 (GMT+7), bắt đầu 09:11.
+- **Tác nhân:** Claude (phiên chính: mã nguồn, script, build, kiểm thử, tài liệu, phát hành) + Google Antigravity (qua `/swarm`: kiểm tra môi trường, kiểm tra repo mới, tải logo, Trang chủ/Chính sách bản nháp, nháp README, dịch thư viện dần).
+- **Repo:** https://github.com/YomiHub-Project/Applied-Astrology-T-Vi- (repo được chuyển từ `kiritokmn1403/Applied-Astrology-T-Vi-`; GitHub chuyển hướng 301 link cũ → link mới).
+- **Mặc định đã chốt với Kiệt:** tên hiển thị `Yomi-Applied Astrology` (vi: `Yomi-Tử Vi Ứng Dụng`); giữ package `com.appliedastrology.tuvi`, thư mục cài, tên `AppliedAstrology.exe`, khóa lưu trữ `aa.*`/`lg*` để cài đè không mất dữ liệu; tệp output `Yomi-AppliedAstrology-0.0.7-*`; bỏ hết cài đặt công cụ mạng (không kiểm thử VPN); dịch thư viện làm dần.
+
+## 1. Phạm vi (Project – Applied Astrology.xlsx) → kết quả
+
+### Sheet "Feature Check"
+| # | Yêu cầu | Kết quả v0.0.7 |
+|---|---|---|
+| 1 | Thực hiện nội dung sheet *Creat & Update* | Xem bảng dưới (8/8 mục). |
+| 2 | Rà các project trong sheet Project GitHub, tối ưu code | Đã đọc toàn bộ ~750 dòng link. Dùng lại các tham chiếu đã quét ở 0.0.4–0.0.6 (Liquid Glass, Âm lịch, Aniyomi/Mangayomi/Nekoyomi). Nhóm "VPN & DNS", "CloudFlare ByPass", "Wifi Setting", "Anti-bot" **không** đưa vào app (theo yêu cầu bỏ công cụ mạng, và đây là công cụ mạng/bảo mật không thuộc phạm vi app Tử Vi). Tối ưu: ICO 16 màu 1 cỡ → 8 cỡ (63 KB), logo trong app vẽ vector không cấp phát khi vẽ. |
+| 3 | Kiểm tra sheet "App Feature Set" | Sheet **không có** trong tệp Excel (chỉ có Feature Check, Creat & Update, Update Link) – dùng selftest 56 bước làm danh sách tính năng như các bản trước. |
+| 4 | Quét Flash Player / Runtime Native-Hybrid / Trình duyệt / Aniyomi, Mangayomi, Nekoyomi / tệp SWF | App đã native hoàn toàn từ 0.0.4 (không WebView/trình duyệt nhúng – bước 43 + `windows_no_browser_modules`). Nội dung SWF đã trích đủ ở 0.0.3–0.0.4 (611 bài/13 chương, khớp engine 98,18%) – không có thay đổi mới cần đưa vào. |
+| 5 | Đa ngôn ngữ theo Aniyomi/Mangayomi/Nekoyomi | App đủ 68/68 ngôn ngữ (Antigravity xác nhận ở 0.0.6). Khóa mới 0.0.7 (`app_name` + 3 câu nhắc tên app) có đủ 68 bản (`tools/i18n_v7/`, log `0 filled from en/vi`). Dịch **thư viện** 611 bài: Antigravity làm dần, tiến độ ở `translations/PROGRESS.md`. |
+| 6 | Đủ mục/tệp văn bản từ SWF | Không đổi so với 0.0.6 (đủ 13 chương, 611 bài; selftest 07 `chapters=13`). |
+| 7 | Âm lịch ổn định | Unit test 18/18; selftest 24–28 + 52 (73.018 ngày 1900–2099, 0 ngày không hợp lệ, 0 lỗi đổi xuôi/ngược); đối chiếu JS↔Java 4000/4000 ngày, 1608/1608 Âm→Dương. Không phát sinh lỗi → không cần quét lại bộ Luna Calendar. |
+| 8 | Kiểm tra cập nhật (link trong sheet Update Link) | Đổi `OWNER` sang `YomiHub-Project` (Java `Updates.java`, C# `WinHost.cs/Updater`). Chọn tệp theo **đuôi tên** nên tên mới `Yomi-…` vẫn khớp. Bản 0.0.6 (gọi API repo cũ) được GitHub chuyển hướng sang repo mới. Selftest 29–31 (kiểm tra, tải, xác minh) + 56 (repo mới). |
+| 9 | Liquid Glass ổn định | Selftest 32–42, 50 (ổn định kính), 46–49 (hiệu năng); đối chiếu kính Java↔C# trùng byte. Không có lỗi mới → không cần quét lại project Liquid Glass. |
+
+### Sheet "Creat & Update"
+| Yêu cầu | Kết quả |
+|---|---|
+| Thêm tiền tố **Yomi-** vào tên ứng dụng | `app_name` 68 ngôn ngữ (`tools/i18n_v7`), `res/values*/strings.xml` (nhãn launcher), tiêu đề cửa sổ Windows, AppxManifest `DisplayName`, Setup.exe (lối tắt, Apps & features), MSI (`Product Name`, lối tắt), Assembly title/product, thông tin gỡ lỗi. Selftest 56. |
+| Đổi logo sang `YomiHub-Project/Yomi-Logo/Yomi-Applied Astrology.png` | Logo trong app vẽ vector (Java `MainActivity.Logo`, C# `Icons.Logo`); mipmap 48–192, `app_icon.ico` 16–256, ảnh appx, `assets/logo_*.png`, `logo.svg` sinh bằng `tools/make_icons_v7.py` (nguồn `assets/yomi_logo_source.png`). |
+| Sắp xếp tệp trên GitHub & máy tính (gom cùng tiền tố) | Repo: `build_release_0.0.2–0.0.6.ps1` + `.bat` cũ → `build_scripts/archive/`; `WORK_PROGRESS_*` → `reports/work_progress/`; `AG_REPORT_*` → `reports/antigravity/`; `_note9_*`, `_check_ie11.bat`, 2 thư mục trống → `_scratch/` (gitignore). Thư mục gốc 60 → 23 mục. Máy: tệp rời `aa003_*`, `aa005_*`, `aa006_*`, `aa007_*`, `aa_brain*` trong `D:\yh` → `D:\yh\aa_archive\<bản>\` (không đụng tệp dự án khác, khóa ký giữ nguyên). |
+| Android: nội dung/nút không bị thanh thông báo, thanh điều hướng che | Mã đệm insets đã đúng từ 0.0.3 (Android 15+ tràn viền: `systemBars|displayCutout|ime`). Thêm selftest **55_safe_area** đo vị trí thanh tiêu đề + thanh tab so với `getWindowVisibleDisplayFrame` trên mọi máy kiểm thử. |
+| Liquid Glass bật/tắt trong cài đặt | Có từ 0.0.5 (`lgOn`), selftest 41–42. |
+| Trang chủ + Chính sách quyền riêng tư, đưa vào About | Antigravity cập nhật `docs/index.html`, `docs/privacy.html` (tên Yomi-, repo mới, bỏ mục Cloudflare). Claude rà và sửa 3 lỗi (xem §2). Bước 32 đặt Website/mô tả About trên repo mới. |
+| README theo mẫu *The-Documentation-Compendium / Standard* | Viết lại đủ các mục của mẫu (About, Getting Started, Running the tests, Usage, Deployment, Built Using, Authors, Acknowledgements) + bảng tải `releases/download/v0.0.7/…`. |
+| App lag, hình giật/treo | Đã sửa chính ở 0.0.5/0.0.6. 0.0.7: logo không cấp phát Shader/Path trong `onDraw` (bản cũ tạo `RadialGradient` + `Path` mỗi lần vẽ), Windows cache `GraphicsPath`/brush logo; số đo hiệu năng cũ↔mới cùng máy ở §4. |
+
+## 2. Lỗi phát hiện & cách sửa
+| # | Lỗi | Nguyên nhân | Cách sửa (tệp) |
+|---|---|---|---|
+| 1 | **Windows: cửa sổ hẹp (< 720 px) bị cắt mất phần phải** của thanh tiêu đề, thanh tab, hộp thoại; chế độ thanh tab dưới không bao giờ bật | `MinimumSize` cho phép 420 px nhưng `DoLayout` và `Overlay.Open` bố cục theo `GlassSize` = max(720 px, cửa sổ) | Thêm `LayoutSize` (kích thước thật, thu nhỏ = 0 thì dùng `GlassSize`); `DoLayout`, `Overlay.Open`, `SelfTestWin.Capture` dùng `LayoutSize`; nền kính vẫn theo `GlassSize` (`WinMain.cs`, `WinSelfTest.cs`). Selftest 55 thu cửa sổ về `MinimumSize + 40` để kiểm. |
+| 2 | Logo Android cấp phát mỗi lần vẽ | `onDraw` tạo `RadialGradient` + 2 `Path` mỗi khung (vi phạm quy tắc 07 §A2) | Logo mới tạo Shader/Path một lần trong constructor (`MainActivity.java`). |
+| 3 | `app_icon.ico` chỉ có 1 cỡ 16 màu | ICO cũ từ 0.0.1 | ICO 8 cỡ: 16–32 BMP 32-bit (Windows 7), 40/48/64/256 PNG vector (`tools/make_icons_v7.py`). Bản đầu 141 KB → tối ưu còn 63 KB. |
+| 4 | Câu hướng dẫn nhắc "Applied Astrology" trong khi Android hiển thị nhãn mới | Chuỗi cố định | `qr_desc`, `ab_install_note_android`, `ab_need_perm` × 68 ngôn ngữ → "Yomi-Applied Astrology" (`tools/i18n_v7`). `lib_title` (tên **sách**) giữ nguyên. |
+| 5 | Nâng cấp Setup.exe để lại lối tắt cũ "Applied Astrology" | Đổi tên lối tắt | `RemoveShortcuts(AppName)` trước khi tạo lối tắt mới; gỡ cài xóa cả hai (`Setup.cs`). Kiểm thử `windows_setup_shortcuts`. |
+| 6 | Bản nháp Trang chủ ghi bản portable chạy `Yomi-AppliedAstrology.exe` | Antigravity suy đoán tên exe | Sửa thành `AppliedAstrology.exe` (tên thật, giữ để nâng cấp). |
+| 7 | Bản nháp Chính sách ghi endpoint `/releases` và "không cần mạng cho mọi chức năng" | Thiếu chính xác | Endpoint thật `…/releases/latest`; câu nói rõ các chức năng chạy ngoại tuyến (cập nhật, Dịch cần mạng). |
+| 8 | Tệp `.bat` 0.0.7 sinh lần đầu mất CRLF | Python đọc chế độ văn bản | Sinh lại ở chế độ nhị phân, giữ CRLF. |
+
+## 3. Tệp đã sửa, dòng lệnh & công cụ
+
+**Công cụ:** Claude cloud (Python 3 + Pillow: biến đổi mã có `assert`, sinh biểu tượng; `javac -source 8 -target 8 -bootclasspath android-35/android.jar`; Node 22: `build_native_data.js`, unit test), `device_bash` (máy ảo Linux trên máy Kiệt: đồng bộ tgz, sắp xếp thư mục, đọc log), điều khiển màn hình (File Explorer: double-click `.bat`; Antigravity: `/swarm`), PowerShell 5.1 + `build_release_0.0.7.ps1` (javac/d8/clang/aapt2/apksigner, Roslyn csc, makeappx, signtool, WiX 3.14, adb, emulator, ffmpeg), Google Antigravity (Gemini, Turbo).
+
+**Mã nguồn (script `transform_v7.py`, mọi thay thế có `assert`):**
+- Android: `AndroidManifest.xml` (versionName 0.0.7), `Host.java` (VERSION/BUILD_DATE), `MainActivity.java` (Logo vector), `Screens.java` (gỡ thẻ Mạng + `checkNetwork`), `SelfTest.java` (23 → `23_no_network_tools`, thêm `55_safe_area`, `56_branding`), `Updates.java` (OWNER `YomiHub-Project`), `res/values*/strings.xml`, `res/mipmap-*/ic_launcher.png`.
+- Windows: `WinMain.cs` (`LayoutSize`, tiêu đề), `WinScreens.cs` (gỡ thẻ Mạng + `CheckNetwork`), `WinSelfTest.cs` (23, 55, 56, `SafeArea()`), `WinUi.cs` (`Icons.Logo` vector, cache path/brush), `WinHost.cs` (phiên bản, Assembly, OWNER), `Setup.cs` (Title, `RemoveShortcuts`, phiên bản), `AppxManifest.template.xml`, `app.manifest`, `appx_assets/*.png`.
+- Dữ liệu/công cụ: `tools/i18n_v7/*.json` (68), `tools/changelog_v7.json`, `tools/build_native_data.js` (thêm i18n_v7, changelog_v7), `tools/make_icons_v7.py` (mới), `assets/*`, `src/web/js/about.js` (repo).
+- Script: `build_release_0.0.7.ps1` sinh từ 0.0.6 bằng `make_script_v7.py` (`$Pre = "Yomi-AppliedAstrology"`, `$PrevPre` cho tệp bản trước, versionCode 7001–7003, `$Work = D:\yh\aa007`, MSI tên Yomi-, kiểm thử lối tắt Setup, `git remote set-url` sang repo mới, `git add reports build_scripts` + `git add -u .`, About mới) + 4 tệp `.bat`.
+
+**Dòng lệnh chính:**
+```
+python3 transform_v7.py <repo>          # 17 tệp, TRANSFORM OK
+python3 tools/make_icons_v7.py          # icons OK
+node tools/build_native_data.js         # langs: 68 (273 keys, 0 filled from en/vi); changelog: 7
+javac -encoding UTF-8 -source 8 -target 8 -bootclasspath android-35/android.jar -d cls $(find src/android/java -name '*.java')   # exit 0, 226 lớp
+node tools/tests/calendar_test.js       # 18/18
+node tools/tests/i18n_test.js           # languages complete: 68/68
+node tools/tests/engine_test.js         # Ty le khop: 98.18%
+python3 make_script_v7.py <repo>        # script OK, 14 tên tệp đầu ra có tiền tố Yomi-
+BUILD_ONLY_v0.0.7.bat  (09:41–09:47)    # 14/14 bước OK
+BUILD_TEST_v0.0.7.bat  (lượt 1 từ 09:49)
+```
+
+## 4. Kết quả kiểm thử
+
+### Lượt 1 (26/11/2026 09:49–10:25, BUILD_TEST – trước bản sửa ô Âm lịch) → `test_reports/0.0.7_round1/`
+| Cấu hình | Kết quả |
+|---|---|
+| Galaxy Note 9 (Android 10, USB) – nâng cấp 0.0.6→0.0.7 OK | 56/56 |
+| Emulator Android 17 (API 37) – nâng cấp OK | 56/56 |
+| Emulator Android 6.0 (API 23) – nâng cấp OK | 56/56 |
+| Windows portable | 55/56 – `46_perf_scroll` avg 68,2 ms (lần chạy đầu ngay sau khi tắt emulator) |
+| Windows chế độ Win7 / Setup.exe / MSI x64 / appxbundle | 56/56 cả 4 (Win7: cuộn 40,3 ms) |
+| Bản 0.0.6 portable đối chứng (cùng máy, cùng lượt) | 54/54, cuộn 37,6 ms |
+| Không nạp module trình duyệt / lối tắt Setup | 1/1 / 1/1 |
+- Phát hiện khi xem ảnh selftest: ô chi tiết Âm lịch 2 cột trên Note 9 (lỗi có từ 0.0.6) → sửa, thêm kiểm tra vào bước 24.
+
+### Lượt 2 – KẾT QUẢ CUỐI (26/11/2026 10:29–11:09, BUILD_TEST) – bản được phát hành → `test_reports/0.0.7/`
+| Cấu hình | Kết quả | Ghi chú |
+|---|---|---|
+| Galaxy Note 9 (Android 10) – nâng cấp từ 0.0.6 | **56/56** | gfx 0.0.6 7,42% → 0.0.7 **1,33%** giật, p99 21 → 17 ms; `24_calendar_view detail=445 0-445@0 0-445@313` (2 nhóm xuống dòng); `55_safe_area visible=[0,84][1440,2792] header=105..316 nav=2566..2764` |
+| Emulator Android 17 | **56/56** | gfx 9,23% → 3,65% |
+| Emulator Android 6.0 | **56/56** | gfx 0,16% → 7,72% (lượt 1 ngược lại 7,85% → 0,16%: nhiễu emulator) |
+| Windows portable / Win7 / Setup.exe / MSI x64 / appxbundle | 55/56 mỗi gói | chỉ `46_perf_scroll` 61,4 / 64,2 / 72,6 / 65,3 / 75,2 ms |
+| Bản 0.0.6 portable đối chứng (cùng lúc) | 53/54 | `46_perf_scroll` **60,0 ms – cũng không đạt** |
+| `windows_no_browser_modules`, `windows_setup_shortcuts` | 1/1, 1/1 | lối tắt Yomi- có, lối tắt cũ đã dọn, ARP "Yomi-Applied Astrology (Yomi-Tử Vi Ứng Dụng)" |
+| `55_safe_area` Windows | PASS mọi gói | thường 1264×821 (wide) + hẹp 444×821 (narrow, thanh tab dưới 755..813), hộp thoại vừa khung |
+
+### Chạy lại riêng Windows (11:12–11:29, `build_scripts/RETEST_WINDOWS_v0.0.7.bat`, cùng tệp phát hành) → `test_reports/0.0.7_windows_retest/`
+- Win7 compat **56/56** (cuộn 59,0 ms); portable 60,4 ms, Setup.exe 66,6 ms, MSI 60,4 ms, appx 71,3 ms – 55/56; **0.0.6 đối chứng 64,4 ms (53/54)**.
+- **Kết luận về `46_perf_scroll`:** cùng máy, cùng lượt 0.0.6 ↔ 0.0.7: 37,6 ↔ 40,3 ms (lượt 1), 60,0 ↔ 61,4 ms (lượt 2), 64,4 ↔ 60,4 ms (chạy lại). Thay đổi Windows của 0.0.7 không đụng đường vẽ khi cuộn (`--compat win7` chỉ đổi nhãn). Máy kiểm thử chậm dần từ ~10:50 (laptop sau ~1 giờ chạy emulator liên tục, ứng dụng nền); **không nới ngưỡng** (quy tắc 07 §12). Ghi rõ đây là bước chưa đạt trên máy kiểm thử ở thời điểm phát hành.
+- appx: cài gói ký trong kiểm thử báo 0x800B0109 (chứng chỉ cần LocalMachine\TrustedPeople = Admin) → script dùng đăng ký layout x64 chế độ nhà phát triển (như các bản trước). Người dùng dùng `appx-install.bat`.
+
+## 5. So sánh với v0.0.6
+| Hạng mục | 0.0.6 | 0.0.7 |
+|---|---|---|
+| Tên | Applied Astrology / Tử Vi Ứng Dụng | **Yomi-Applied Astrology / Yomi-Tử Vi Ứng Dụng** (68 ngôn ngữ) |
+| Logo | vector cũ (tím–vàng), ICO 1 cỡ 16 màu | **logo Yomi** vector + ICO 8 cỡ 16–256 |
+| Repo / Pages | kiritokmn1403 / kiritokmn1403.github.io | **YomiHub-Project** / yomihub-project.github.io |
+| Thẻ "Mạng & VPN" | có | **đã gỡ** |
+| Windows cửa sổ hẹp < 720 px | bị cắt phải | **sửa** (thanh tab dưới) |
+| Ô chi tiết Âm lịch 2 cột | dính số, cắt nhãn | **sửa** |
+| Selftest | 54 bước | **56 bước** (+ kiểm tra 24 mở rộng, Setup lối tắt) |
+| APK arm64 | 2.842.337 B | 2.846.433 B (+4 KB) |
+| Setup.exe | 2.702.736 B | 2.815.376 B (+110 KB: ICO 8 cỡ nhúng trong Setup + app) |
+| portable.zip | 2.681.917 B | 2.740.965 B (+58 KB) |
+| MSI x64 | 2.142.208 B | 2.260.992 B (+116 KB) |
+| appxbundle | 9.496.118 B | 9.623.273 B (+127 KB) |
+| Note 9 khung giật (cùng lượt) | 7,42% / 6,69% | 1,33% / 7,17% |
+| Windows cuộn (cùng lượt) | 37,6 / 60,0 / 64,4 ms | 40,3 / 61,4 / 60,4 ms |
+| Windows hộp thoại (cùng lượt 2) | 148 ms | 146 ms |
+| Windows tab chậm nhất (cùng lượt 2) | 1011 ms | 931 ms |
+| Bộ nhớ Windows (cùng lượt 2) | 133 MB WS | 133 MB WS |
+- Dung lượng Windows tăng 2–4% hoàn toàn do bộ biểu tượng đủ cỡ (bản đầu 0.0.7 tăng 4–7%, đã giảm bằng ICO PNG vector 141 → 63 KB và bỏ bản chép `app_icon.ico` thừa trong gói).
+
+## 6. Giới hạn / việc tiếp theo
+- `46_perf_scroll` Windows vượt ngưỡng 60 ms khi máy kiểm thử chậm (0.0.6 cũng vậy). Bản sau: cân nhắc cuộn bằng chép khối (`ScrollWindowEx`) hoặc giảm số điều khiển trên màn hình để có dư địa dưới tải.
+- Dịch thư viện 611 bài: Antigravity làm dần (`translations/PROGRESS.md`); hạn mức mô hình của Antigravity còn ~11% (làm mới 01/12/2026). Bản dịch chưa đóng gói vào app.
+- Không kiểm thử VPN (Kiệt yêu cầu bỏ công cụ mạng ở 0.0.7).
+- Sheet "App Feature Set" không có trong tệp Excel; "Windows 7 ARM" không tồn tại (ARM64 chỉ Windows 10/11).
+- Mục "Có gì mới" trong app có tiếng Việt + tiếng Anh (các ngôn ngữ khác hiện tiếng Anh) như các bản trước.
+
+## 8. Bảng băm SHA-256 v0.0.7 (`output/0.0.7/SHA256SUMS-0.0.7.txt`, kiểm `sha256sum -c` 11/11 OK)
+```
+a711f1f1ecb3959318e4f30bbab193d337920c17231d4a45e15709d5443b0915 *Yomi-AppliedAstrology-0.0.7-arm64-v8a.apk
+045a53047cabaee16a5a2e5eff887cba805e6a2568480f5ef6ddb85e9caf2f59 *Yomi-AppliedAstrology-0.0.7-armeabi-v7a.apk
+2d208698cad1bf9672284d91571c0f74d5dafd93ad7fecef3b0d86f75a52fe73 *Yomi-AppliedAstrology-0.0.7-signing-certificate.cer
+a6801275e9fa4be7bfd8061329bc4a4e079cbab72ca9af9a6344cc534e1b500a *Yomi-AppliedAstrology-0.0.7-windows.appxbundle
+fa5766e204c963515546f1ec93c847b162511f7cdf188245501420c73c264a26 *Yomi-AppliedAstrology-0.0.7-windows-appx-install.bat
+6f03f2bd8276925e1ab5e2d7e483e63b0460c34178d9a0c07dbb607547527489 *Yomi-AppliedAstrology-0.0.7-windows-arm64.msi
+104f64f07e31a045ea0776dcaf900fe07876fb10aec0a8b233a8d519e6df1a86 *Yomi-AppliedAstrology-0.0.7-windows-portable.zip
+3bf9dea07ccec4ae05c3c793960ba8105c0a83ca2c657e3fd5f03d8da5331242 *Yomi-AppliedAstrology-0.0.7-windows-Setup.exe
+7da5ad2d172699b5ab03f6ed8d8dafd75705e6041b7414ffd526187e58f99241 *Yomi-AppliedAstrology-0.0.7-windows-x64.msi
+d9ce2e408a6ce3ddf8d080164291ad013686cfc47bd9992d23297f2475128fce *Yomi-AppliedAstrology-0.0.7-windows-x86.msi
+c98ded5d21b9065d2c9dd152ab631c522cf9845c7aedb4a35883a89e50f74acb *Yomi-AppliedAstrology-0.0.7-x86_64.apk
+```
+
+## 7. Phát hành
+- (điền sau khi chạy `PUBLISH_v0.0.7.bat`)

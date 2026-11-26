@@ -320,19 +320,13 @@ public final class SelfTest {
                 d.done();
             }
         });
-        step("23_network_check", new Step() {
-            public void run(final Done d) {
+        // v0.0.7: Kiệt yêu cầu bỏ hết cài đặt công cụ mạng → thẻ "Mạng" (Cloudflare trace / IP / VPN) phải không còn
+        step("23_no_network_tools", new Step() {
+            public void run(Done d) {
                 a.show("settings");
-                click("sNet");
-                a.h.postDelayed(new Runnable() {
-                    public void run() {
-                        View o = find(a.root, "netOut");
-                        String s = o == null ? "" : String.valueOf(((android.widget.TextView) o).getText());
-                        rec("23_network_check", s.length() > 5 && !s.equals(a.i18n.t("net_checking")),
-                                s.length() > 140 ? s.substring(0, 140) : s);
-                        d.done();
-                    }
-                }, 7000);
+                boolean gone = find(a.root, "sNet") == null && find(a.root, "netOut") == null;
+                rec("23_no_network_tools", gone, "networkCard=" + (gone ? "removed" : "present"));
+                d.done();
             }
         });
         step("24_calendar_view", new Step() {
@@ -342,12 +336,24 @@ public final class SelfTest {
                 sc().calM = n.get(2) + 1;
                 sc().calD = n.get(5);
                 a.show("calendar");
-                View mv = find(a.root, "monthView");
-                int dim = com.appliedastrology.tuvi.core.Lunar.daysInMonth(sc().calM, sc().calY);
-                rec("24_calendar_view",
-                        mv != null && ((MonthView) mv).info[dim] != null && find(a.root, "calDetail") != null,
-                        "days=" + dim + " today=" + sc().calD + "/" + sc().calM);
-                d.done();
+                a.h.postDelayed(new Runnable() {
+                    public void run() {
+                        View mv = find(a.root, "monthView");
+                        int dim = com.appliedastrology.tuvi.core.Lunar.daysInMonth(sc().calM, sc().calY);
+                        // v0.0.7: nhóm Dương | Âm của ô chi tiết phải nằm trọn trong ô, cột chữ không bị ép về 0 (0.0.6: "2618", nhãn bị cắt)
+                        android.view.ViewGroup big = (android.view.ViewGroup) find(a.root, "calBig");
+                        boolean fit = big != null && big.getWidth() > 0; StringBuilder gd = new StringBuilder();
+                        if (big != null) for (int i = 0; i < big.getChildCount(); i++) {
+                            android.view.ViewGroup g = (android.view.ViewGroup) big.getChildAt(i); View col = g.getChildAt(1);
+                            fit &= g.getRight() <= big.getWidth() + 1 && col.getWidth() >= a.ui.dp(24) && col.getRight() <= g.getWidth() + 1;
+                            gd.append(' ').append(g.getLeft()).append('-').append(g.getRight()).append('@').append(g.getTop()).append('/').append(col.getWidth());
+                        }
+                        rec("24_calendar_view",
+                                mv != null && ((MonthView) mv).info[dim] != null && find(a.root, "calDetail") != null && fit,
+                                "days=" + dim + " today=" + sc().calD + "/" + sc().calM + " detail=" + (big == null ? 0 : big.getWidth()) + gd + (a.isDesktop() ? " 2col" : ""));
+                        d.done();
+                    }
+                }, 300);
             }
         });
         step("25_calendar_tet_2026", new Step() {
@@ -878,6 +884,42 @@ public final class SelfTest {
                 for (com.appliedastrology.tuvi.core.Library.Chapter c : a.lib.chapters) { if (a.lib.get(c.id, c.count - 1) != null) n++; }
                 long ms = (System.nanoTime() - t0) / 1000000L;
                 rec("54_library_warm", n == a.lib.chapters.size() && ms < 1500, "chapters=" + n + "/" + a.lib.chapters.size() + " lastArticleOfEach=" + ms + "ms");
+                d.done();
+            }
+        });
+        // v0.0.7: thanh tiêu đề + thanh tab nằm trọn trong vùng không bị thanh trạng thái / thanh điều hướng / tai thỏ che (Android 6 → 17)
+        step("55_safe_area", new Step() {
+            public void run(final Done d) {
+                a.show("settings");
+                a.h.postDelayed(new Runnable() {
+                    public void run() {
+                        android.graphics.Rect vis = new android.graphics.Rect();
+                        a.getWindow().getDecorView().getWindowVisibleDisplayFrame(vis);
+                        int[] hl = new int[2], nl = new int[2];
+                        a.header.getLocationOnScreen(hl); a.nav.getLocationOnScreen(nl);
+                        int hb = hl[1] + a.header.getHeight(), nb = nl[1] + a.nav.getHeight(), tol = a.ui.dp(1);
+                        boolean ok = vis.height() > 0 && a.header.getHeight() > 0 && a.nav.getHeight() > 0
+                                && hl[1] >= vis.top - tol && hb <= vis.bottom + tol && nl[1] >= vis.top - tol && nb <= vis.bottom + tol
+                                && hl[0] >= vis.left - tol && nl[0] >= vis.left - tol && nl[0] + a.nav.getWidth() <= vis.right + tol && hl[0] + a.header.getWidth() <= vis.right + tol;
+                        rec("55_safe_area", ok, "visible=" + vis.toShortString() + " header=" + hl[1] + ".." + hb + " nav=" + nl[1] + ".." + nb
+                                + " insets=" + a.insetL + "," + a.insetT + "," + a.insetR + "," + a.insetB + " api=" + android.os.Build.VERSION.SDK_INT + (a.wide ? " wide" : " narrow"));
+                        d.done();
+                    }
+                }, 400);
+            }
+        });
+        // v0.0.7: tên "Yomi-" ở đủ 68 ngôn ngữ + nhãn ứng dụng; kiểm tra cập nhật trỏ repo YomiHub-Project
+        step("56_branding", new Step() {
+            public void run(Done d) {
+                int ok = 0; StringBuilder bad = new StringBuilder();
+                for (com.appliedastrology.tuvi.core.I18n.Lang g : a.i18n.langs) {
+                    String n = a.i18n.tIn(g.code, "app_name");
+                    if (n != null && n.startsWith("Yomi-")) ok++; else if (bad.length() < 60) bad.append(g.code).append(' ');
+                }
+                boolean repo = Updates.API_LATEST.contains("/repos/YomiHub-Project/Applied-Astrology-T-Vi-/") && Updates.REPO_URL.endsWith("/YomiHub-Project/Applied-Astrology-T-Vi-");
+                String label = String.valueOf(a.getPackageManager().getApplicationLabel(a.getApplicationInfo()));
+                rec("56_branding", ok == a.i18n.langs.size() && repo && label.startsWith("Yomi-"),
+                        "app_name Yomi-=" + ok + "/" + a.i18n.langs.size() + (bad.length() > 0 ? " bad=" + bad : "") + " repo=" + repo + " label=" + label);
                 d.done();
             }
         });

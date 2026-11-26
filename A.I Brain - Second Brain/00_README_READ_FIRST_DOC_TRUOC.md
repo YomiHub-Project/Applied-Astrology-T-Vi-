@@ -23,27 +23,24 @@
 | 11 | `11_project_handover_process_quy_trinh_ban_giao_du_an.md` | ★ Quy trình bàn giao: checklist khi xong bản, khi dừng giữa chừng, khi chuyển giữa các tác nhân |
 | 12 | `12_session log_nhat_ky_phien_lam_viec.md` | ★ Nhật ký phiên làm việc (mới nhất trên cùng) – đọc mục đầu tiên để biết phiên trước dừng ở đâu |
 
-## Trạng thái dự án (18/11/2026)
+## Trạng thái dự án (26/11/2026)
 
-- **Phiên bản hiện tại: v0.0.6** – đã phát hành. Release: https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-/releases/tag/v0.0.6
-  - 12 tệp cài đặt + 6 video kiểm thử, 18/18 khớp SHA-256.
-- **Kiểm thử:** 54/54 trên 9 cấu hình:
-  - Galaxy Note 9 thật, emulator Android 17 và Android 6.0.
-  - Windows: portable, chế độ tương thích win7, Setup.exe, MSI, appxbundle.
-  - Không nạp module trình duyệt.
-- **Trang chủ:** https://kiritokmn1403.github.io/Applied-Astrology-T-Vi-/ (có mục Tải về `#download`) · **Chính sách quyền riêng tư:** `…/privacy.html`.
-- **Việc đang làm dở:** Google Antigravity dịch dần thư viện 611 bài sang 67 ngôn ngữ.
-  - Kết quả ghi vào `translations/`; xem tiến độ ở `translations/PROGRESS.md`.
-  - Ngày 18/11/2026 mới xong 1/13 chương tiếng Anh.
-  - Bản dịch **chưa** được đóng gói vào app.
+- **Phiên bản hiện tại: v0.0.7 – Yomi-Applied Astrology** (Yomi-Tử Vi Ứng Dụng).
+  - **Repo mới:** https://github.com/YomiHub-Project/Applied-Astrology-T-Vi- (chuyển từ `kiritokmn1403/…`, GitHub chuyển hướng link cũ). Release: `…/releases/tag/v0.0.7`.
+  - **Trang chủ:** https://yomihub-project.github.io/Applied-Astrology-T-Vi-/ (mục Tải về `#download`) · **Chính sách:** `…/privacy.html`.
+  - Tệp phát hành `Yomi-AppliedAstrology-0.0.7-*` (12 tệp), SHA-256 11/11 OK. Package/thư mục cài/`AppliedAstrology.exe`/khóa lưu trữ **không đổi**.
+- **Kiểm thử 0.0.7 (lượt 2 = bản phát hành):** Note 9, Android 17, Android 6.0 **56/56**; Windows portable/Win7/Setup/MSI/appx **55/56** – chỉ `46_perf_scroll` khi máy chậm (0.0.6 cùng lúc cũng không đạt; cùng lượt 0.0.6 ↔ 0.0.7 tương đương). Chi tiết: `TECHNICAL_UPDATE_NOTES.md` phần v0.0.7.
+- **Đã gỡ** thẻ "Mạng & VPN" (Kiệt yêu cầu bỏ hết công cụ mạng) – không thêm lại.
+- **Việc đang làm dở:** Antigravity dịch dần thư viện 611 bài → `translations/` (`translations/PROGRESS.md`); hạn mức mô hình Antigravity ~11% (làm mới 01/12/2026). Bản dịch chưa đóng gói vào app.
 - **Việc còn lại / ý tưởng bản sau:**
+  - Tạo dư địa cho cuộn Windows dưới tải (`ScrollWindowEx` / ít điều khiển hơn) để `46_perf_scroll` đạt cả khi máy bận.
   - Tích hợp bản dịch thư viện theo kiểu tải khi cần.
-  - Kiểm thử với VPN thật bật bên ngoài app.
-  - Xem lại `47_perf_modal` trên Windows (444 ms, chậm hơn 0.0.5 khoảng 80 ms).
+  - Bản 0.0.8: đặt `$PrevPre = "Yomi-AppliedAstrology"` trong script (xem `03` §7).
+- **Cấu trúc thư mục đã sắp xếp lại ở 0.0.7:** `build_scripts/archive/`, `reports/`, `_scratch/` (xem `10`).
 
 ## Người dùng & cách giao tiếp
 
-- Chủ dự án: **Kiệt** (GitHub `kiritokmn1403`). Luôn trả lời và ghi tài liệu **bằng tiếng Việt**.
+- Chủ dự án: **Kiệt** (GitHub `kiritokmn1403`; repo thuộc tổ chức `YomiHub-Project` từ 0.0.7). Luôn trả lời và ghi tài liệu **bằng tiếng Việt**.
 - Mỗi lần nhận yêu cầu cập nhật: **tóm tắt lại toàn bộ yêu cầu bằng tiếng Việt và chờ xác nhận** trước khi sửa code.
 - Kiệt muốn:
   - Thấy rõ tiến trình làm việc.
@@ -53,4 +50,4 @@
   - Có thống kê "tính năng mới / lỗi đã sửa so với bản trước".
 - Thông tin riêng tư (email, token, mật khẩu) **không bao giờ** ghi vào tài liệu, script hay commit.
 
-Cập nhật lần cuối: 18/11/2026 (v0.0.6) – sắp xếp lại A.I Brain thành 13 tệp (00–12) theo yêu cầu của Kiệt.
+Cập nhật lần cuối: 26/11/2026 (v0.0.7) – Claude: đổi tên Yomi-, repo YomiHub-Project, sắp xếp thư mục, bài học 0.0.7 (03 §7, 04 §8, 05, 07 §B2, 08 §8, 09 §7, 10, 11 §5).

@@ -1,0 +1,24 @@
+[
+ {
+  "v": "0.0.7",
+  "d": "2026-11-26",
+  "vi": [
+   "Đổi tên thành Yomi-Applied Astrology (Yomi-Tử Vi Ứng Dụng) trên đủ 68 ngôn ngữ; logo Yomi mới (vẽ vector trong ứng dụng, biểu tượng Android/Windows sinh từ logo gốc của YomiHub-Project).",
+   "Kiểm tra cập nhật, báo lỗi, giấy phép chuyển sang repo mới YomiHub-Project/Applied-Astrology-T-Vi-. Tên tệp cài đặt có tiền tố Yomi-; gói ứng dụng và dữ liệu giữ nguyên nên cài đè từ bản cũ không mất hồ sơ.",
+   "Gỡ bỏ thẻ \"Mạng & VPN\" (kiểm tra Cloudflare trace / IP / VPN) trong Cài đặt – ứng dụng không còn công cụ mạng nào.",
+   "Windows: cửa sổ hẹp (dưới 720 px) không còn bị cắt mất phần phải của thanh tiêu đề, thanh tab và hộp thoại; cửa sổ hẹp tự chuyển sang thanh tab phía dưới như trên điện thoại.",
+   "Âm lịch: ô chi tiết ngày không còn bị dính số và cắt chữ khi hiển thị 2 cột trên điện thoại (chế độ màn hình lớn) – nhóm Dương lịch và Âm lịch tự xuống dòng khi ô hẹp.",
+   "Bộ cài Setup.exe: lối tắt và mục Apps & features mang tên Yomi-Applied Astrology, tự dọn lối tắt cũ; thư mục cài giữ nguyên để nâng cấp tại chỗ. Biểu tượng .ico đủ cỡ 16–256 px (bản cũ chỉ có 1 cỡ 16 màu).",
+   "Tự kiểm thử 56 bước: thêm kiểm tra vùng an toàn (thanh trạng thái/điều hướng không che nội dung, kể cả cửa sổ hẹp trên Windows) và kiểm tra tên Yomi-/repo mới; bước kiểm tra mạng được thay bằng bước xác nhận đã gỡ công cụ mạng."
+  ],
+  "en": [
+   "Renamed to Yomi-Applied Astrology in all 68 languages; new Yomi logo (vector-drawn in the app, Android/Windows icons generated from the YomiHub-Project logo).",
+   "Update check, bug reports and licenses now point to the new repository YomiHub-Project/Applied-Astrology-T-Vi-. Installer files are prefixed Yomi-; the package ID and stored data are unchanged, so installing over an older version keeps your saved charts.",
+   "Removed the \"Network & VPN\" card (Cloudflare trace / IP / VPN check) from Settings – the app no longer contains any network tools.",
+   "Windows: narrow windows (under 720 px) no longer cut off the right side of the header, tab bar and dialogs; narrow windows switch to the bottom tab bar like on phones.",
+   "Lunar calendar: the day detail no longer runs the numbers together or cuts off text in the two-column layout on phones (large-screen mode) – the solar and lunar groups wrap when the panel is narrow.",
+   "Setup.exe: shortcuts and the Apps & features entry are named Yomi-Applied Astrology and old shortcuts are cleaned up; the install folder is kept so upgrades happen in place. The .ico now has every size from 16 to 256 px (the old one had a single 16-color size).",
+   "56-step self-test: adds a safe-area check (status/navigation bars never cover content, including narrow Windows windows) and a Yomi name/new repository check; the network check step is replaced by one that confirms the network tools are gone."
+  ]
+ }
+]

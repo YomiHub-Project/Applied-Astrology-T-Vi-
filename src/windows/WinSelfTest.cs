@@ -48,8 +48,9 @@ namespace AppliedAstrology
             Step("20_desktop_dex", done => { Set("desktop", true); Set("layout", "board"); f.ApplySettings(); f.Show("chart"); Rec("20_desktop_dex", f.IsDesktop && Find(f, "board") != null, "desktop=" + f.IsDesktop); done(); });
             Step("21_backup_export", done => { f.Show("settings"); var b = f.ExportBackup(); Rec("21_backup_export", b != null && Json.Arr(b["saved"]).Count > 0, ""); done(); });
             Step("22_backup_import", done => { var st = new Dictionary<string, object>(f.St); st["theme"] = "royal-gold"; bool ok = f.ImportBackup(Json.Stringify(Json.Map("app", "Applied Astrology", "settings", st))); Rec("22_backup_import", ok && f.G.Th.Id == "royal-gold", f.G.Th.Id); done(); });
-            Step("23_network_check", done => { f.Show("settings"); Click("sNet"); f.Delay(7000, () => { var o = Find(f, "netOut") as TextBlock; string s = o == null ? "" : o.Text; Rec("23_network_check", s.Length > 5 && s != f.I18n.T("net_checking"), s.Length > 140 ? s.Substring(0, 140) : s); done(); }); });
-            Step("24_calendar_view", done => { var n = DateTime.Now; f.CalY = n.Year; f.CalM = n.Month; f.CalD = n.Day; f.Show("calendar"); var mg = Find(f, "monthView") as MonthGrid; int dim = Lunar.DaysInMonth(f.CalM, f.CalY); Rec("24_calendar_view", mg != null && mg.Info(dim) != null && Find(f, "calDetail") != null, "days=" + dim + " today=" + f.CalD + "/" + f.CalM); done(); });
+            // v0.0.7: Kiệt yêu cầu bỏ hết cài đặt công cụ mạng → thẻ "Mạng" (Cloudflare trace / IP / VPN) phải không còn
+            Step("23_no_network_tools", done => { f.Show("settings"); bool gone = Find(f, "sNet") == null && Find(f, "netOut") == null; Rec("23_no_network_tools", gone, "networkCard=" + (gone ? "removed" : "present")); done(); });
+            Step("24_calendar_view", done => { var n = DateTime.Now; f.CalY = n.Year; f.CalM = n.Month; f.CalD = n.Day; f.Show("calendar"); var mg = Find(f, "monthView") as MonthGrid; int dim = Lunar.DaysInMonth(f.CalM, f.CalY); Application.DoEvents(); var big = Find(f, "calBig") as Box; bool fit = big != null && big.Width > 0 && big.Controls.Cast<Control>().All(c => c.Width > 0 && c.Right <= big.Width + 1); Rec("24_calendar_view", mg != null && mg.Info(dim) != null && Find(f, "calDetail") != null && fit, "days=" + dim + " today=" + f.CalD + "/" + f.CalM + " detail=" + (big == null ? 0 : big.Width) + " groups=" + (big == null ? "" : string.Join(",", big.Controls.Cast<Control>().Select(c => c.Left + "-" + c.Right + "@" + c.Top)))); done(); });
             Step("25_calendar_tet_2026", done => { f.CalY = 2026; f.CalM = 2; f.CalD = 17; f.Show("calendar"); var i = Cal.DayInfo(17, 2, 2026); Rec("25_calendar_tet_2026", i.Lunar.Day == 1 && i.Lunar.Month == 1 && i.Lunar.Year == 2026 && i.YearCC == "Bính Ngọ" && i.GoodHours.Count == 6 && i.Events.Count > 0, i.Lunar.Day + "/" + i.Lunar.Month + "/" + i.Lunar.Year + " " + i.DayCC + " | " + i.MonthCC + " | " + i.YearCC + " tiet=" + i.Tiet + " " + i.Than + " truc=" + i.Truc + " ev=" + (i.Events.Count > 0 ? i.Events[0].Name : "")); done(); });
             Step("26_calendar_convert", done =>
             {
@@ -175,6 +176,30 @@ namespace AppliedAstrology
                 var sw = Stopwatch.StartNew(); var r = f.Lib.Search("Thiên Lương Văn Xương"); long ms = sw.ElapsedMilliseconds;
                 Rec("54_library_warm", f.LibWarm && ms < 1200, "warm=" + f.LibWarm + " search=" + ms + "ms results=" + r.Count); done();
             });
+            // v0.0.7: thanh tiêu đề, thanh tab, vùng cuộn nằm trọn trong cửa sổ và không chồng nhau – ở cỡ thường VÀ cửa sổ hẹp (0.0.6 bị cắt khi < 720 px)
+            Step("55_safe_area", done =>
+            {
+                f.Show("settings"); Application.DoEvents(); string normal = SafeArea();
+                var oldSize = f.Size; var oldState = f.WindowState; if (oldState != FormWindowState.Normal) f.WindowState = FormWindowState.Normal;
+                f.Width = f.MinimumSize.Width + f.D(40); f.DoLayout(); Application.DoEvents(); string narrow = SafeArea(); bool narrowMode = !f.Wide;
+                f.Modal(f.I18n.T("s_about"), f.Body(f.I18n.T("s_about_d"))); Application.DoEvents(); var mb = f.Ov.BoxCtl; bool modalFits = mb != null && mb.Left >= 0 && mb.Right <= f.ClientSize.Width; f.CloseModal();
+                f.Size = oldSize; if (oldState != FormWindowState.Normal) f.WindowState = oldState; f.DoLayout(); Application.DoEvents();
+                Rec("55_safe_area", normal.StartsWith("OK") && narrow.StartsWith("OK") && narrowMode && modalFits, "normal: " + normal + " | narrow: " + narrow + " | modalFits=" + modalFits); done();
+            });
+            // v0.0.7: tên "Yomi-" ở đủ 68 ngôn ngữ + tiêu đề cửa sổ; kiểm tra cập nhật trỏ repo YomiHub-Project
+            Step("56_branding", done =>
+            {
+                int ok = f.I18n.Langs.Count(g => (f.I18n.TIn(g.Code, "app_name") ?? "").StartsWith("Yomi-"));
+                bool repo = Updater.API_LATEST.Contains("/repos/YomiHub-Project/Applied-Astrology-T-Vi-/") && Updater.REPO_URL.EndsWith("/YomiHub-Project/Applied-Astrology-T-Vi-");
+                Rec("56_branding", ok == f.I18n.Langs.Count && repo && f.Text.StartsWith("Yomi-"), "app_name Yomi-=" + ok + "/" + f.I18n.Langs.Count + " repo=" + repo + " title=" + f.Text); done();
+            });
+        }
+        string SafeArea()
+        {
+            var cr = f.ClientRectangle; Rectangle h = f.Header.Bounds, n = f.Nav.Bounds, s = f.Scroll.Bounds;
+            bool ok = cr.Width > 0 && h.Height > 0 && n.Height > 0 && s.Height > 0 && cr.Contains(h) && cr.Contains(n) && s.Right <= cr.Right && s.Bottom <= cr.Bottom
+                && !h.IntersectsWith(n) && !n.IntersectsWith(s) && !h.IntersectsWith(s);
+            return (ok ? "OK " : "BAD ") + cr.Width + "x" + cr.Height + " header=" + h.Y + ".." + h.Bottom + "/" + h.Right + " nav=" + n.Y + ".." + n.Bottom + "/" + n.Right + " scroll=" + s.Y + ".." + s.Bottom + (f.Wide ? " wide" : " narrow");
         }
         static int CountType(Control c, Type t) { int n = t.IsInstanceOfType(c) ? 1 : 0; foreach (Control k in c.Controls) n += CountType(k, t); return n; }
         static int ParentOf(Process p) { return 0; }
@@ -192,7 +217,7 @@ namespace AppliedAstrology
             try
             {
                 if (f.WindowState == FormWindowState.Minimized) { f.WindowState = FormWindowState.Normal; Application.DoEvents(); }
-                int bw = Math.Max(f.D(720), f.ClientSize.Width), bh = Math.Max(f.D(520), f.ClientSize.Height);
+                var ls = f.LayoutSize; int bw = ls.Width, bh = ls.Height;   // v0.0.7: ảnh chụp đúng kích thước cửa sổ
                 Application.DoEvents();
                 using (var b = new Bitmap(bw, bh))
                 {

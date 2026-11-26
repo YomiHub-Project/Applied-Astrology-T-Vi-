@@ -1,0 +1,23 @@
+﻿{
+    "device":  "emulator_Medium_Phone_API_37.0",
+    "prev":  {
+                 "what":  "0.0.6",
+                 "frames":  585,
+                 "janky":  54,
+                 "jankyPct":  9.23,
+                 "p50":  30,
+                 "p90":  42,
+                 "p95":  48,
+                 "p99":  69
+             },
+    "new":  {
+                "what":  "0.0.7",
+                "frames":  603,
+                "janky":  22,
+                "jankyPct":  3.65,
+                "p50":  17,
+                "p90":  30,
+                "p95":  34,
+                "p99":  44
+            }
+}

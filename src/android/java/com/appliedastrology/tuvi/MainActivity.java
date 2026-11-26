@@ -316,19 +316,36 @@ public class MainActivity extends Activity {
     @Override protected void onResume() { super.onResume(); if (sc != null && sc.updates != null) sc.updates.onResume(); }
 
     /** Biểu tượng ứng dụng (sao tám cánh + Âm Dương), vẽ native */
+    /**
+     * v0.0.7: logo Yomi-Applied Astrology (YomiHub-Project/Yomi-Logo) vẽ vector, hệ toạ độ 0..100 – cùng hình học với
+     * tools/make_icons_v7.py và Icons.Logo (C#). Shader/Path tạo một lần (quy tắc 07 §A2: không cấp phát trong onDraw).
+     */
     static final class Logo extends View {
+        static final float DISK_R = 41.5f, RING_R = 39.0f, RING_W = 1.2f, YY_OUT = 27.4f, YY_IN = 25.1f, DOT_OFF = 12.4f, DOT_R = 4.0f, CORNER = 15f;
         final android.graphics.Paint p = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
-        Logo(android.content.Context c) { super(c); }
+        final android.graphics.Paint grad = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+        final android.graphics.Path yin = new android.graphics.Path();
+        final android.graphics.RectF box = new android.graphics.RectF(0.3f, 0.3f, 99.7f, 99.7f);
+        Logo(android.content.Context c) {
+            super(c);
+            grad.setShader(new android.graphics.LinearGradient(15, 85, 85, 15, new int[]{0xFF1A9BB0, 0xFF1F7BD6, 0xFF5038CC}, new float[]{0f, .5f, 1f}, android.graphics.Shader.TileMode.CLAMP));
+            float r = YY_IN / 2f;
+            yin.addArc(new android.graphics.RectF(50 - YY_IN, 50 - YY_IN, 50 + YY_IN, 50 + YY_IN), -90, -180);   // nửa trái: trên → dưới
+            yin.arcTo(new android.graphics.RectF(50 - r, 50, 50 + r, 50 + YY_IN), 90, -180);                      // đầu dưới phồng sang phải
+            yin.arcTo(new android.graphics.RectF(50 - r, 50 - YY_IN, 50 + r, 50), 90, 180);                       // đầu trên lõm sang trái
+            yin.close();
+        }
         @Override protected void onDraw(android.graphics.Canvas c) {
-            float w = getWidth(), s = w / 100f; c.save(); c.scale(s, s);
-            p.setShader(new android.graphics.RadialGradient(50, 50, 50, 0xFF3B2A6B, 0xFF0A0518, android.graphics.Shader.TileMode.CLAMP)); c.drawCircle(50, 50, 48, p); p.setShader(null);
-            p.setStyle(android.graphics.Paint.Style.STROKE); p.setStrokeWidth(2); p.setColor(0xFFF2B84B); c.drawCircle(50, 50, 48, p); p.setStyle(android.graphics.Paint.Style.FILL);
-            android.graphics.Path st = new android.graphics.Path(); float[] pts = {50, 8, 56, 40, 88, 50, 56, 60, 50, 92, 44, 60, 12, 50, 44, 40};
-            st.moveTo(pts[0], pts[1]); for (int i = 2; i < pts.length; i += 2) st.lineTo(pts[i], pts[i + 1]); st.close();
-            p.setColor(0xE6F2B84B); c.drawPath(st, p);
-            p.setColor(0xFF0A0518); c.drawCircle(50, 50, 13, p); p.setStyle(android.graphics.Paint.Style.STROKE); p.setColor(0xFFFFE7A3); c.drawCircle(50, 50, 13, p); p.setStyle(android.graphics.Paint.Style.FILL);
-            android.graphics.Path yy = new android.graphics.Path(); yy.addArc(new android.graphics.RectF(37, 37, 63, 63), -90, 180); yy.arcTo(new android.graphics.RectF(43.5f, 50, 56.5f, 63), 90, 180); yy.arcTo(new android.graphics.RectF(43.5f, 37, 56.5f, 50), 90, -180); yy.close();
-            c.drawPath(yy, p); c.restore();
+            float s = Math.min(getWidth(), getHeight()) / 100f; c.save(); c.scale(s, s);
+            p.setStyle(android.graphics.Paint.Style.FILL); p.setColor(0xFFFFFFFF); c.drawRoundRect(box, CORNER, CORNER, p);
+            p.setStyle(android.graphics.Paint.Style.STROKE); p.setStrokeWidth(0.6f); p.setColor(0xFFD9D9DE); c.drawRoundRect(box, CORNER, CORNER, p);
+            c.drawCircle(50, 50, DISK_R, grad);
+            p.setStrokeWidth(RING_W); p.setColor(0xFFFFFFFF); c.drawCircle(50, 50, RING_R - RING_W / 2, p);
+            p.setStyle(android.graphics.Paint.Style.FILL); c.drawCircle(50, 50, YY_OUT, p);
+            c.drawPath(yin, grad);
+            c.drawCircle(50, 50 - DOT_OFF, DOT_R, grad);
+            c.drawCircle(50, 50 + DOT_OFF, DOT_R, p);
+            c.restore();
         }
     }
     /** Biểu tượng thanh tab vẽ bằng Path (bản 0.0.3 dùng SVG vì Samsung vẽ ☾ ☯ thành emoji) */

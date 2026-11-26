@@ -15,20 +15,20 @@ using System.Windows.Forms;
 using AppliedAstrology.Core;
 using Microsoft.Win32;
 
-[assembly: AssemblyTitle("Applied Astrology")]
-[assembly: AssemblyProduct("Applied Astrology (Tử Vi Ứng Dụng)")]
+[assembly: AssemblyTitle("Yomi-Applied Astrology")]
+[assembly: AssemblyProduct("Yomi-Applied Astrology (Yomi-Tử Vi Ứng Dụng)")]
 [assembly: AssemblyDescription("Applied Astrology - Tử Vi Ứng Dụng (Bửu Đình) - native Windows app")]
 [assembly: AssemblyCompany("Applied Astrology")]
 [assembly: AssemblyCopyright("Applied Astrology contributors (GPL-3.0)")]
-[assembly: AssemblyVersion("0.0.6.0")]
-[assembly: AssemblyFileVersion("0.0.6.0")]
+[assembly: AssemblyVersion("0.0.7.0")]
+[assembly: AssemblyFileVersion("0.0.7.0")]
 [assembly: ComVisible(false)]
 
 namespace AppliedAstrology
 {
     static class Program
     {
-        internal const string Version = "0.0.6", BuildDate = "2026-11-18";
+        internal const string Version = "0.0.7", BuildDate = "2026-11-26";
         internal static string BaseDir = AppDomain.CurrentDomain.BaseDirectory, DataDir, TestOut, Compat = "";
         internal static bool SelfTest;
         [STAThread]
@@ -111,7 +111,7 @@ namespace AppliedAstrology
         {
             try
             {
-                string txt = "Applied Astrology " + Program.Version + " (native)\r\nOS: " + Environment.OSVersion.VersionString + (Environment.Is64BitOperatingSystem ? " 64-bit" : " 32-bit") + "\r\nProcess: " + ProcArch() + "\r\nInstall: " + InstallKind() + "\r\nWhere: " + where + "\r\nTime: " + DateTime.Now.ToString("s") + "\r\n\r\n" + (ex == null ? "(unknown)" : ex.ToString());
+                string txt = "Yomi-Applied Astrology " + Program.Version + " (native)\r\nOS: " + Environment.OSVersion.VersionString + (Environment.Is64BitOperatingSystem ? " 64-bit" : " 32-bit") + "\r\nProcess: " + ProcArch() + "\r\nInstall: " + InstallKind() + "\r\nWhere: " + where + "\r\nTime: " + DateTime.Now.ToString("s") + "\r\n\r\n" + (ex == null ? "(unknown)" : ex.ToString());
                 File.WriteAllText(Path.Combine(CrashDir, "crash_" + DateTime.Now.ToString("yyyyMMdd_HHmmss_fff") + ".txt"), txt, Encoding.UTF8);
                 Log("CRASH " + where + " " + (ex == null ? "" : ex.Message));
             }
@@ -171,7 +171,7 @@ namespace AppliedAstrology
     /// <summary>Tải & cài bản cập nhật (Setup.exe / MSI theo kiến trúc / portable zip / appxbundle)</summary>
     static class Updater
     {
-        internal const string OWNER = "kiritokmn1403", REPO = "Applied-Astrology-T-Vi-";
+        internal const string OWNER = "YomiHub-Project", REPO = "Applied-Astrology-T-Vi-";   // v0.0.7: repo chuyển sang tổ chức YomiHub-Project
         internal static readonly string REPO_URL = "https://github.com/" + OWNER + "/" + REPO, RELEASES_URL = REPO_URL + "/releases", API_LATEST = "https://api.github.com/repos/" + OWNER + "/" + REPO + "/releases/latest";
         internal static volatile string State = "idle", Error = "", PathDone = ""; internal static long Got, Total;
         internal static Dictionary<string, object> Release, Asset; internal static bool Newer; internal static string LastMsg = "", CheckState = "";
@@ -253,7 +253,7 @@ namespace AppliedAstrology
         internal static string DebugInfo(MainForm f)
         {
             var s = new StringBuilder();
-            s.Append("App: Applied Astrology ").Append(Program.Version).Append(" (build ").Append(Program.BuildDate).Append(", native)\n");
+            s.Append("App: Yomi-Applied Astrology ").Append(Program.Version).Append(" (build ").Append(Program.BuildDate).Append(", native)\n");
             s.Append("Platform: windows / ").Append(Host.InstallKind()).Append("\nOS: ").Append(Host.OsName()).Append("\nProcess: ").Append(Host.ProcArch()).Append(" · .NET CLR ").Append(Environment.Version);
             s.Append("\nEngine: ").Append(Host.Engine()).Append("\nLanguage: ").Append(f.I18n.Current).Append(" · Screen: ").Append(Screen.PrimaryScreen.Bounds.Width).Append('x').Append(Screen.PrimaryScreen.Bounds.Height).Append(" @").Append(f.Dpi.ToString("0.##"));
             s.Append("\nLiquid Glass: ").Append(f.S("lgMode")).Append(" · Window: ").Append(f.ClientSize.Width).Append('x').Append(f.ClientSize.Height);
@@ -266,7 +266,7 @@ namespace AppliedAstrology
             return REPO_URL + "/issues/new?title=" + Uri.EscapeDataString("[Bug] ") + "&body=" + Uri.EscapeDataString(body.Substring(0, Math.Min(6000, body.Length)));
         }
         internal static readonly string[][] LICENSES = {
-            new[] { "Applied Astrology", "GPL-3.0", REPO_URL }, new[] { "Âm lịch Việt Nam – thuật toán Hồ Ngọc Đức", "Free for non-commercial use", "https://www.informatik.uni-leipzig.de/~duc/amlich/" },
+            new[] { "Yomi-Applied Astrology", "GPL-3.0", REPO_URL }, new[] { "Âm lịch Việt Nam – thuật toán Hồ Ngọc Đức", "Free for non-commercial use", "https://www.informatik.uni-leipzig.de/~duc/amlich/" },
             new[] { "hochanh/amlich, copthuy/amlich, wolfhong/LunarCalendar (giờ hoàng đạo, tiết khí, ngày lễ)", "MIT", "https://github.com/copthuy/amlich" },
             new[] { "QR Code generator – Project Nayuki", "MIT", "https://github.com/nayuki/QR-Code-generator" },
             new[] { "archisvaze/liquid-glass (hồ sơ khúc xạ, viền phản xạ)", "MIT", "https://github.com/archisvaze/liquid-glass" },

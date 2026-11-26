@@ -38,6 +38,13 @@ Vi phạm một quy tắc = nguy cơ lỗi cũ quay lại. Mỗi quy tắc đề
 21. **Thêm kết nối mạng mới ⇒ cập nhật `docs/privacy.html`** (mục 3 / 3b).
 22. Sửa script/tệp lớn bằng **script biến đổi có `assert`** (thay đúng chuỗi, báo lỗi nếu không tìm thấy); không gõ lại cả tệp từ đầu ra công cụ (có thể bị cắt).
 
+## B2. Bổ sung v0.0.7
+22a. **Bố cục Windows theo `LayoutSize`** (kích thước thật của cửa sổ), không theo `GlassSize`; `GlassSize` chỉ dùng cho ảnh nền kính.
+22b. **Hàng có nhiều khối mà vùng chứa có thể hẹp** (2 cột, cửa sổ hẹp, chữ dài ở ngôn ngữ khác) phải dùng layout tự xuống dòng (`Ui.Flow` / `Box.Dir.Wrap`), không dùng hàng cứng có trọng số.
+22c. **Đổi tên/thương hiệu chỉ đổi tên hiển thị**; không đổi package, AppX Identity, MSI UpgradeCode, thư mục cài, tên exe, khóa ARP, khóa lưu trữ.
+22d. **Không thêm công cụ mạng** (kiểm tra IP/VPN/DNS/proxy…) – Kiệt yêu cầu bỏ ở 0.0.7. Kết nối duy nhất app tự làm: GitHub API `releases/latest` + tải tệp cập nhật.
+22e. Mỗi lượt kiểm thử **xem ảnh selftest** của ít nhất 1 máy Android + 1 gói Windows (lỗi bố cục không làm FAIL bước nào).
+
 ## C. Bảo mật & riêng tư
 23. **Không bao giờ in, ghi hay commit**: token GitHub, mật khẩu keystore/pfx, `*.jks`, `*.pfx`, `keystore-password.txt`.
 24. **Không ghi email hay thông tin cá nhân của Kiệt** vào script, tài liệu, commit message. Danh tính git lấy từ cấu hình máy; dự phòng dùng `<owner>@users.noreply.github.com`.
