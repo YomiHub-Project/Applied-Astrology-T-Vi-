@@ -50,7 +50,7 @@
 | **da** | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | 17.131 | 18/11/2026 23:10 |
 | **de** | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | 20.817 | 18/11/2026 23:10 |
 | **el** | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | 22.646 | 18/11/2026 23:10 |
-| **en** | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | 22.575 | 18/11/2026 23:10 |
+| **en** | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ✅ | ✅ | 22.575 | 26/11/2026 |
 | **eo** | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | 22.531 | 18/11/2026 23:10 |
 | **es** | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | 20.613 | 18/11/2026 23:10 |
 | **es-419** | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ | 20.613 | 18/11/2026 23:10 |
@@ -109,4 +109,9 @@
 
 ## 3. TỔNG KẾT BƯỚC ĐẦU
 - **Chương 07 hoàn thành 100%:** 67/67 ngôn ngữ, 536 lượt bài dịch, 1.290.308 ký tự.
-- **Tiêu chuẩn kiểm thử:** 100% tệp parse JSON thành công, đúng 8 bài, không bài rỗng, giữ trọn vẹn thuật ngữ gốc trong ngoặc đơn ở lần xuất hiện đầu.
+- **Tiến độ tiếng Anh (`en`) cập nhật 26/11/2026:**
+  - **Chương 07 (`07.json`):** ✅ 8/8 bài, 22.575 ký tự nội dung.
+  - **Chương 12 (`12.json` - 2 Chính Tinh):** ✅ 41/41 bài (ghép `12_part1.json` [21 bài] + `12_part2.json` [20 bài]), 259.742 ký tự nội dung (262.512 ký tự tệp JSON), đạt chuẩn kiểm thử `JSON.parse`.
+  - **Chương 13 (`13.json` - Các Bộ Sao):** ✅ 60/60 bài, 336.319 ký tự nội dung (341.512 ký tự tệp JSON), đã kiểm thử `JSON.parse` hợp lệ, không rỗng.
+  - **Tổng `en` đã hoàn thành:** 3/13 chương (07, 12, 13 — 109/611 bài, 618.636 ký tự nội dung).
+- **Tiêu chuẩn kiểm thử:** 100% tệp parse JSON thành công, đúng số lượng bài, không bài rỗng, giữ trọn vẹn thuật ngữ gốc trong ngoặc đơn ở lần xuất hiện đầu.

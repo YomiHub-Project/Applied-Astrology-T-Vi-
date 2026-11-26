@@ -96,3 +96,17 @@ Tổng cộng **7 bản ghi release** trả về từ API (6 bản đã xuất b
 - **Tuân thủ nội dung**: Không nhắc tới tính năng kiểm tra mạng Cloudflare/VPN, không chứa tuyên bố phóng đại và không còn liên kết `kiritokmn1403`.
 
 AG_DONE_AE
+
+---
+
+## Task F: Tiếp tục dịch thư viện (26/11/2026)
+
+- **Chương 12 (`en` — `2-chinh-tinh` / `src/web/data/lib_12.js`, 41 bài):**
+  - Đã đối chiếu `translations/glossary.json` và văn phong `translations/lib/en/12_part1.json` (21 bài đầu, chỉ mục `0..20`), dịch hoàn chỉnh 20 bài còn lại (chỉ mục `21..40`) sang tiếng Anh vào `translations/lib/en/12_part2.json` (giữ thuật ngữ gốc tiếng Việt trong ngoặc đơn ở lần xuất hiện đầu), sau đó ghép `12_part1.json` + `12_part2.json` thành `translations/lib/en/12.json`.
+  - Kiểm thử bằng Node.js `JSON.parse`: hợp lệ, đủ **41/41** cặp `[title, body]`, `0` chuỗi rỗng, không có đoạn văn tiếng Việt bị sót; tổng **259.742** ký tự nội dung (**262.512** ký tự tệp JSON).
+- **Chương 13 (`en` — `translations/lib/en/13.json`):**
+  - Kiểm thử bằng Node.js `JSON.parse`: hợp lệ, đủ **60/60** cặp `[title, body]`, `0` chuỗi rỗng, không có đoạn văn tiếng Việt bị sót; tổng **336.319** ký tự nội dung (**341.512** ký tự tệp JSON).
+- **Cập nhật tiến độ (`translations/PROGRESS.md`):**
+  - Đã đánh dấu `✅` cho `C12` và `C13` ở hàng `en` kèm số ký tự và mốc thời gian `26/11/2026`.
+  - Tiến độ `en` hiện tại: hoàn thành **3/13 chương** (`C07` 8 bài / 22.575 ký tự, `C12` 41 bài / 259.742 ký tự, `C13` 60 bài / 336.319 ký tự — tổng **109/611** bài, **618.636** ký tự nội dung).
+- **Trạng thái quota:** Đã hoàn tất trọn vẹn Chương 12 & kiểm tra Chương 13 cho `en`. Hạn mức mô hình hiện còn **6%** (sát ngưỡng dừng 5%), nên tạm dừng sạch tại đây để không bị ngắt giữa chừng chương tiếp theo (`zh-CN` / `ja` / `ko` / `en` C04). Không commit/push.

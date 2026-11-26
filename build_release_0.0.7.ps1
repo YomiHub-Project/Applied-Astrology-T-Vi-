@@ -915,7 +915,7 @@ if ($Phase -in @("all", "publish") -and -not $NoPublish) {
         $tok = Get-GhToken; if (-not $tok) { throw "no GitHub credential" }
         $h = @{ Authorization = "token $tok"; "User-Agent" = "AppliedAstrology-release"; Accept = "application/vnd.github+json" }
         $api = "https://api.github.com/repos/$Owner/$RepoName"
-        $site = "https://$Owner.github.io/$RepoName/"
+        $site = "https://$($Owner.ToLowerInvariant()).github.io/$RepoName/"   # v0.0.7: canonical lower-case Pages host (YomiHub-Project -> yomihub-project)
         $pg = $null; try { $pg = Invoke-RestMethod -Headers $h -Uri "$api/pages" -Method Get } catch { }
         $src = @{ source = @{ branch = "main"; path = "/docs" } } | ConvertTo-Json -Depth 4
         if (-not $pg) { try { $pg = Invoke-RestMethod -Headers $h -Uri "$api/pages" -Method Post -Body $src -ContentType "application/json" ; Say "  GitHub Pages enabled (main /docs)" "OK" } catch { Say "  enable Pages failed: $($_.ErrorDetails.Message)" "ERR" } }
