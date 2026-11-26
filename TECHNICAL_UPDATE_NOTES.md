@@ -1044,5 +1044,9 @@ d9ce2e408a6ce3ddf8d080164291ad013686cfc47bd9992d23297f2475128fce *Yomi-AppliedAs
 c98ded5d21b9065d2c9dd152ab631c522cf9845c7aedb4a35883a89e50f74acb *Yomi-AppliedAstrology-0.0.7-x86_64.apk
 ```
 
-## 7. Phát hành
-- (điền sau khi chạy `PUBLISH_v0.0.7.bat`)
+## 7. Phát hành (26/11/2026 11:33–11:40, `PUBLISH_v0.0.7.bat`)
+- Bước 30: `git remote set-url origin` → `https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-.git`; commit `b7c566f` (930 tệp: mã, tài liệu, ảnh kiểm thử, bản dịch, tệp chuyển sang `build_scripts/`/`reports/`), push `c36ec82..b7c566f HEAD -> main` (không force-push), tag `v0.0.7`.
+- Bước 31: Release **v0.0.7** "Yomi-Applied Astrology v0.0.7" – 17 tệp (12 tệp cài đặt + 5 video kiểm thử), **17/17 verified SHA-256**: https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/releases/tag/v0.0.7
+- Bước 32: GitHub Pages (main `/docs`) build xong; Trang chủ HTTP 200 (38.445 B), Chính sách HTTP 200 (17.601 B); About Website = Pages.
+- Kiểm tra độc lập từ bên ngoài: 12/12 link `releases/download/v0.0.7/…` trả **206**; README trên `main` là bản mới; trình duyệt tích hợp: Trang chủ mục Tải về hiện v0.0.7 + dung lượng; **API repo cũ** `api.github.com/repos/kiritokmn1403/Applied-Astrology-T-Vi-/releases/latest` được chuyển hướng → `v0.0.7`, 17 tệp, có `Yomi-AppliedAstrology-0.0.7-arm64-v8a.apk` → app 0.0.6 tự nhận bản cập nhật.
+- Sau phát hành: thay biểu tượng `☯` đầu trang Trang chủ/Chính sách bằng logo Yomi vector + favicon; chạy `PUBLISH_v0.0.7.bat` lần 2 để đẩy tài liệu cuối (tệp Release trùng SHA-256 được bỏ qua).
