@@ -1078,4 +1078,6 @@ c98ded5d21b9065d2c9dd152ab631c522cf9845c7aedb4a35883a89e50f74acb *Yomi-AppliedAs
 
 ## 4. Push
 - Cloud không có quyền ghi 2 repo (GitHub App chưa cài cho tổ chức YomiHub-Project); máy ảo `device_bash` không ra được GitHub → push bằng git trên Windows qua `D:\yh\aaweb\PUSH_*.bat` (Git Credential Manager), chạy bằng File Explorer.
-
+- Repo app: `ca66777..76f91d7` (17 tệp). PowerShell 5.1 coi cảnh báo LF→CRLF của `git add` là lỗi khi `$ErrorActionPreference = "Stop"` → chạy git ở chế độ `Continue`, chỉ dựa vào mã thoát.
+- About: lần đầu 422 (mô tả 406 ký tự > 350); rút gọn còn 242 ký tự → homepage = `https://yomihub-project.github.io/Yomi-Website/applied-astrology/` (kiểm qua API). Bước 32 của script sửa theo.
+- Link cũ: `yomihub-project.github.io/Applied-Astrology-T-Vi-/#download` → `applied-astrology/download.html`; `…/privacy.html` → `applied-astrology/privacy.html` (thử trên trình duyệt tích hợp).
