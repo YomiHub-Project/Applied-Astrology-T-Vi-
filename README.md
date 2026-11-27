@@ -22,14 +22,21 @@
     <br>
 </p>
 
-🏠 **Trang chủ:** https://yomihub-project.github.io/Yomi-Website/applied-astrology/ · ⬇️ **Tải xuống:** https://yomihub-project.github.io/Yomi-Website/applied-astrology/download.html · 📖 **Hướng dẫn sử dụng:** https://yomihub-project.github.io/Yomi-Website/applied-astrology/guide.html · 🔒 **Chính sách quyền riêng tư:** https://yomihub-project.github.io/Yomi-Website/applied-astrology/privacy.html
+## 🌐 Website <a name = "website"></a>
 
-> Bản WordPress (cùng giao diện): https://yomihubproject.wordpress.com/tu-vi-ung-dung/ · English: https://yomihubproject.wordpress.com/applied-astrology/
->
-> Website đã chuyển sang repo [YomiHub-Project/Yomi-Website](https://github.com/YomiHub-Project/Yomi-Website) (thư mục `applied-astrology/`) ngày 27/11/2026; địa chỉ cũ `https://yomihub-project.github.io/Applied-Astrology-T-Vi-/` tự chuyển hướng.
+| Trang | GitHub Pages (Việt/Anh, nút đổi ngôn ngữ) | WordPress – Tiếng Việt | WordPress – English |
+|---|---|---|---|
+| 🏠 Trang Chủ | [index.html](https://yomihub-project.github.io/Yomi-Website/applied-astrology/) | [tu-vi-ung-dung](https://yomihubproject.wordpress.com/tu-vi-ung-dung/) | [applied-astrology](https://yomihubproject.wordpress.com/applied-astrology/) |
+| ⬇️ Tải Xuống | [download.html](https://yomihub-project.github.io/Yomi-Website/applied-astrology/download.html) | [tai-xuong](https://yomihubproject.wordpress.com/tu-vi-ung-dung/tai-xuong/) | [download](https://yomihubproject.wordpress.com/applied-astrology/download/) |
+| 📖 Hướng Dẫn Sử Dụng | [guide.html](https://yomihub-project.github.io/Yomi-Website/applied-astrology/guide.html) | [huong-dan](https://yomihubproject.wordpress.com/tu-vi-ung-dung/huong-dan/) | [guide](https://yomihubproject.wordpress.com/applied-astrology/guide/) |
+| 🔒 Chính Sách Quyền Riêng Tư | [privacy.html](https://yomihub-project.github.io/Yomi-Website/applied-astrology/privacy.html) | [chinh-sach-quyen-rieng-tu](https://yomihubproject.wordpress.com/tu-vi-ung-dung/chinh-sach-quyen-rieng-tu/) | [privacy](https://yomihubproject.wordpress.com/applied-astrology/privacy/) |
+
+- Mã nguồn website: repo [YomiHub-Project/Yomi-Website](https://github.com/YomiHub-Project/Yomi-Website), thư mục `applied-astrology/`; bản WordPress sinh từ đó bằng `tools/wp_inline_aa.py` (cùng giao diện, mỗi trang một bản Việt và một bản Anh).
+- Từ 27/11/2026 website không còn nằm trong repo này; địa chỉ cũ `https://yomihub-project.github.io/Applied-Astrology-T-Vi-/` (kể cả `#download`) tự chuyển hướng sang trang mới.
 
 ## 📝 Mục lục
 
+- [Website](#website)
 - [Giới thiệu](#about)
 - [Tải về – v0.0.7](#download)
 - [Bắt đầu (build từ mã nguồn)](#getting_started)
@@ -125,7 +132,7 @@ src/windows/        App Windows native (C# WinForms + GDI+, .NET 4.5) + Setup.cs
 src/web/            Dữ liệu gốc (thư viện, 68 ngôn ngữ) và engine JS chuẩn để đối chiếu
 assets/             Logo Yomi (nguồn PNG, SVG vector, PNG các cỡ, app_icon.ico)
 tools/              build_native_data.js, i18n_v4…v7, make_icons_v7.py, tests/, zip_recompress.js + zopfli
-docs/               Trang chủ (index.html), Chính sách quyền riêng tư (privacy.html), RELEASE_NOTES_<ver>.md
+docs/               RELEASE_NOTES_<ver>.md; index.html + privacy.html chỉ còn là trang chuyển hướng sang website mới
 translations/       Bản dịch thư viện Bửu Đình (đang làm dần, xem translations/PROGRESS.md)
 build_scripts/      archive/: script các bản cũ (0.0.2 → 0.0.6)
 reports/            work_progress/ (nhật ký tiến độ), antigravity/ (báo cáo tác nhân)
@@ -171,7 +178,7 @@ Báo cáo đầy đủ: [`test_reports/0.0.7/TEST_REPORT.md`](test_reports/0.0.7
 
 ## 🎈 Tính năng & cách dùng <a name="usage"></a>
 
-📖 Hướng dẫn chi tiết từng bước (cài đặt, lập lá số, Âm lịch, thư viện, luận giải, cài đặt, sao lưu, câu hỏi thường gặp): **[Hướng Dẫn Sử Dụng](https://yomihub-project.github.io/Yomi-Website/applied-astrology/guide.html)**.
+📖 Hướng dẫn chi tiết từng bước (cài đặt, lập lá số, Âm lịch, thư viện, luận giải, cài đặt, sao lưu, câu hỏi thường gặp): **[Hướng Dẫn Sử Dụng](https://yomihub-project.github.io/Yomi-Website/applied-astrology/guide.html)** (WordPress: [Tiếng Việt](https://yomihubproject.wordpress.com/tu-vi-ung-dung/huong-dan/) · [English](https://yomihubproject.wordpress.com/applied-astrology/guide/)).
 
 - **Lập lá số Tử Vi**: nhập ngày giờ Dương hoặc Âm lịch (có tháng nhuận); 14 chính tinh kèm Miếu/Vượng/Đắc/Bình/Hãm, hơn 70 phụ tinh, Tứ Hóa, Tuần/Triệt, vòng Tràng Sinh/Bác Sĩ/Thái Tuế, đại hạn, tiểu hạn, sao lưu niên, Mệnh chủ/Thân chủ; 6 màu giấy lót nền như phần mềm gốc.
 - **Âm Lịch**: lịch tháng Âm Dương, Can Chi, nạp âm, 24 tiết khí, ngày Hoàng đạo/Hắc đạo, 12 Trực, giờ hoàng đạo, ngày lễ; đổi Dương ↔ Âm; tra Lục Thập Hoa Giáp; lập lá số từ một ngày bất kỳ.
@@ -190,7 +197,8 @@ Báo cáo đầy đủ: [`test_reports/0.0.7/TEST_REPORT.md`](test_reports/0.0.7
 2. Android: javac → d8 → clang (3 ABI) → aapt2 → nén zopfli → zipalign → apksigner.
 3. Windows: csc → portable.zip → Setup.exe (ký) → appxbundle (x86/x64/arm64) → MSI x86/x64/arm64 (WiX) → `SHA256SUMS-<ver>.txt`.
 4. Kiểm thử trên thiết bị USB, emulator Android mới nhất và Android 6.0, Windows (portable, chế độ tương thích Windows 7, Setup.exe nâng cấp, MSI, appx).
-5. `PUBLISH_v0.0.7.bat`: git commit/push → GitHub Release (tải lên + xác minh SHA-256 từng tệp) → GitHub Pages + mục About.
+5. `PUBLISH_v0.0.7.bat`: git commit/push → GitHub Release (tải lên + xác minh SHA-256 từng tệp) → mục About trỏ về website.
+6. Website (làm riêng, không nằm trong script): sửa `applied-astrology/download.html` trong repo Yomi-Website (phiên bản, tên tệp, dung lượng, bản cũ), chạy `python3 tools/wp_inline_aa.py . wp-export/applied-astrology`, push repo đó rồi cập nhật 8 trang WordPress.
 
 ```bat
 BUILD_v0.0.7.bat      REM build + kiểm thử + phát hành
