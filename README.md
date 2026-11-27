@@ -24,6 +24,8 @@
 
 🏠 **Trang chủ:** https://yomihub-project.github.io/Yomi-Website/applied-astrology/ · ⬇️ **Tải xuống:** https://yomihub-project.github.io/Yomi-Website/applied-astrology/download.html · 📖 **Hướng dẫn sử dụng:** https://yomihub-project.github.io/Yomi-Website/applied-astrology/guide.html · 🔒 **Chính sách quyền riêng tư:** https://yomihub-project.github.io/Yomi-Website/applied-astrology/privacy.html
 
+> Bản WordPress (cùng giao diện): https://yomihubproject.wordpress.com/tu-vi-ung-dung/ · English: https://yomihubproject.wordpress.com/applied-astrology/
+>
 > Website đã chuyển sang repo [YomiHub-Project/Yomi-Website](https://github.com/YomiHub-Project/Yomi-Website) (thư mục `applied-astrology/`) ngày 27/11/2026; địa chỉ cũ `https://yomihub-project.github.io/Applied-Astrology-T-Vi-/` tự chuyển hướng.
 
 ## 📝 Mục lục

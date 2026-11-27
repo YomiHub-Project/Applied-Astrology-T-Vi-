@@ -95,3 +95,7 @@
 - Repo app: `docs/index.html`, `docs/privacy.html` là trang chuyển hướng (meta refresh + JS; `#download` → `download.html`). Pages vẫn bật ở main `/docs` để link cũ hoạt động. `docs/RELEASE_NOTES_*.md` giữ nguyên.
 - Footer Trang Chủ YomiHub (`index.html`, `en/index.html`) có liên kết sang site Tử Vi; sửa trang YomiHub ⇒ chạy `python3 tools/wp_inline.py . wp-export` của repo Yomi-Website để cập nhật bản WordPress.
 - Cloud **không** push được 2 repo (GitHub App chưa cài cho tổ chức) → push bằng git trên Windows (Git Credential Manager), như bước 30.
+- **WordPress** (27/11/2026): site `yomihubproject.wordpress.com` (gói Free, cùng site với YomiHub). 8 trang mẫu *Blank* (`template-blank`): `/tu-vi-ung-dung/` (id 53) + con `tai-xuong` 55, `huong-dan` 56, `chinh-sach-quyen-rieng-tu` 57; `/applied-astrology/` (58) + `download` 59, `guide` 60, `privacy` 61.
+  - Nội dung: `python3 tools/wp_inline_aa.py . wp-export/applied-astrology` trong repo Yomi-Website (style nội tuyến, tách vi/en). WordPress.com chỉ bỏ `overflow-x`; chữ gradient đã đổi sang màu đặc vì kses lọc `background-clip`.
+  - Cập nhật (mỗi bản mới, sau khi sửa `download.html`): chạy lại lệnh trên, push Yomi-Website, rồi trong Cốc Cốc (tiện ích Claude, đã đăng nhập) mở `…/wp-admin/edit.php?post_type=page` và gọi `wp.apiFetch({path:'/wp/v2/pages/<id>', method:'POST', data:{content}})` với nội dung lấy từ `raw.githubusercontent.com/YomiHub-Project/Yomi-Website/<commit>/wp-export/applied-astrology/<vi|en>_<trang>.html`.
+
