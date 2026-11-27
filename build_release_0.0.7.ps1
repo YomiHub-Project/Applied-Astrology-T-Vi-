@@ -6,6 +6,7 @@
 #  v0.0.6 = Windows scroll/tab/search lag fixed (unscaled background, visible-only repaint, paged results, library warm-up),
 #           54-step selftest, Android 6 emulator kept awake during selftest, Windows 0.0.5 vs 0.0.6 performance table,
 #           GitHub Pages (docs/index.html home page + docs/privacy.html) published and set as the repository About website.
+#           (27/11/2026: website moved to YomiHub-Project/Yomi-Website/applied-astrology/; docs/*.html are redirects; step 32 sets About to the new site.)
 #           git identity comes from the machine git config (GitHub Desktop) - no e-mail address stored in this script.
 #  v0.0.7 = renamed Yomi-Applied Astrology (68 languages), Yomi logo (vector in-app + icons/ico/appx/mipmap), repository moved to
 #           YomiHub-Project/Applied-Astrology-T-Vi- (update check, release, Pages, About), output files prefixed "Yomi-",
@@ -911,17 +912,21 @@ if ($Phase -in @("all", "publish") -and -not $NoPublish) {
         Say "  Release: $($rel.html_url)" "OK"
     }
     # v0.0.6: home page + privacy policy (docs/index.html, docs/privacy.html) on GitHub Pages, set as the repository "About" website
+    # 27/11/2026: the website moved to YomiHub-Project/Yomi-Website, folder applied-astrology/ (Trang Chu, Tai Xuong, Huong Dan, Chinh Sach).
+    #   docs/index.html + docs/privacy.html of this repo are now redirect pages (Pages stays on main /docs so old links keep working).
+    #   The download links are edited in Yomi-Website/applied-astrology/download.html (pushed from the Yomi-Website clone, not by this script).
     Step "32_github_pages_about" {
         $tok = Get-GhToken; if (-not $tok) { throw "no GitHub credential" }
         $h = @{ Authorization = "token $tok"; "User-Agent" = "AppliedAstrology-release"; Accept = "application/vnd.github+json" }
         $api = "https://api.github.com/repos/$Owner/$RepoName"
-        $site = "https://$($Owner.ToLowerInvariant()).github.io/$RepoName/"   # v0.0.7: canonical lower-case Pages host (YomiHub-Project -> yomihub-project)
+        $oldSite = "https://$($Owner.ToLowerInvariant()).github.io/$RepoName/"   # v0.0.7: canonical lower-case Pages host (YomiHub-Project -> yomihub-project); now redirect only
+        $site = "https://$($Owner.ToLowerInvariant()).github.io/Yomi-Website/applied-astrology/"   # 27/11/2026: website moved to the Yomi-Website repo
         $pg = $null; try { $pg = Invoke-RestMethod -Headers $h -Uri "$api/pages" -Method Get } catch { }
         $src = @{ source = @{ branch = "main"; path = "/docs" } } | ConvertTo-Json -Depth 4
         if (-not $pg) { try { $pg = Invoke-RestMethod -Headers $h -Uri "$api/pages" -Method Post -Body $src -ContentType "application/json" ; Say "  GitHub Pages enabled (main /docs)" "OK" } catch { Say "  enable Pages failed: $($_.ErrorDetails.Message)" "ERR" } }
         elseif ($pg.source.path -ne "/docs" -or $pg.source.branch -ne "main") { try { Invoke-RestMethod -Headers $h -Uri "$api/pages" -Method Put -Body $src -ContentType "application/json" | Out-Null; Say "  GitHub Pages source set to main /docs" "OK" } catch { Say "  update Pages failed: $($_.ErrorDetails.Message)" "ERR" } }
         else { Say "  GitHub Pages already on main /docs: $($pg.html_url)" "OK" }
-        $about = @{ homepage = $site; description = "Yomi-Applied Astrology (Yomi-Tử Vi Ứng Dụng) - native Tu Vi chart, lunar calendar, Buu Dinh library, Liquid Glass UI, 68 languages. Android 6.0+ / Windows 7+. Home: $site - Privacy: ${site}privacy.html" } | ConvertTo-Json
+        $about = @{ homepage = $site; description = "Yomi-Applied Astrology (Yomi-Tử Vi Ứng Dụng) - native Tu Vi chart, lunar calendar, Buu Dinh library, Liquid Glass UI, 68 languages. Android 6.0+ / Windows 7+. Home: $site - Download: ${site}download.html - Guide: ${site}guide.html" } | ConvertTo-Json
         $repoInfo = Invoke-RestMethod -Headers $h -Uri $api -Method Patch -Body ([Text.Encoding]::UTF8.GetBytes($about)) -ContentType "application/json; charset=utf-8"
         Say "  About website: $($repoInfo.homepage)" "OK"
         try { Invoke-RestMethod -Headers $h -Uri "$api/topics" -Method Put -Body (@{ names = @("tu-vi", "astrology", "lunar-calendar", "android", "windows", "liquid-glass", "vietnamese") } | ConvertTo-Json) -ContentType "application/json" | Out-Null } catch { }
@@ -930,7 +935,7 @@ if ($Phase -in @("all", "publish") -and -not $NoPublish) {
             try { $b = Invoke-RestMethod -Headers $h -Uri "$api/pages/builds/latest" -Method Get; Say "  Pages build: $($b.status)"; if ($b.status -in @("built", "errored")) { break } } catch { }
             Start-Sleep 15
         }
-        foreach ($u in @($site, "${site}privacy.html")) {
+        foreach ($u in @($site, "${site}download.html", "${site}guide.html", "${site}privacy.html", $oldSite, "${oldSite}privacy.html")) {
             try { $r = Invoke-WebRequest -Uri $u -UseBasicParsing -TimeoutSec 60; Say ("  {0} -> HTTP {1}, {2} bytes" -f $u, $r.StatusCode, $r.RawContentLength) "OK" } catch { Say "  $u not reachable yet: $($_.Exception.Message)" "ERR" }
         }
         "pages_url=$site" | Set-Content (Join-Path $LogDir "pages_url.txt")

@@ -1,5 +1,12 @@
 # Changelog
 
+## Website – 27/11/2026 (không đổi ứng dụng, vẫn v0.0.7)
+- **Website chuyển sang repo [YomiHub-Project/Yomi-Website](https://github.com/YomiHub-Project/Yomi-Website)**, thư mục `applied-astrology/`: https://yomihub-project.github.io/Yomi-Website/applied-astrology/
+- **Trang Tải Xuống mới** (`download.html`): toàn bộ 12 link tải v0.0.7 + bản cũ chuyển từ Trang Chủ sang; thêm bảng "Chọn bản nào?" và cách kiểm tra SHA-256.
+- **Trang Hướng Dẫn Sử Dụng mới** (`guide.html`): cài đặt (Android, Setup.exe, Portable, MSI, AppX, Windows 7), 6 tab, lập lá số, Âm lịch, Thư viện, Luận giải, Hồ sơ, Cài đặt, cập nhật & báo lỗi, sao lưu & gỡ cài đặt, câu hỏi thường gặp – song ngữ Việt/Anh.
+- Trang Chủ: bỏ mục Tải về, nút dẫn sang Tải Xuống và Hướng Dẫn; sửa mô tả Trợ lý luận giải và Cập nhật cho khớp ứng dụng. Thanh điều hướng chung 4 trang, giao diện điện thoại có menu.
+- `docs/index.html`, `docs/privacy.html` thành trang chuyển hướng (link cũ và `#download` vẫn dùng được). README, script phát hành (bước 32) và A.I Brain trỏ về địa chỉ mới.
+
 ## 0.0.7 – 26/11/2026 · Yomi-Applied Astrology
 ### Đổi tên, logo, repo mới (Creat & Update)
 - Tên ứng dụng thêm tiền tố **Yomi-**: `Yomi-Applied Astrology` / `Yomi-Tử Vi Ứng Dụng` – 68 ngôn ngữ (`tools/i18n_v7`), nhãn launcher Android, tiêu đề cửa sổ, AppxManifest, Setup.exe, MSI, thông tin gỡ lỗi.

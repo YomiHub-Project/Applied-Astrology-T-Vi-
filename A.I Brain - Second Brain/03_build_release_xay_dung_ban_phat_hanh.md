@@ -36,7 +36,7 @@
 | 22 | Báo cáo `test_reports/<ver>/TEST_REPORT.md` (bảng PASS, gfxinfo, bảng hiệu năng Windows cũ↔mới) |
 | 30 | git add/commit/push (fetch + rebase nếu GitHub có commit mới, **không force-push**). Danh tính git lấy từ cấu hình máy; thiếu thì dùng `<owner>@users.noreply.github.com` |
 | 31 | GitHub Release: token lấy từ Git Credential Manager (không in ra). Tải lên tệp cài đặt + video; bỏ qua chỉ khi **digest SHA-256 trùng**; xác minh từng tệp |
-| 32 | GitHub Pages (main `/docs`) + Website/mô tả/topics của repo; chờ build Pages; kiểm tra Trang chủ và Chính sách trả HTTP 200 |
+| 32 | GitHub Pages (main `/docs`, nay chỉ chứa trang chuyển hướng) + Website/mô tả/topics của repo trỏ về `Yomi-Website/applied-astrology/`; chờ build Pages; kiểm tra 4 trang website mới + 2 địa chỉ cũ trả HTTP 200 |
 
 ## 4. Đổi phiên bản (checklist)
 1. Sao chép script cũ bằng script biến đổi (có `assert`). Đổi `$Ver`, `$PrevVer`, `$Work`, versionCode trong `$Abis`, thông điệp commit (bước 30), chú thích đầu tệp.
@@ -47,7 +47,7 @@
    - `WinHost.cs` (`Version`, `BuildDate`, AssemblyVersion), `Setup.cs`.
    - `AppxManifest.template.xml` `Version`, `app.manifest` `version`.
 4. `tools/changelog_v<N>.json` (vi + en) + thêm vào `build_native_data.js`.
-5. `docs/index.html` mục `#download` (phiên bản, tên tệp, dung lượng, bản cũ).
+5. Repo **Yomi-Website**: `applied-astrology/download.html` (phiên bản, tên tệp, dung lượng, bản cũ, SHA256SUMS), nút Tải ở `index.html`, các tên tệp mẫu trong `guide.html` (`…-0.0.N-…`). Push repo này riêng.
 6. README (bảng tải), CHANGELOG, `docs/RELEASE_NOTES_<ver>.md`.
 
 ## 5. Sản phẩm phát hành (`output/<ver>/` → GitHub Release)
@@ -62,7 +62,7 @@
   - MSI `-windows-x64.msi` / `-x86.msi` / `-arm64.msi`
 - `SHA256SUMS-<ver>.txt`.
 - Video kiểm thử `test-video-<thư mục>-<tên tệp>.mp4`: **chỉ** đính kèm Release, không đưa vào git (`.gitignore` có `*.mp4`; giới hạn 100 MB/tệp).
-- README phải có bảng link `releases/download/v<ver>/…`. Trang chủ phải có mục Tải về.
+- README phải có bảng link `releases/download/v<ver>/…`. Website phải có Trang Tải Xuống (`download.html`) với đủ link.
 - Kiểm tra link từ cloud: `curl -L -r 0-0 -w "%{http_code}"`, mã 206 = OK.
   - Máy ảo `device_bash` **không** ra được GitHub.
   - Trang tag HTML có thể trả 403 cho cloud; đó không phải lỗi.
@@ -87,3 +87,11 @@
 - `app_icon.ico` chỉ nhúng vào exe (`/win32icon`) và MSI (`<Icon>` lấy từ `$Stage\assets`), **không** chép vào layout.
 - Biểu tượng: chạy `python3 tools/make_icons_v7.py` khi đổi logo (nguồn `assets/yomi_logo_source.png`).
 - Bảng phiên bản: | 0.0.7 | 26/11/2026 | Yomi-, logo Yomi, repo YomiHub-Project, gỡ thẻ Mạng, sửa bố cục Windows hẹp + ô Âm lịch, 56 bước | 7001–7003 |
+- Bước 32 ghép URL Pages bằng `$Owner.ToLowerInvariant()` (26/11/2026 12:05): tên tổ chức viết hoa `YomiHub-Project` từng làm mục About hiện `https://YomiHub-Project.github.io/…` – vẫn mở được nhưng không phải dạng chuẩn. Dạng chuẩn: `https://yomihub-project.github.io/Applied-Astrology-T-Vi-/`.
+
+## 8. Website chuyển sang Yomi-Website (27/11/2026)
+- Mã nguồn: repo `YomiHub-Project/Yomi-Website`, thư mục `applied-astrology/` (gốc repo là website YomiHub – **không** ghi đè). Địa chỉ: https://yomihub-project.github.io/Yomi-Website/applied-astrology/
+- 4 trang song ngữ Việt/Anh trong cùng tệp (`.vi-only`/`.en-only`, nút đổi ngôn ngữ, nhớ trong `localStorage` khóa `aa_landing_lang`; `?lang=vi|en` ép ngôn ngữ): `index.html`, `download.html`, `guide.html`, `privacy.html`. CSS/JS dùng chung `assets/aa.css`, `assets/aa.js` (không tải tài nguyên ngoài).
+- Repo app: `docs/index.html`, `docs/privacy.html` là trang chuyển hướng (meta refresh + JS; `#download` → `download.html`). Pages vẫn bật ở main `/docs` để link cũ hoạt động. `docs/RELEASE_NOTES_*.md` giữ nguyên.
+- Footer Trang Chủ YomiHub (`index.html`, `en/index.html`) có liên kết sang site Tử Vi; sửa trang YomiHub ⇒ chạy `python3 tools/wp_inline.py . wp-export` của repo Yomi-Website để cập nhật bản WordPress.
+- Cloud **không** push được 2 repo (GitHub App chưa cài cho tổ chức) → push bằng git trên Windows (Git Credential Manager), như bước 30.

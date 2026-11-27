@@ -91,7 +91,7 @@
   - *Kiểm tra mạng & VPN* → `https://www.cloudflare.com/cdn-cgi/trace`.
   - *Dịch* → mở Google Dịch trong trình duyệt.
   - Chia sẻ / mở liên kết / báo lỗi qua ứng dụng người dùng chọn.
-- Thêm kết nối mới ⇒ **bắt buộc** cập nhật `docs/privacy.html`.
+- Thêm kết nối mới ⇒ **bắt buộc** cập nhật `privacy.html` của website (repo Yomi-Website, `applied-astrology/privacy.html`; trước 27/11/2026: `docs/privacy.html`).
 
 ## 8. Phiên bản & ký
 - **versionCode Android** = `<ver>00<n>`:

@@ -21,10 +21,10 @@ Mục tiêu: người nhận **không phải hỏi lại** mà vẫn biết đã
 
 ### B. Mã nguồn & GitHub
 - [ ] Bước 30 đã push (`<cũ>..<mới> HEAD -> main`), có tag `v<ver>`, **không** force-push.
-- [ ] README trên GitHub: tiêu đề đúng phiên bản, bảng tải `releases/download/v<ver>/…`, link Trang chủ + Chính sách quyền riêng tư.
-- [ ] GitHub Pages:
-  - Trang chủ + `privacy.html` trả HTTP 200.
-  - Mục **Tải về** đúng phiên bản; mọi link trả mã 206.
+- [ ] README trên GitHub: tiêu đề đúng phiên bản, bảng tải `releases/download/v<ver>/…`, link Trang chủ, Tải Xuống, Hướng Dẫn, Chính sách quyền riêng tư.
+- [ ] Website (repo Yomi-Website › `applied-astrology/`, đã push):
+  - 4 trang `index`, `download`, `guide`, `privacy` trả HTTP 200; địa chỉ cũ `…/Applied-Astrology-T-Vi-/` chuyển hướng đúng.
+  - Trang **Tải Xuống** đúng phiên bản; mọi link trả mã 206.
   - About (Website, mô tả, topics) đúng.
 - [ ] Mở trang thật bằng trình duyệt tích hợp để xem hiển thị (chụp màn hình nếu Kiệt cần).
 

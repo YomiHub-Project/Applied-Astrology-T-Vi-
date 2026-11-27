@@ -47,13 +47,13 @@
 
 ## Bước 6 – Phát hành (xem `03` §5)
 1. Điền số liệu cuối vào README (bảng tải `releases/download/v<ver>/…`), `CHANGELOG.md`, `docs/RELEASE_NOTES_<ver>.md` và `TECHNICAL_UPDATE_NOTES.md`.
-2. Cập nhật mục **Tải về** trên `docs/index.html` (phiên bản, tên tệp, dung lượng, bản cũ).
+2. Cập nhật **Trang Tải Xuống** `applied-astrology/download.html` trong repo `YomiHub-Project/Yomi-Website` › `applied-astrology/` (phiên bản, tên tệp, dung lượng, bản cũ, tên tệp SHA256SUMS trong mục kiểm tra) và số phiên bản trên nút Tải ở Trang Chủ + Hướng Dẫn; commit/push repo Yomi-Website riêng (PUBLISH không đẩy repo này).
 3. Chạy `PUBLISH_v<ver>.bat` (đã kiểm thử xong thì không cần build lại):
    - Bước 30: git push. Bước 31: Release + xác minh SHA-256. Bước 32: GitHub Pages + mục About.
 4. Kiểm tra độc lập từ bên ngoài:
    - Link tải trả mã 206.
    - README trên GitHub hiển thị đúng.
-   - Trang chủ và trang Chính sách quyền riêng tư trả HTTP 200.
+   - 4 trang website (Trang Chủ, Tải Xuống, Hướng Dẫn, Chính Sách) trả HTTP 200; địa chỉ cũ chuyển hướng đúng.
    - Mở trang thật để xem hiển thị.
 
 ## Bước 7 – Ghi chép & bàn giao (checklist đầy đủ ở `11`)

@@ -24,7 +24,8 @@
 ├─ tools/                          build_native_data.js, zip_recompress.js, zopfli_vendor/, i18n_v3…v7/, i18n_src/, make_icons_v7.py,
 │                                  changelog_v4…v7.json, swf_extract/, tests/ (+ tests/native/ bộ đối chiếu)
 ├─ translations/                   (0.0.6, Antigravity) glossary.json, PROGRESS.md, lib/<mã>/NN.json – chưa đóng gói
-├─ docs/                           GitHub Pages: index.html (Trang chủ + #download), privacy.html; RELEASE_NOTES_<ver>.md
+├─ docs/                           RELEASE_NOTES_<ver>.md; index.html + privacy.html = trang CHUYỂN HƯỚNG (27/11/2026) sang
+│                                  repo Yomi-Website › applied-astrology/ (index, download, guide, privacy, assets/aa.css|aa.js)
 ├─ assets/                         (0.0.7) yomi_logo_source.png (logo Yomi gốc), logo.svg (vector), logo_*.png, app_icon.ico (8 cỡ)
 ├─ output/<ver>/                   tệp cài đặt + SHA256SUMS (0.0.1 … 0.0.6) – được commit
 ├─ test_reports/<ver>/             TEST_REPORT.md, all_results.json, perf_compare*.json, native_crosscheck.txt,

@@ -13,6 +13,15 @@ Chi tiết theo phút nằm trong `WORK_PROGRESS_v<ver>.md`; chi tiết kỹ thu
 
 ---
 
+## 27/11/2026 07:59–~08:40 · Claude · Website · Chuyển website sang Yomi-Website, thêm Tải Xuống + Hướng Dẫn
+- Đã làm:
+  - Đọc A.I Brain; tóm tắt yêu cầu, Kiệt xác nhận: đặt site vào `Yomi-Website/applied-astrology/` (gốc repo là site YomiHub), thêm liên kết từ Trang Chủ YomiHub.
+  - 4 trang song ngữ (Trang Chủ, **Tải Xuống** mới, **Hướng Dẫn Sử Dụng** mới, Chính Sách) + `assets/aa.css|aa.js`; Hướng Dẫn viết từ chuỗi giao diện/mã nguồn thật.
+  - Repo app: `docs/index.html|privacy.html` → trang chuyển hướng; README, CHANGELOG, TECHNICAL_UPDATE_NOTES, bước 32 script, A.I Brain.
+- Kết quả: Yomi-Website `64da0da..c29dd00`; Pages 200 cho 4 trang + CSS/JS; 12/12 link tải 206. Link: https://yomihub-project.github.io/Yomi-Website/applied-astrology/
+- Còn dở / bàn giao: mỗi bản sau phải sửa `Yomi-Website/applied-astrology/download.html` (xem `03` §4–5, §8) và push repo đó riêng.
+- Bài học đã ghi vào: 03 §8, 04 §8.
+
 ## 26/11/2026 09:11–~11:50 · Claude (+ Google Antigravity qua /swarm) · v0.0.7 · Yomi-, logo Yomi, repo YomiHub-Project, gỡ công cụ mạng
 - Đã làm:
   - Đọc A.I Brain + 2 tệp Excel; tóm tắt yêu cầu, Kiệt xác nhận + bổ sung (repo mới, chia việc Antigravity, bỏ công cụ mạng, dịch làm dần).

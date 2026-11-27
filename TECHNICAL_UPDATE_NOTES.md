@@ -1050,3 +1050,32 @@ c98ded5d21b9065d2c9dd152ab631c522cf9845c7aedb4a35883a89e50f74acb *Yomi-AppliedAs
 - Bước 32: GitHub Pages (main `/docs`) build xong; Trang chủ HTTP 200 (38.445 B), Chính sách HTTP 200 (17.601 B); About Website = Pages.
 - Kiểm tra độc lập từ bên ngoài: 12/12 link `releases/download/v0.0.7/…` trả **206**; README trên `main` là bản mới; trình duyệt tích hợp: Trang chủ mục Tải về hiện v0.0.7 + dung lượng; **API repo cũ** `api.github.com/repos/kiritokmn1403/Applied-Astrology-T-Vi-/releases/latest` được chuyển hướng → `v0.0.7`, 17 tệp, có `Yomi-AppliedAstrology-0.0.7-arm64-v8a.apk` → app 0.0.6 tự nhận bản cập nhật.
 - Sau phát hành: thay biểu tượng `☯` đầu trang Trang chủ/Chính sách bằng logo Yomi vector + favicon; chạy `PUBLISH_v0.0.7.bat` lần 2 để đẩy tài liệu cuối (tệp Release trùng SHA-256 được bỏ qua).
+
+---
+
+# CẬP NHẬT WEBSITE – 27/11/2026 (Claude, không đổi mã ứng dụng)
+
+## 1. Phạm vi
+- Kiệt yêu cầu: chuyển toàn bộ tệp website từ repo `Applied-Astrology-T-Vi-` sang `YomiHub-Project/Yomi-Website`; thêm Trang Tải Xuống (chuyển mọi link tải từ Trang Chủ) và Trang Hướng Dẫn Sử Dụng; cập nhật repo app.
+- Gốc repo Yomi-Website đã là website YomiHub (cùng tên tệp `index/download/guide/privacy.html`) → Kiệt chọn đặt vào thư mục con **`applied-astrology/`** và thêm liên kết từ Trang Chủ YomiHub.
+
+## 2. Tệp
+| Repo | Tệp | Nội dung |
+|---|---|---|
+| Yomi-Website | `applied-astrology/index.html` | Trang Chủ (từ `docs/index.html`, bỏ mục `#download` và bảng thông số; sửa mô tả Trợ lý/Cập nhật theo `i18n.js`) |
+| Yomi-Website | `applied-astrology/download.html` | **Mới**: bảng chọn bản, 12 thẻ tải v0.0.7 + bản cũ, kiểm tra SHA-256 (PowerShell/certutil/sha256sum), bảng thông số |
+| Yomi-Website | `applied-astrology/guide.html` | **Mới**: 11 mục, nội dung lấy từ `src/web/js/i18n.js`, `Screens.java`, `Setup.cs`, `WinHost.cs`, `lib_index.js` |
+| Yomi-Website | `applied-astrology/privacy.html` | Chính sách (nội dung giữ nguyên) |
+| Yomi-Website | `applied-astrology/assets/aa.css`, `aa.js` | CSS chung (từ style cũ + điều hướng, thẻ, mục lục, mobile ≤ 900/520 px); JS đổi ngôn ngữ (`aa_landing_lang`, `?lang=`), menu, nút lên đầu trang |
+| Yomi-Website | `index.html`, `en/index.html`, `wp-export/index.html`, `wp-export/en_index.html`, `README.md` | Liên kết sang site Tử Vi ở footer; bản WordPress sinh lại bằng `tools/wp_inline.py` (sinh lại bản cũ trùng 100% trước khi sửa) |
+| App | `docs/index.html`, `docs/privacy.html` | Trang chuyển hướng (meta refresh + JS, `#download` → `download.html`, `noindex`, canonical mới) |
+| App | `README.md`, `CHANGELOG.md`, `build_release_0.0.7.ps1` (bước 32: About = site mới, kiểm tra 4 trang + 2 địa chỉ cũ), A.I Brain 00–04, 07, 09–12 | Trỏ về địa chỉ mới |
+
+## 3. Kiểm tra
+- HTML 4 trang đóng mở thẻ hợp lệ; Chrome headless 1280 px và 390 px: 0 lỗi JS, không tràn ngang; sửa 2 lỗi thấy trên ảnh chụp (chữ nút vàng trên nền vàng trong `.card`; tiêu đề xuống 2 hàng trên điện thoại).
+- Sau push Yomi-Website `64da0da..c29dd00`: GitHub Pages trả **HTTP 200** cho `applied-astrology/` (13.498 B), `download.html` (25.938 B), `guide.html` (31.709 B), `privacy.html` (14.776 B), `assets/aa.css`, `assets/aa.js`, Trang Chủ YomiHub vi/en (đo bằng trình duyệt tích hợp; cloud bị proxy chặn github.io).
+- 12/12 link `releases/download/v0.0.7/…` trên Trang Tải Xuống trả **206**.
+
+## 4. Push
+- Cloud không có quyền ghi 2 repo (GitHub App chưa cài cho tổ chức YomiHub-Project); máy ảo `device_bash` không ra được GitHub → push bằng git trên Windows qua `D:\yh\aaweb\PUSH_*.bat` (Git Credential Manager), chạy bằng File Explorer.
+

@@ -35,7 +35,7 @@ Vi phạm một quy tắc = nguy cơ lỗi cũ quay lại. Mỗi quy tắc đề
 18. **versionCode tăng dần, cùng khóa ký**, để cài đè được.
 19. **Chuỗi giao diện mới phải đủ 68 ngôn ngữ thật.** Log `0 filled from en/vi`.
 20. **Không thêm WebView / WebView2 / IE / trình duyệt nhúng** (bước 43 và `windows_no_browser_modules` phải PASS).
-21. **Thêm kết nối mạng mới ⇒ cập nhật `docs/privacy.html`** (mục 3 / 3b).
+21. **Thêm kết nối mạng mới ⇒ cập nhật `applied-astrology/privacy.html` trong repo Yomi-Website** (mục 3 / 3b; trước 27/11/2026 là `docs/privacy.html`).
 22. Sửa script/tệp lớn bằng **script biến đổi có `assert`** (thay đúng chuỗi, báo lỗi nếu không tìm thấy); không gõ lại cả tệp từ đầu ra công cụ (có thể bị cắt).
 
 ## B2. Bổ sung v0.0.7

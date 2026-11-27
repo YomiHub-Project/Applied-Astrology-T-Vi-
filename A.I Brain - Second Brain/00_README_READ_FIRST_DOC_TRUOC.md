@@ -27,7 +27,7 @@
 
 - **Phiên bản hiện tại: v0.0.7 – Yomi-Applied Astrology** (Yomi-Tử Vi Ứng Dụng).
   - **Repo mới:** https://github.com/YomiHub-Project/Applied-Astrology-T-Vi- (chuyển từ `kiritokmn1403/…`, GitHub chuyển hướng link cũ). Release: `…/releases/tag/v0.0.7`.
-  - **Trang chủ:** https://yomihub-project.github.io/Applied-Astrology-T-Vi-/ (mục Tải về `#download`) · **Chính sách:** `…/privacy.html`.
+  - **Website (từ 27/11/2026):** https://yomihub-project.github.io/Yomi-Website/applied-astrology/ – 4 trang: Trang Chủ `index.html`, **Tải Xuống `download.html`** (12 link tải), **Hướng Dẫn Sử Dụng `guide.html`**, Chính Sách `privacy.html`. Mã nguồn web ở repo `YomiHub-Project/Yomi-Website` › `applied-astrology/`. Địa chỉ cũ `yomihub-project.github.io/Applied-Astrology-T-Vi-/` (và `#download`) tự chuyển hướng (`docs/index.html`, `docs/privacy.html` chỉ còn là trang chuyển hướng).
   - Tệp phát hành `Yomi-AppliedAstrology-0.0.7-*` (12 tệp), SHA-256 11/11 OK. Package/thư mục cài/`AppliedAstrology.exe`/khóa lưu trữ **không đổi**.
 - **Kiểm thử 0.0.7 (lượt 2 = bản phát hành):** Note 9, Android 17, Android 6.0 **56/56**; Windows portable/Win7/Setup/MSI/appx **55/56** – chỉ `46_perf_scroll` khi máy chậm (0.0.6 cùng lúc cũng không đạt; cùng lượt 0.0.6 ↔ 0.0.7 tương đương). Chi tiết: `TECHNICAL_UPDATE_NOTES.md` phần v0.0.7.
 - **Đã gỡ** thẻ "Mạng & VPN" (Kiệt yêu cầu bỏ hết công cụ mạng) – không thêm lại.
@@ -50,4 +50,5 @@
   - Có thống kê "tính năng mới / lỗi đã sửa so với bản trước".
 - Thông tin riêng tư (email, token, mật khẩu) **không bao giờ** ghi vào tài liệu, script hay commit.
 
-Cập nhật lần cuối: 26/11/2026 (v0.0.7) – Claude: đổi tên Yomi-, repo YomiHub-Project, sắp xếp thư mục, bài học 0.0.7 (03 §7, 04 §8, 05, 07 §B2, 08 §8, 09 §7, 10, 11 §5).
+Cập nhật lần cuối: 27/11/2026 – Claude: chuyển website sang Yomi-Website/applied-astrology (thêm Tải Xuống + Hướng Dẫn), sửa 00, 01, 02, 03 §3–5 §8, 04 §8, 07, 08 §9, 09, 10, 11, 12.
+(Trước đó 26/11/2026 v0.0.7: đổi tên Yomi-, repo YomiHub-Project, sắp xếp thư mục, bài học 0.0.7.)

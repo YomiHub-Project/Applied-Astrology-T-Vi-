@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://yomihub-project.github.io/Applied-Astrology-T-Vi-/" rel="noopener">
+  <a href="https://yomihub-project.github.io/Yomi-Website/applied-astrology/" rel="noopener">
     <img width="160" height="160" src="assets/logo_512.png" alt="Yomi-Applied Astrology logo">
   </a>
 </p>
@@ -22,7 +22,9 @@
     <br>
 </p>
 
-🏠 **Trang chủ:** https://yomihub-project.github.io/Applied-Astrology-T-Vi-/ · 🔒 **Chính sách quyền riêng tư:** https://yomihub-project.github.io/Applied-Astrology-T-Vi-/privacy.html
+🏠 **Trang chủ:** https://yomihub-project.github.io/Yomi-Website/applied-astrology/ · ⬇️ **Tải xuống:** https://yomihub-project.github.io/Yomi-Website/applied-astrology/download.html · 📖 **Hướng dẫn sử dụng:** https://yomihub-project.github.io/Yomi-Website/applied-astrology/guide.html · 🔒 **Chính sách quyền riêng tư:** https://yomihub-project.github.io/Yomi-Website/applied-astrology/privacy.html
+
+> Website đã chuyển sang repo [YomiHub-Project/Yomi-Website](https://github.com/YomiHub-Project/Yomi-Website) (thư mục `applied-astrology/`) ngày 27/11/2026; địa chỉ cũ `https://yomihub-project.github.io/Applied-Astrology-T-Vi-/` tự chuyển hướng.
 
 ## 📝 Mục lục
 
@@ -44,7 +46,7 @@
 - **Android 6.0 trở lên**: Java Views + NDK (`libaacore.so`), không AndroidX, không WebView.
 - **Windows 7 SP1 trở lên**: C# WinForms + GDI+ (.NET Framework 4.5+), không WebView2/IE.
 - Lõi tính toán Java và C# giống hệt nhau, được đối chiếu với engine JS gốc ở mỗi lần build.
-- Hoạt động ngoại tuyến; kết nối mạng duy nhất app tự thực hiện là kiểm tra cập nhật trên GitHub (xem [Chính sách quyền riêng tư](https://yomihub-project.github.io/Applied-Astrology-T-Vi-/privacy.html)).
+- Hoạt động ngoại tuyến; kết nối mạng duy nhất app tự thực hiện là kiểm tra cập nhật trên GitHub (xem [Chính sách quyền riêng tư](https://yomihub-project.github.io/Yomi-Website/applied-astrology/privacy.html)).
 
 ### Có gì mới ở v0.0.7
 - **Đổi tên thành Yomi-Applied Astrology** (Yomi-Tử Vi Ứng Dụng) trên đủ 68 ngôn ngữ, nhãn ứng dụng Android, tiêu đề cửa sổ, bộ cài và mục Apps & features.
@@ -60,7 +62,7 @@ Chi tiết từng bản: [`CHANGELOG.md`](CHANGELOG.md) · kỹ thuật: [`TECHN
 
 ## ⬇️ Tải về – v0.0.7 <a name = "download"></a>
 
-Trang phát hành: [Releases v0.0.7](https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/releases/tag/v0.0.7) · thư mục [`output/0.0.7`](output/0.0.7).
+Trang phát hành: [Releases v0.0.7](https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/releases/tag/v0.0.7) · thư mục [`output/0.0.7`](output/0.0.7) · [Trang Tải Xuống](https://yomihub-project.github.io/Yomi-Website/applied-astrology/download.html) (bảng chọn bản phù hợp, cách kiểm tra SHA-256) · [Hướng dẫn cài đặt](https://yomihub-project.github.io/Yomi-Website/applied-astrology/guide.html#cai-dat).
 
 | Nền tảng | Tệp (dung lượng) | Ghi chú |
 |---|---|---|
@@ -166,6 +168,8 @@ Lượt 1 (trước bản sửa ô Âm lịch): Android 3 cấu hình 56/56; Win
 Báo cáo đầy đủ: [`test_reports/0.0.7/TEST_REPORT.md`](test_reports/0.0.7/TEST_REPORT.md). Video kiểm thử đính kèm trong Release.
 
 ## 🎈 Tính năng & cách dùng <a name="usage"></a>
+
+📖 Hướng dẫn chi tiết từng bước (cài đặt, lập lá số, Âm lịch, thư viện, luận giải, cài đặt, sao lưu, câu hỏi thường gặp): **[Hướng Dẫn Sử Dụng](https://yomihub-project.github.io/Yomi-Website/applied-astrology/guide.html)**.
 
 - **Lập lá số Tử Vi**: nhập ngày giờ Dương hoặc Âm lịch (có tháng nhuận); 14 chính tinh kèm Miếu/Vượng/Đắc/Bình/Hãm, hơn 70 phụ tinh, Tứ Hóa, Tuần/Triệt, vòng Tràng Sinh/Bác Sĩ/Thái Tuế, đại hạn, tiểu hạn, sao lưu niên, Mệnh chủ/Thân chủ; 6 màu giấy lót nền như phần mềm gốc.
 - **Âm Lịch**: lịch tháng Âm Dương, Can Chi, nạp âm, 24 tiết khí, ngày Hoàng đạo/Hắc đạo, 12 Trực, giờ hoàng đạo, ngày lễ; đổi Dương ↔ Âm; tra Lục Thập Hoa Giáp; lập lá số từ một ngày bất kỳ.

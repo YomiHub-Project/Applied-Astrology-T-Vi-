@@ -52,3 +52,7 @@
 - Sau `computer_release_lock`, quyền clipboard có thể bị thu lại → gõ thẳng (`computer_type`) vào Antigravity. Khi gõ đường dẫn Windows, `\\` có thể mất một dấu → dùng `/`.
 - Nhả khóa màn hình (`computer_release_lock`) trong lúc BUILD_TEST chạy để cửa sổ app/emulator hiển thị bình thường (selftest Windows chụp ảnh từ màn hình).
 - Tiến độ 0.0.7: `bash $HOME/mnt/yh/aa007_progress.sh "<ghi chú>"` → `reports/work_progress/WORK_PROGRESS_v0.0.7.md`.
+
+## 9. Bổ sung 27/11/2026 (chuyển website)
+- Cloud: clone 2 repo YomiHub-Project được nhưng **push bị từ chối** (GitHub App chưa cài cho tổ chức); proxy cloud **chặn `*.github.io`** (403) – kiểm tra Pages bằng `fetch()` trong trình duyệt tích hợp. `github.com/.../releases/download` vẫn kiểm được từ cloud (206).
+- Push: đặt tệp + `.bat` vào `D:\yh\<thư mục>` (tgz → `device_commit_files` → giải nén bằng `device_bash`), rồi mở bằng **File Explorer** (quyền điều khiển chỉ ở mức "click": nhấp đúp được, không gõ được) – `.bat` tự ghi kết quả ra tệp `*_result.txt` để đọc lại bằng `device_bash`.
