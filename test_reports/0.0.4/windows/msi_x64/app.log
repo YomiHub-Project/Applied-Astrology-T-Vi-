@@ -45,7 +45,7 @@ IP: 2001:ee0:4965:4170:e924:4417:2e45:3644 · 場所: VN · PoP HKG · WARP は�
 23:21:04 update check https://api.github.com/repos/kiritokmn1403/Applied-Astrology-T-Vi-/releases/latest
 23:21:05 update latest=0.0.3 current=0.0.4 newer=False asset=AppliedAstrology-0.0.3-windows-x64.msi
 23:21:05 SELFTEST PASS 30_update_check latest=0.0.3 current=0.0.4 newer=False assets=16 asset=AppliedAstrology-0.0.3-windows-x64.msi
-23:21:09 update downloaded C:\Users\nguye\AppData\Local\Temp\AppliedAstrology-update\AppliedAstrology-0.0.3-windows-x64.msi 2314240
+23:21:09 update downloaded C:\Users\<user>\AppData\Local\Temp\AppliedAstrology-update\AppliedAstrology-0.0.3-windows-x64.msi 2314240
 23:21:09 SELFTEST PASS 31_update_download AppliedAstrology-0.0.3-windows-x64.msi done 2314240/2314240 2126ms 
 23:21:11 SELFTEST-LOG-639304680711376958
 23:21:11 SELFTEST PASS 32_app_logs native=137118 chars

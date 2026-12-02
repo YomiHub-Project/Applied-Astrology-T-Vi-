@@ -1,0 +1,1309 @@
+﻿16:10:50 [INFO] === Applied Astrology 0.0.3 build started. Repo: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi) ===
+16:10:51 [STEP] 00_probe_tools: RUN 
+16:12:09 [INFO]   adb         = D:\yh\tools\android-sdk\platform-tools\adb.exe
+16:12:09 [INFO]   androidJar  = D:\yh\tools\android-sdk\platforms\android-35\android.jar
+16:12:09 [INFO]   avdmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\avdmanager.bat
+16:12:09 [INFO]   bt          = D:\yh\tools\android-sdk\build-tools\36.0.0
+16:12:09 [INFO]   clang       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe
+16:12:09 [INFO]   csc         = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+16:12:09 [INFO]   csc4        = C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+16:12:09 [INFO]   emulator    = C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe
+16:12:09 [INFO]   ffmpeg      = D:\yh\tools\ffmpeg-9.0.2-essentials_build\bin\ffmpeg.exe
+16:12:09 [INFO]   git         = C:\Program Files\Git\cmd\git.exe
+16:12:09 [INFO]   java        = D:\yh\tools\jdk\bin\java.exe
+16:12:09 [INFO]   jdk         = D:\yh\tools\jdk
+16:12:09 [INFO]   makeappx    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makeappx.exe
+16:12:09 [INFO]   ndk         = D:\yh\tools\android-sdk\ndk\28.2.13676358
+16:12:09 [INFO]   netref      = C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+16:12:09 [INFO]   node        = C:\Program Files\nodejs\node.exe
+16:12:09 [INFO]   nuget       = D:\yh\tools\nuget\nuget.exe
+16:12:09 [INFO]   roslyn      = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+16:12:09 [INFO]   sdk         = D:\yh\tools\android-sdk
+16:12:09 [INFO]   sdkEmu      = C:\Users\<user>\AppData\Local\Android\Sdk
+16:12:09 [INFO]   sdkmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\sdkmanager.bat
+16:12:09 [INFO]   signtool    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+16:12:09 [INFO]   strip       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\llvm-strip.exe
+16:12:09 [OK] 00_probe_tools: OK 
+16:12:09 [STEP] 01_stage_and_unit_tests: RUN 
+16:12:13 [INFO] > node.exe D:\yh\aa003\stage\tools\tests\engine_test.js
+    Templates tested: 120 checks pass: 3893 fail: 72
+     FAIL Quß╗æc ß║ñn 4 Gi├íp T├¡ Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nam: exp Tß╗ï got Th├¼n ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn
+     FAIL Thi├¬n Viß╗çt 2 Mß║¡u Th├¼n Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Lß╗▒c S─⌐ 2 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL K├¼nh D╞░╞íng 4 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Qu├╜ Tß╗ï Nam: exp Dß║ºn got Sß╗¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Thanh Long 2 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nam: exp Dß║¡u got Tuß║Ñt
+     FAIL T╞░ß╗¢ng Qu├ón 4 Canh Ngß╗ì Nam: exp  got T├¡ ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp  got T├¡
+     FAIL Tß║Ñu Th╞░ 3 Canh Ngß╗ì Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL L╞░u H├á 2 Canh Ngß╗ì Nam: exp Th├¼n got M├úo ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL ─É├áo Hoa 1 Canh Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Long Tr├¼ 3 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Kiß║┐p S├ít 4 Canh Ngß╗ì Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Phi Li├¬m 4 Canh Ngß╗ì Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp M├úo got Dß║ºn ; Canh Ngß╗ì Nß╗»: exp M├úo got Dß║ºn
+     FAIL Tiß╗âu Hao 1 Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éiß║┐u Kh├ích 7 Canh Dß║ºn Nam: exp  got T├¡ ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u ; ─Éinh M├úo Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quß║ú T├║ 12 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u
+     FAIL Hß╗ông Loan 2 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├ón got Dß║¡u
+     FAIL Ph├í To├íi 6 Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Mß║¡u Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u ; Canh Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quan Phß╗º 1 Qu├╜ Tß╗ï Nam: exp Dß║ºn,Dß║¡u got Sß╗¡u
+     FAIL Phß╗Ñc Binh 2 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Hß╗ë Thß║ºn 2 Canh Ngß╗ì Nß╗»: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Hoa C├íi 1 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Thi├¬n Khß╗æc 1 Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éß║íi Hao 1 Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Th├íi Tuß║┐ 1 Canh Dß║ºn Nß╗»: exp M├úo got Dß║ºn
+    Ex Gi├íp T├¡ T3 giß╗¥ M├úo: Mß╗çnh Sß╗¡u Th├ón M├╣i Hß╗Åa Tß╗ï Linh M├╣i
+    Ex2 d╞░╞íng nß╗»: Hß╗Åa Hß╗úi Linh Sß╗¡u
+    Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n)
+    Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+16:12:16 [INFO]   Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n) Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+16:12:16 [INFO] > node.exe D:\yh\aa003\stage\tools\tests\calendar_test.js
+    calendar_test: 15/15 passed
+16:12:17 [INFO]   calendar_test: 15/15 passed
+16:12:17 [INFO] > node.exe D:\yh\aa003\stage\tools\tests\i18n_test.js
+    languages complete: 68/68
+16:12:17 [INFO]   languages complete: 68/68
+16:12:17 [OK] 01_stage_and_unit_tests: OK 
+16:12:17 [STEP] 02_android_keystore: RUN 
+16:12:17 [OK] 02_android_keystore: OK 
+16:12:17 [STEP] 03_android_build: RUN 
+16:12:18 [INFO] > aapt2.exe compile --dir D:\yh\aa003\stage\src\android\res -o D:\yh\aa003\android\compiled\res.zip
+16:12:19 [INFO] > javac.exe -encoding UTF-8 -source 8 -target 8 -Xlint:-options -bootclasspath D:\yh\tools\android-sdk\platforms\android-35\android.jar -d D:\yh\aa003\android\classes D:\yh\aa003\stage\src\android\java\com\appliedastrology\tuvi\ApkProvider.java D:\yh\aa003\stage\src\android\java\com\appliedastrology\tuvi\MainActivity.java D:\yh\aa003\stage\src\android\java\com\appliedastrology\tuvi\NativeCore.java
+    Note: D:\yh\aa003\stage\src\android\java\com\appliedastrology\tuvi\MainActivity.java uses or overrides a deprecated API.
+    Note: Recompile with -Xlint:deprecation for details.
+16:12:25 [INFO] > d8.bat --release --min-api 23 --lib D:\yh\tools\android-sdk\platforms\android-35\android.jar --output D:\yh\aa003\android\dex D:\yh\aa003\android\classes\com\appliedastrology\tuvi\ApkProvider.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$1.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$2.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$3.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$4.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$5.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$6.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$7.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$8.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$Bridge$1.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$Bridge$2.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$Bridge$3.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$Bridge$4.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$Bridge$5.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity$Bridge.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\MainActivity.class D:\yh\aa003\android\classes\com\appliedastrology\tuvi\NativeCore.class
+16:12:33 [INFO] > clang.exe --target=armv7a-linux-androideabi23 -mthumb -shared -fPIC -O2 -fvisibility=default -ID:\yh\aa003\stage\src\android\jni -o D:\yh\aa003\android\lib\armeabi-v7a\libaacore.so D:\yh\aa003\stage\src\android\jni\aacore.c -landroid -llog -Wl,-z,max-page-size=16384 -Wl,--build-id=none
+16:12:45 [INFO] > llvm-strip.exe --strip-unneeded D:\yh\aa003\android\lib\armeabi-v7a\libaacore.so
+16:12:46 [INFO] > aapt2.exe link -o D:\yh\aa003\android\app-armeabi-v7a-unsigned.apk -I D:\yh\tools\android-sdk\platforms\android-35\android.jar --manifest D:\yh\aa003\android\AndroidManifest_armeabi-v7a.xml --min-sdk-version 23 --target-sdk-version 35 --version-code 3001 --version-name 0.0.3 D:\yh\aa003\android\compiled\res.zip --auto-add-overlay
+16:12:50 [INFO] > zipalign.exe -f -P 16 4 D:\yh\aa003\android\app-armeabi-v7a-unsigned.apk D:\yh\aa003\android\app-armeabi-v7a-aligned.apk
+16:12:50 [INFO] > apksigner.bat sign --ks D:\yh\aa002_keys\appliedastrology-release.jks --ks-key-alias appliedastrology --ks-pass pass:*** --key-pass pass:*** --v4-signing-enabled false --out D:\yh\aa003\android\AppliedAstrology-0.0.3-armeabi-v7a.apk D:\yh\aa003\android\app-armeabi-v7a-aligned.apk
+16:12:53 [INFO] > apksigner.bat verify --min-sdk-version 23 D:\yh\aa003\android\AppliedAstrology-0.0.3-armeabi-v7a.apk
+16:12:54 [INFO] > aapt2.exe dump badging D:\yh\aa003\android\AppliedAstrology-0.0.3-armeabi-v7a.apk
+    package: name='com.appliedastrology.tuvi' versionCode='3001' versionName='0.0.3' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+    install-location:'auto'
+    minSdkVersion:'23'
+    targetSdkVersion:'35'
+    uses-permission: name='android.permission.INTERNET'
+    uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+    uses-permission: name='android.permission.REQUEST_INSTALL_PACKAGES'
+    application-label:'Applied Astrology'
+    application-label-vi:'Tß╗¡ Vi ß╗¿ng Dß╗Ñng'
+    application-icon-160:'res/mipmap-mdpi-v4/ic_launcher.png'
+    application-icon-240:'res/mipmap-hdpi-v4/ic_launcher.png'
+    application-icon-320:'res/mipmap-xhdpi-v4/ic_launcher.png'
+    application-icon-480:'res/mipmap-xxhdpi-v4/ic_launcher.png'
+    application-icon-640:'res/mipmap-xxxhdpi-v4/ic_launcher.png'
+    application: label='Applied Astrology' icon='res/mipmap-mdpi-v4/ic_launcher.png'
+    launchable-activity: name='com.appliedastrology.tuvi.MainActivity'  label='' icon=''
+    feature-group: label=''
+      uses-feature: name='android.hardware.faketouch'
+      uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+    main
+    supports-screens: 'small' 'normal' 'large' 'xlarge'
+    supports-any-density: 'true'
+    locales: '--_--' 'vi'
+    densities: '160' '240' '320' '480' '640'
+    native-code: 'armeabi-v7a'
+16:12:54 [INFO]   armeabi-v7a: 2.78 MB  package: name='com.appliedastrology.tuvi' versionCode='3001' versionName='0.0.3' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+16:12:54 [INFO] > clang.exe --target=x86_64-linux-android23 -shared -fPIC -O2 -fvisibility=default -ID:\yh\aa003\stage\src\android\jni -o D:\yh\aa003\android\lib\x86_64\libaacore.so D:\yh\aa003\stage\src\android\jni\aacore.c -landroid -llog -Wl,-z,max-page-size=16384 -Wl,--build-id=none
+16:12:55 [INFO] > llvm-strip.exe --strip-unneeded D:\yh\aa003\android\lib\x86_64\libaacore.so
+16:12:55 [INFO] > aapt2.exe link -o D:\yh\aa003\android\app-x86_64-unsigned.apk -I D:\yh\tools\android-sdk\platforms\android-35\android.jar --manifest D:\yh\aa003\android\AndroidManifest_x86_64.xml --min-sdk-version 23 --target-sdk-version 35 --version-code 3002 --version-name 0.0.3 D:\yh\aa003\android\compiled\res.zip --auto-add-overlay
+16:12:56 [INFO] > zipalign.exe -f -P 16 4 D:\yh\aa003\android\app-x86_64-unsigned.apk D:\yh\aa003\android\app-x86_64-aligned.apk
+16:12:56 [INFO] > apksigner.bat sign --ks D:\yh\aa002_keys\appliedastrology-release.jks --ks-key-alias appliedastrology --ks-pass pass:*** --key-pass pass:*** --v4-signing-enabled false --out D:\yh\aa003\android\AppliedAstrology-0.0.3-x86_64.apk D:\yh\aa003\android\app-x86_64-aligned.apk
+16:12:57 [INFO] > apksigner.bat verify --min-sdk-version 23 D:\yh\aa003\android\AppliedAstrology-0.0.3-x86_64.apk
+16:12:58 [INFO] > aapt2.exe dump badging D:\yh\aa003\android\AppliedAstrology-0.0.3-x86_64.apk
+    package: name='com.appliedastrology.tuvi' versionCode='3002' versionName='0.0.3' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+    install-location:'auto'
+    minSdkVersion:'23'
+    targetSdkVersion:'35'
+    uses-permission: name='android.permission.INTERNET'
+    uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+    uses-permission: name='android.permission.REQUEST_INSTALL_PACKAGES'
+    application-label:'Applied Astrology'
+    application-label-vi:'Tß╗¡ Vi ß╗¿ng Dß╗Ñng'
+    application-icon-160:'res/mipmap-mdpi-v4/ic_launcher.png'
+    application-icon-240:'res/mipmap-hdpi-v4/ic_launcher.png'
+    application-icon-320:'res/mipmap-xhdpi-v4/ic_launcher.png'
+    application-icon-480:'res/mipmap-xxhdpi-v4/ic_launcher.png'
+    application-icon-640:'res/mipmap-xxxhdpi-v4/ic_launcher.png'
+    application: label='Applied Astrology' icon='res/mipmap-mdpi-v4/ic_launcher.png'
+    launchable-activity: name='com.appliedastrology.tuvi.MainActivity'  label='' icon=''
+    feature-group: label=''
+      uses-feature: name='android.hardware.faketouch'
+      uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+    main
+    supports-screens: 'small' 'normal' 'large' 'xlarge'
+    supports-any-density: 'true'
+    locales: '--_--' 'vi'
+    densities: '160' '240' '320' '480' '640'
+    native-code: 'x86_64'
+16:12:58 [INFO]   x86_64: 2.78 MB  package: name='com.appliedastrology.tuvi' versionCode='3002' versionName='0.0.3' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+16:12:58 [INFO] > clang.exe --target=aarch64-linux-android23 -shared -fPIC -O2 -fvisibility=default -ID:\yh\aa003\stage\src\android\jni -o D:\yh\aa003\android\lib\arm64-v8a\libaacore.so D:\yh\aa003\stage\src\android\jni\aacore.c -landroid -llog -Wl,-z,max-page-size=16384 -Wl,--build-id=none
+16:12:59 [INFO] > llvm-strip.exe --strip-unneeded D:\yh\aa003\android\lib\arm64-v8a\libaacore.so
+16:12:59 [INFO] > aapt2.exe link -o D:\yh\aa003\android\app-arm64-v8a-unsigned.apk -I D:\yh\tools\android-sdk\platforms\android-35\android.jar --manifest D:\yh\aa003\android\AndroidManifest_arm64-v8a.xml --min-sdk-version 23 --target-sdk-version 35 --version-code 3003 --version-name 0.0.3 D:\yh\aa003\android\compiled\res.zip --auto-add-overlay
+16:13:00 [INFO] > zipalign.exe -f -P 16 4 D:\yh\aa003\android\app-arm64-v8a-unsigned.apk D:\yh\aa003\android\app-arm64-v8a-aligned.apk
+16:13:00 [INFO] > apksigner.bat sign --ks D:\yh\aa002_keys\appliedastrology-release.jks --ks-key-alias appliedastrology --ks-pass pass:*** --key-pass pass:*** --v4-signing-enabled false --out D:\yh\aa003\android\AppliedAstrology-0.0.3-arm64-v8a.apk D:\yh\aa003\android\app-arm64-v8a-aligned.apk
+16:13:01 [INFO] > apksigner.bat verify --min-sdk-version 23 D:\yh\aa003\android\AppliedAstrology-0.0.3-arm64-v8a.apk
+16:13:01 [INFO] > aapt2.exe dump badging D:\yh\aa003\android\AppliedAstrology-0.0.3-arm64-v8a.apk
+    package: name='com.appliedastrology.tuvi' versionCode='3003' versionName='0.0.3' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+    install-location:'auto'
+    minSdkVersion:'23'
+    targetSdkVersion:'35'
+    uses-permission: name='android.permission.INTERNET'
+    uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+    uses-permission: name='android.permission.REQUEST_INSTALL_PACKAGES'
+    application-label:'Applied Astrology'
+    application-label-vi:'Tß╗¡ Vi ß╗¿ng Dß╗Ñng'
+    application-icon-160:'res/mipmap-mdpi-v4/ic_launcher.png'
+    application-icon-240:'res/mipmap-hdpi-v4/ic_launcher.png'
+    application-icon-320:'res/mipmap-xhdpi-v4/ic_launcher.png'
+    application-icon-480:'res/mipmap-xxhdpi-v4/ic_launcher.png'
+    application-icon-640:'res/mipmap-xxxhdpi-v4/ic_launcher.png'
+    application: label='Applied Astrology' icon='res/mipmap-mdpi-v4/ic_launcher.png'
+    launchable-activity: name='com.appliedastrology.tuvi.MainActivity'  label='' icon=''
+    feature-group: label=''
+      uses-feature: name='android.hardware.faketouch'
+      uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+    main
+    supports-screens: 'small' 'normal' 'large' 'xlarge'
+    supports-any-density: 'true'
+    locales: '--_--' 'vi'
+    densities: '160' '240' '320' '480' '640'
+    native-code: 'arm64-v8a'
+16:13:02 [INFO]   arm64-v8a: 2.78 MB  package: name='com.appliedastrology.tuvi' versionCode='3003' versionName='0.0.3' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+16:13:02 [OK] 03_android_build: OK 
+16:13:02 [STEP] 04_windows_webview2_sdk: RUN 
+16:13:02 [INFO] > nuget.exe install Microsoft.Web.WebView2 -Version 1.0.2903.40 -OutputDirectory D:\yh\aa003\windows\nuget -NonInteractive
+    Feeds used:
+      C:\Users\<user>\.nuget\packages\
+      https://api.nuget.org/v3/index.json
+    
+    
+    
+    Attempting to gather dependency information for package 'Microsoft.Web.WebView2.1.0.2903.40' with respect to project 'D:\yh\aa003\windows\nuget', targeting 'Any,Version=v0.0'
+    Gathering dependency information took 1,35 sec
+    Attempting to resolve dependencies for package 'Microsoft.Web.WebView2.1.0.2903.40' with DependencyBehavior 'Lowest'
+    Resolving dependency information took 0 ms
+    Resolving actions to install package 'Microsoft.Web.WebView2.1.0.2903.40'
+    Resolved actions to install package 'Microsoft.Web.WebView2.1.0.2903.40'
+    Retrieving package 'Microsoft.Web.WebView2 1.0.2903.40' from 'C:\Users\<user>\.nuget\packages\'.
+    Adding package 'Microsoft.Web.WebView2.1.0.2903.40' to folder 'D:\yh\aa003\windows\nuget'
+    Added package 'Microsoft.Web.WebView2.1.0.2903.40' to folder 'D:\yh\aa003\windows\nuget'
+    Successfully installed 'Microsoft.Web.WebView2 1.0.2903.40' to D:\yh\aa003\windows\nuget
+    Executing nuget actions took 3,9 sec
+16:13:10 [INFO]   WebView2 SDK: D:\yh\aa003\windows\nuget\Microsoft.Web.WebView2.1.0.2903.40
+16:13:10 [OK] 04_windows_webview2_sdk: OK 
+16:13:10 [STEP] 05_windows_compile: RUN 
+16:13:10 [INFO] > csc.exe /nologo /target:winexe /optimize+ /platform:anycpu /codepage:65001 /win32icon:D:\yh\aa003\stage\assets\app_icon.ico /win32manifest:D:\yh\aa003\stage\src\windows\app.manifest /out:D:\yh\aa003\windows\bin\AppliedAstrology-anycpu.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.Forms.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Web.Extensions.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Microsoft.CSharp.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.FileSystem.dll D:\yh\aa003\stage\src\windows\AppHost.cs
+16:13:12 [INFO] > csc.exe /nologo /target:winexe /optimize+ /platform:x86 /codepage:65001 /win32icon:D:\yh\aa003\stage\assets\app_icon.ico /win32manifest:D:\yh\aa003\stage\src\windows\app.manifest /out:D:\yh\aa003\windows\bin\AppliedAstrology-x86.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.Forms.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Web.Extensions.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Microsoft.CSharp.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.FileSystem.dll D:\yh\aa003\stage\src\windows\AppHost.cs
+16:13:12 [INFO] > csc.exe /nologo /target:winexe /optimize+ /platform:x64 /codepage:65001 /win32icon:D:\yh\aa003\stage\assets\app_icon.ico /win32manifest:D:\yh\aa003\stage\src\windows\app.manifest /out:D:\yh\aa003\windows\bin\AppliedAstrology-x64.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.Forms.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Web.Extensions.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Microsoft.CSharp.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.FileSystem.dll D:\yh\aa003\stage\src\windows\AppHost.cs
+16:13:13 [INFO] > csc.exe /nologo /target:winexe /optimize+ /platform:arm64 /codepage:65001 /win32icon:D:\yh\aa003\stage\assets\app_icon.ico /win32manifest:D:\yh\aa003\stage\src\windows\app.manifest /out:D:\yh\aa003\windows\bin\AppliedAstrology-arm64.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.Forms.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Web.Extensions.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Microsoft.CSharp.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.FileSystem.dll D:\yh\aa003\stage\src\windows\AppHost.cs
+16:13:13 [OK] 05_windows_compile: OK 
+16:13:13 [STEP] 06_windows_layouts: RUN 
+16:13:18 [OK] 06_windows_layouts: OK 
+16:13:18 [STEP] 07_windows_portable_zip: RUN 
+16:13:22 [OK] 07_windows_portable_zip: OK 
+16:13:22 [STEP] 08_windows_setup_exe: RUN 
+16:13:26 [INFO] > csc.exe /nologo /target:winexe /optimize+ /platform:anycpu /codepage:65001 /win32icon:D:\yh\aa003\stage\assets\app_icon.ico /win32manifest:D:\yh\aa003\stage\src\windows\app.manifest /resource:D:\yh\aa003\windows\payload.zip,AppPayload /out:D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows-Setup.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.Forms.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.FileSystem.dll D:\yh\aa003\stage\src\windows\Setup.cs
+16:13:26 [OK] 08_windows_setup_exe: OK 
+16:13:26 [STEP] 09_windows_codesign_cert: RUN 
+16:13:27 [OK] 09_windows_codesign_cert: OK 
+16:13:27 [STEP] 10_windows_appxbundle: RUN 
+16:13:27 [INFO] > makeappx.exe pack /o /d D:\yh\aa003\windows\appx\layout-x86 /p ***
+    Microsoft (R) MakeAppx Tool
+    
+    Copyright (C) 2013 Microsoft.  All rights reserved.
+    
+    
+    
+    The path (/p) parameter is: "\\?\D:\yh\aa003\windows\appx\bundle\AppliedAstrology_0.0.3_x86.appx"
+    
+    The content directory (/d) parameter is: "\\?\D:\yh\aa003\windows\appx\layout-x86"
+    
+    Enumerating files from directory "\\?\D:\yh\aa003\windows\appx\layout-x86"
+    
+    Packing 108 file(s) in "\\?\D:\yh\aa003\windows\appx\layout-x86" (content directory) to "\\?\D:\yh\aa003\windows\appx\bundle\AppliedAstrology_0.0.3_x86.appx" (output file name).
+    
+    Memory limit defaulting to 8482615296 bytes.
+    
+    Using "\\?\D:\yh\aa003\windows\appx\layout-x86\AppxManifest.xml" as the manifest for the package.
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\Microsoft.Web.WebView2.WinForms.dll" as a payload file.  Its path in the package will be "Microsoft.Web.WebView2.WinForms.dll".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\Microsoft.Web.WebView2.Core.dll" as a payload file.  Its path in the package will be "Microsoft.Web.WebView2.Core.dll".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\runtimes\win-x86\native\WebView2Loader.dll" as a payload file.  Its path in the package will be "runtimes\win-x86\native\WebView2Loader.dll".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\app_icon.ico" as a payload file.  Its path in the package will be "app_icon.ico".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\AppliedAstrology.exe.config" as a payload file.  Its path in the package will be "AppliedAstrology.exe.config".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\Assets\Square44x44Logo.png" as a payload file.  Its path in the package will be "Assets\Square44x44Logo.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\Assets\Wide310x150Logo.png" as a payload file.  Its path in the package will be "Assets\Wide310x150Logo.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\Assets\Square150x150Logo.png" as a payload file.  Its path in the package will be "Assets\Square150x150Logo.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\Assets\SplashScreen.png" as a payload file.  Its path in the package will be "Assets\SplashScreen.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\Assets\StoreLogo.png" as a payload file.  Its path in the package will be "Assets\StoreLogo.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_08.js" as a payload file.  Its path in the package will be "web\data\lib_08.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_12.js" as a payload file.  Its path in the package will be "web\data\lib_12.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_06.js" as a payload file.  Its path in the package will be "web\data\lib_06.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_07.js" as a payload file.  Its path in the package will be "web\data\lib_07.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_09.js" as a payload file.  Its path in the package will be "web\data\lib_09.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_11.js" as a payload file.  Its path in the package will be "web\data\lib_11.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_05.js" as a payload file.  Its path in the package will be "web\data\lib_05.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_13.js" as a payload file.  Its path in the package will be "web\data\lib_13.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_01.js" as a payload file.  Its path in the package will be "web\data\lib_01.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_index.js" as a payload file.  Its path in the package will be "web\data\lib_index.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_10.js" as a payload file.  Its path in the package will be "web\data\lib_10.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_04.js" as a payload file.  Its path in the package will be "web\data\lib_04.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_03.js" as a payload file.  Its path in the package will be "web\data\lib_03.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lib_02.js" as a payload file.  Its path in the package will be "web\data\lib_02.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\js\library.js" as a payload file.  Its path in the package will be "web\js\library.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\js\chart_view.js" as a payload file.  Its path in the package will be "web\js\chart_view.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\js\tuvi_engine.js" as a payload file.  Its path in the package will be "web\js\tuvi_engine.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\js\assistant.js" as a payload file.  Its path in the package will be "web\js\assistant.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\js\qr.js" as a payload file.  Its path in the package will be "web\js\qr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\css\app.css" as a payload file.  Its path in the package will be "web\css\app.css".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\ar.js" as a payload file.  Its path in the package will be "web\data\lang\ar.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\bg.js" as a payload file.  Its path in the package will be "web\data\lang\bg.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\bn.js" as a payload file.  Its path in the package will be "web\data\lang\bn.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\ca.js" as a payload file.  Its path in the package will be "web\data\lang\ca.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\cs.js" as a payload file.  Its path in the package will be "web\data\lang\cs.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\da.js" as a payload file.  Its path in the package will be "web\data\lang\da.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\de.js" as a payload file.  Its path in the package will be "web\data\lang\de.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\el.js" as a payload file.  Its path in the package will be "web\data\lang\el.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\es-419.js" as a payload file.  Its path in the package will be "web\data\lang\es-419.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\es.js" as a payload file.  Its path in the package will be "web\data\lang\es.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\eu.js" as a payload file.  Its path in the package will be "web\data\lang\eu.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\fa.js" as a payload file.  Its path in the package will be "web\data\lang\fa.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\fi.js" as a payload file.  Its path in the package will be "web\data\lang\fi.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\fr.js" as a payload file.  Its path in the package will be "web\data\lang\fr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\gl.js" as a payload file.  Its path in the package will be "web\data\lang\gl.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\he.js" as a payload file.  Its path in the package will be "web\data\lang\he.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\hi.js" as a payload file.  Its path in the package will be "web\data\lang\hi.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\hr.js" as a payload file.  Its path in the package will be "web\data\lang\hr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\hu.js" as a payload file.  Its path in the package will be "web\data\lang\hu.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\id.js" as a payload file.  Its path in the package will be "web\data\lang\id.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\it.js" as a payload file.  Its path in the package will be "web\data\lang\it.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\ja.js" as a payload file.  Its path in the package will be "web\data\lang\ja.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\ka.js" as a payload file.  Its path in the package will be "web\data\lang\ka.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\kk.js" as a payload file.  Its path in the package will be "web\data\lang\kk.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\km.js" as a payload file.  Its path in the package will be "web\data\lang\km.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\ko.js" as a payload file.  Its path in the package will be "web\data\lang\ko.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\lt.js" as a payload file.  Its path in the package will be "web\data\lang\lt.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\lv.js" as a payload file.  Its path in the package will be "web\data\lang\lv.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\ms.js" as a payload file.  Its path in the package will be "web\data\lang\ms.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\nb.js" as a payload file.  Its path in the package will be "web\data\lang\nb.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\nl.js" as a payload file.  Its path in the package will be "web\data\lang\nl.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\nn.js" as a payload file.  Its path in the package will be "web\data\lang\nn.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\pl.js" as a payload file.  Its path in the package will be "web\data\lang\pl.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\pt-BR.js" as a payload file.  Its path in the package will be "web\data\lang\pt-BR.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\pt.js" as a payload file.  Its path in the package will be "web\data\lang\pt.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\ro.js" as a payload file.  Its path in the package will be "web\data\lang\ro.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\ru.js" as a payload file.  Its path in the package will be "web\data\lang\ru.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\sk.js" as a payload file.  Its path in the package will be "web\data\lang\sk.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\sq.js" as a payload file.  Its path in the package will be "web\data\lang\sq.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\sr.js" as a payload file.  Its path in the package will be "web\data\lang\sr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\sv.js" as a payload file.  Its path in the package will be "web\data\lang\sv.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\ta.js" as a payload file.  Its path in the package will be "web\data\lang\ta.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\te.js" as a payload file.  Its path in the package will be "web\data\lang\te.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\th.js" as a payload file.  Its path in the package will be "web\data\lang\th.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\tr.js" as a payload file.  Its path in the package will be "web\data\lang\tr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\uk.js" as a payload file.  Its path in the package will be "web\data\lang\uk.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\uz.js" as a payload file.  Its path in the package will be "web\data\lang\uz.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\zh-CN.js" as a payload file.  Its path in the package will be "web\data\lang\zh-CN.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\zh-TW.js" as a payload file.  Its path in the package will be "web\data\lang\zh-TW.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\index.html" as a payload file.  Its path in the package will be "web\index.html".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\js\app.js" as a payload file.  Its path in the package will be "web\js\app.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\js\i18n.js" as a payload file.  Its path in the package will be "web\js\i18n.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\js\lunar.js" as a payload file.  Its path in the package will be "web\js\lunar.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\js\platform.js" as a payload file.  Its path in the package will be "web\js\platform.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\js\theme.js" as a payload file.  Its path in the package will be "web\js\theme.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\changelog.js" as a payload file.  Its path in the package will be "web\data\changelog.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\am.js" as a payload file.  Its path in the package will be "web\data\lang\am.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\as.js" as a payload file.  Its path in the package will be "web\data\lang\as.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\be.js" as a payload file.  Its path in the package will be "web\data\lang\be.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\ceb.js" as a payload file.  Its path in the package will be "web\data\lang\ceb.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\cv.js" as a payload file.  Its path in the package will be "web\data\lang\cv.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\eo.js" as a payload file.  Its path in the package will be "web\data\lang\eo.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\fil.js" as a payload file.  Its path in the package will be "web\data\lang\fil.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\jv.js" as a payload file.  Its path in the package will be "web\data\lang\jv.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\kn.js" as a payload file.  Its path in the package will be "web\data\lang\kn.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\ml.js" as a payload file.  Its path in the package will be "web\data\lang\ml.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\mr.js" as a payload file.  Its path in the package will be "web\data\lang\mr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\my.js" as a payload file.  Its path in the package will be "web\data\lang\my.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\ne.js" as a payload file.  Its path in the package will be "web\data\lang\ne.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\sa.js" as a payload file.  Its path in the package will be "web\data\lang\sa.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\sah.js" as a payload file.  Its path in the package will be "web\data\lang\sah.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\sc.js" as a payload file.  Its path in the package will be "web\data\lang\sc.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\data\lang\sdh.js" as a payload file.  Its path in the package will be "web\data\lang\sdh.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\js\about.js" as a payload file.  Its path in the package will be "web\js\about.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\web\js\calendar.js" as a payload file.  Its path in the package will be "web\js\calendar.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\AppliedAstrology.exe" as a payload file.  Its path in the package will be "AppliedAstrology.exe".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x86\README.txt" as a payload file.  Its path in the package will be "README.txt".
+    
+    Package creation succeeded.
+    
+16:13:32 [INFO] > makeappx.exe pack /o /d D:\yh\aa003\windows\appx\layout-x64 /p ***
+    Microsoft (R) MakeAppx Tool
+    
+    Copyright (C) 2013 Microsoft.  All rights reserved.
+    
+    
+    
+    The path (/p) parameter is: "\\?\D:\yh\aa003\windows\appx\bundle\AppliedAstrology_0.0.3_x64.appx"
+    
+    The content directory (/d) parameter is: "\\?\D:\yh\aa003\windows\appx\layout-x64"
+    
+    Enumerating files from directory "\\?\D:\yh\aa003\windows\appx\layout-x64"
+    
+    Packing 108 file(s) in "\\?\D:\yh\aa003\windows\appx\layout-x64" (content directory) to "\\?\D:\yh\aa003\windows\appx\bundle\AppliedAstrology_0.0.3_x64.appx" (output file name).
+    
+    Memory limit defaulting to 8482615296 bytes.
+    
+    Using "\\?\D:\yh\aa003\windows\appx\layout-x64\AppxManifest.xml" as the manifest for the package.
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\Microsoft.Web.WebView2.WinForms.dll" as a payload file.  Its path in the package will be "Microsoft.Web.WebView2.WinForms.dll".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\runtimes\win-x64\native\WebView2Loader.dll" as a payload file.  Its path in the package will be "runtimes\win-x64\native\WebView2Loader.dll".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\Microsoft.Web.WebView2.Core.dll" as a payload file.  Its path in the package will be "Microsoft.Web.WebView2.Core.dll".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\app_icon.ico" as a payload file.  Its path in the package will be "app_icon.ico".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\AppliedAstrology.exe.config" as a payload file.  Its path in the package will be "AppliedAstrology.exe.config".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\Assets\Square44x44Logo.png" as a payload file.  Its path in the package will be "Assets\Square44x44Logo.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\Assets\Wide310x150Logo.png" as a payload file.  Its path in the package will be "Assets\Wide310x150Logo.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\Assets\Square150x150Logo.png" as a payload file.  Its path in the package will be "Assets\Square150x150Logo.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\Assets\SplashScreen.png" as a payload file.  Its path in the package will be "Assets\SplashScreen.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\Assets\StoreLogo.png" as a payload file.  Its path in the package will be "Assets\StoreLogo.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_08.js" as a payload file.  Its path in the package will be "web\data\lib_08.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_12.js" as a payload file.  Its path in the package will be "web\data\lib_12.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_06.js" as a payload file.  Its path in the package will be "web\data\lib_06.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_07.js" as a payload file.  Its path in the package will be "web\data\lib_07.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_09.js" as a payload file.  Its path in the package will be "web\data\lib_09.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_11.js" as a payload file.  Its path in the package will be "web\data\lib_11.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_05.js" as a payload file.  Its path in the package will be "web\data\lib_05.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_13.js" as a payload file.  Its path in the package will be "web\data\lib_13.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_01.js" as a payload file.  Its path in the package will be "web\data\lib_01.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_index.js" as a payload file.  Its path in the package will be "web\data\lib_index.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_10.js" as a payload file.  Its path in the package will be "web\data\lib_10.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_04.js" as a payload file.  Its path in the package will be "web\data\lib_04.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_03.js" as a payload file.  Its path in the package will be "web\data\lib_03.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lib_02.js" as a payload file.  Its path in the package will be "web\data\lib_02.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\js\library.js" as a payload file.  Its path in the package will be "web\js\library.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\js\chart_view.js" as a payload file.  Its path in the package will be "web\js\chart_view.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\js\tuvi_engine.js" as a payload file.  Its path in the package will be "web\js\tuvi_engine.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\js\assistant.js" as a payload file.  Its path in the package will be "web\js\assistant.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\js\qr.js" as a payload file.  Its path in the package will be "web\js\qr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\css\app.css" as a payload file.  Its path in the package will be "web\css\app.css".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\ar.js" as a payload file.  Its path in the package will be "web\data\lang\ar.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\bg.js" as a payload file.  Its path in the package will be "web\data\lang\bg.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\bn.js" as a payload file.  Its path in the package will be "web\data\lang\bn.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\ca.js" as a payload file.  Its path in the package will be "web\data\lang\ca.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\cs.js" as a payload file.  Its path in the package will be "web\data\lang\cs.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\da.js" as a payload file.  Its path in the package will be "web\data\lang\da.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\de.js" as a payload file.  Its path in the package will be "web\data\lang\de.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\el.js" as a payload file.  Its path in the package will be "web\data\lang\el.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\es-419.js" as a payload file.  Its path in the package will be "web\data\lang\es-419.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\es.js" as a payload file.  Its path in the package will be "web\data\lang\es.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\eu.js" as a payload file.  Its path in the package will be "web\data\lang\eu.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\fa.js" as a payload file.  Its path in the package will be "web\data\lang\fa.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\fi.js" as a payload file.  Its path in the package will be "web\data\lang\fi.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\fr.js" as a payload file.  Its path in the package will be "web\data\lang\fr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\gl.js" as a payload file.  Its path in the package will be "web\data\lang\gl.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\he.js" as a payload file.  Its path in the package will be "web\data\lang\he.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\hi.js" as a payload file.  Its path in the package will be "web\data\lang\hi.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\hr.js" as a payload file.  Its path in the package will be "web\data\lang\hr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\hu.js" as a payload file.  Its path in the package will be "web\data\lang\hu.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\id.js" as a payload file.  Its path in the package will be "web\data\lang\id.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\it.js" as a payload file.  Its path in the package will be "web\data\lang\it.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\ja.js" as a payload file.  Its path in the package will be "web\data\lang\ja.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\ka.js" as a payload file.  Its path in the package will be "web\data\lang\ka.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\kk.js" as a payload file.  Its path in the package will be "web\data\lang\kk.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\km.js" as a payload file.  Its path in the package will be "web\data\lang\km.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\ko.js" as a payload file.  Its path in the package will be "web\data\lang\ko.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\lt.js" as a payload file.  Its path in the package will be "web\data\lang\lt.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\lv.js" as a payload file.  Its path in the package will be "web\data\lang\lv.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\ms.js" as a payload file.  Its path in the package will be "web\data\lang\ms.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\nb.js" as a payload file.  Its path in the package will be "web\data\lang\nb.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\nl.js" as a payload file.  Its path in the package will be "web\data\lang\nl.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\nn.js" as a payload file.  Its path in the package will be "web\data\lang\nn.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\pl.js" as a payload file.  Its path in the package will be "web\data\lang\pl.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\pt-BR.js" as a payload file.  Its path in the package will be "web\data\lang\pt-BR.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\pt.js" as a payload file.  Its path in the package will be "web\data\lang\pt.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\ro.js" as a payload file.  Its path in the package will be "web\data\lang\ro.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\ru.js" as a payload file.  Its path in the package will be "web\data\lang\ru.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\sk.js" as a payload file.  Its path in the package will be "web\data\lang\sk.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\sq.js" as a payload file.  Its path in the package will be "web\data\lang\sq.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\sr.js" as a payload file.  Its path in the package will be "web\data\lang\sr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\sv.js" as a payload file.  Its path in the package will be "web\data\lang\sv.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\ta.js" as a payload file.  Its path in the package will be "web\data\lang\ta.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\te.js" as a payload file.  Its path in the package will be "web\data\lang\te.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\th.js" as a payload file.  Its path in the package will be "web\data\lang\th.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\tr.js" as a payload file.  Its path in the package will be "web\data\lang\tr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\uk.js" as a payload file.  Its path in the package will be "web\data\lang\uk.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\uz.js" as a payload file.  Its path in the package will be "web\data\lang\uz.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\zh-CN.js" as a payload file.  Its path in the package will be "web\data\lang\zh-CN.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\zh-TW.js" as a payload file.  Its path in the package will be "web\data\lang\zh-TW.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\index.html" as a payload file.  Its path in the package will be "web\index.html".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\js\app.js" as a payload file.  Its path in the package will be "web\js\app.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\js\i18n.js" as a payload file.  Its path in the package will be "web\js\i18n.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\js\lunar.js" as a payload file.  Its path in the package will be "web\js\lunar.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\js\platform.js" as a payload file.  Its path in the package will be "web\js\platform.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\js\theme.js" as a payload file.  Its path in the package will be "web\js\theme.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\changelog.js" as a payload file.  Its path in the package will be "web\data\changelog.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\am.js" as a payload file.  Its path in the package will be "web\data\lang\am.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\as.js" as a payload file.  Its path in the package will be "web\data\lang\as.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\be.js" as a payload file.  Its path in the package will be "web\data\lang\be.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\ceb.js" as a payload file.  Its path in the package will be "web\data\lang\ceb.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\cv.js" as a payload file.  Its path in the package will be "web\data\lang\cv.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\eo.js" as a payload file.  Its path in the package will be "web\data\lang\eo.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\fil.js" as a payload file.  Its path in the package will be "web\data\lang\fil.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\jv.js" as a payload file.  Its path in the package will be "web\data\lang\jv.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\kn.js" as a payload file.  Its path in the package will be "web\data\lang\kn.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\ml.js" as a payload file.  Its path in the package will be "web\data\lang\ml.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\mr.js" as a payload file.  Its path in the package will be "web\data\lang\mr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\my.js" as a payload file.  Its path in the package will be "web\data\lang\my.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\ne.js" as a payload file.  Its path in the package will be "web\data\lang\ne.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\sa.js" as a payload file.  Its path in the package will be "web\data\lang\sa.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\sah.js" as a payload file.  Its path in the package will be "web\data\lang\sah.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\sc.js" as a payload file.  Its path in the package will be "web\data\lang\sc.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\data\lang\sdh.js" as a payload file.  Its path in the package will be "web\data\lang\sdh.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\js\about.js" as a payload file.  Its path in the package will be "web\js\about.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\web\js\calendar.js" as a payload file.  Its path in the package will be "web\js\calendar.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\AppliedAstrology.exe" as a payload file.  Its path in the package will be "AppliedAstrology.exe".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-x64\README.txt" as a payload file.  Its path in the package will be "README.txt".
+    
+    Package creation succeeded.
+    
+16:13:37 [INFO] > makeappx.exe pack /o /d D:\yh\aa003\windows\appx\layout-arm64 /p ***
+    Microsoft (R) MakeAppx Tool
+    
+    Copyright (C) 2013 Microsoft.  All rights reserved.
+    
+    
+    
+    The path (/p) parameter is: "\\?\D:\yh\aa003\windows\appx\bundle\AppliedAstrology_0.0.3_arm64.appx"
+    
+    The content directory (/d) parameter is: "\\?\D:\yh\aa003\windows\appx\layout-arm64"
+    
+    Enumerating files from directory "\\?\D:\yh\aa003\windows\appx\layout-arm64"
+    
+    Packing 108 file(s) in "\\?\D:\yh\aa003\windows\appx\layout-arm64" (content directory) to "\\?\D:\yh\aa003\windows\appx\bundle\AppliedAstrology_0.0.3_arm64.appx" (output file name).
+    
+    Memory limit defaulting to 8482615296 bytes.
+    
+    Using "\\?\D:\yh\aa003\windows\appx\layout-arm64\AppxManifest.xml" as the manifest for the package.
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\runtimes\win-arm64\native\WebView2Loader.dll" as a payload file.  Its path in the package will be "runtimes\win-arm64\native\WebView2Loader.dll".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\Microsoft.Web.WebView2.WinForms.dll" as a payload file.  Its path in the package will be "Microsoft.Web.WebView2.WinForms.dll".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\Microsoft.Web.WebView2.Core.dll" as a payload file.  Its path in the package will be "Microsoft.Web.WebView2.Core.dll".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\app_icon.ico" as a payload file.  Its path in the package will be "app_icon.ico".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\AppliedAstrology.exe.config" as a payload file.  Its path in the package will be "AppliedAstrology.exe.config".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\Assets\Square44x44Logo.png" as a payload file.  Its path in the package will be "Assets\Square44x44Logo.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\Assets\Wide310x150Logo.png" as a payload file.  Its path in the package will be "Assets\Wide310x150Logo.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\Assets\Square150x150Logo.png" as a payload file.  Its path in the package will be "Assets\Square150x150Logo.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\Assets\SplashScreen.png" as a payload file.  Its path in the package will be "Assets\SplashScreen.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\Assets\StoreLogo.png" as a payload file.  Its path in the package will be "Assets\StoreLogo.png".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_08.js" as a payload file.  Its path in the package will be "web\data\lib_08.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_12.js" as a payload file.  Its path in the package will be "web\data\lib_12.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_06.js" as a payload file.  Its path in the package will be "web\data\lib_06.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_07.js" as a payload file.  Its path in the package will be "web\data\lib_07.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_09.js" as a payload file.  Its path in the package will be "web\data\lib_09.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_11.js" as a payload file.  Its path in the package will be "web\data\lib_11.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_05.js" as a payload file.  Its path in the package will be "web\data\lib_05.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_13.js" as a payload file.  Its path in the package will be "web\data\lib_13.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_01.js" as a payload file.  Its path in the package will be "web\data\lib_01.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_index.js" as a payload file.  Its path in the package will be "web\data\lib_index.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_10.js" as a payload file.  Its path in the package will be "web\data\lib_10.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_04.js" as a payload file.  Its path in the package will be "web\data\lib_04.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_03.js" as a payload file.  Its path in the package will be "web\data\lib_03.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lib_02.js" as a payload file.  Its path in the package will be "web\data\lib_02.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\js\library.js" as a payload file.  Its path in the package will be "web\js\library.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\js\chart_view.js" as a payload file.  Its path in the package will be "web\js\chart_view.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\js\tuvi_engine.js" as a payload file.  Its path in the package will be "web\js\tuvi_engine.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\js\assistant.js" as a payload file.  Its path in the package will be "web\js\assistant.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\js\qr.js" as a payload file.  Its path in the package will be "web\js\qr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\css\app.css" as a payload file.  Its path in the package will be "web\css\app.css".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\ar.js" as a payload file.  Its path in the package will be "web\data\lang\ar.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\bg.js" as a payload file.  Its path in the package will be "web\data\lang\bg.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\bn.js" as a payload file.  Its path in the package will be "web\data\lang\bn.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\ca.js" as a payload file.  Its path in the package will be "web\data\lang\ca.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\cs.js" as a payload file.  Its path in the package will be "web\data\lang\cs.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\da.js" as a payload file.  Its path in the package will be "web\data\lang\da.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\de.js" as a payload file.  Its path in the package will be "web\data\lang\de.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\el.js" as a payload file.  Its path in the package will be "web\data\lang\el.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\es-419.js" as a payload file.  Its path in the package will be "web\data\lang\es-419.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\es.js" as a payload file.  Its path in the package will be "web\data\lang\es.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\eu.js" as a payload file.  Its path in the package will be "web\data\lang\eu.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\fa.js" as a payload file.  Its path in the package will be "web\data\lang\fa.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\fi.js" as a payload file.  Its path in the package will be "web\data\lang\fi.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\fr.js" as a payload file.  Its path in the package will be "web\data\lang\fr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\gl.js" as a payload file.  Its path in the package will be "web\data\lang\gl.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\he.js" as a payload file.  Its path in the package will be "web\data\lang\he.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\hi.js" as a payload file.  Its path in the package will be "web\data\lang\hi.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\hr.js" as a payload file.  Its path in the package will be "web\data\lang\hr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\hu.js" as a payload file.  Its path in the package will be "web\data\lang\hu.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\id.js" as a payload file.  Its path in the package will be "web\data\lang\id.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\it.js" as a payload file.  Its path in the package will be "web\data\lang\it.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\ja.js" as a payload file.  Its path in the package will be "web\data\lang\ja.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\ka.js" as a payload file.  Its path in the package will be "web\data\lang\ka.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\kk.js" as a payload file.  Its path in the package will be "web\data\lang\kk.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\km.js" as a payload file.  Its path in the package will be "web\data\lang\km.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\ko.js" as a payload file.  Its path in the package will be "web\data\lang\ko.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\lt.js" as a payload file.  Its path in the package will be "web\data\lang\lt.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\lv.js" as a payload file.  Its path in the package will be "web\data\lang\lv.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\ms.js" as a payload file.  Its path in the package will be "web\data\lang\ms.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\nb.js" as a payload file.  Its path in the package will be "web\data\lang\nb.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\nl.js" as a payload file.  Its path in the package will be "web\data\lang\nl.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\nn.js" as a payload file.  Its path in the package will be "web\data\lang\nn.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\pl.js" as a payload file.  Its path in the package will be "web\data\lang\pl.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\pt-BR.js" as a payload file.  Its path in the package will be "web\data\lang\pt-BR.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\pt.js" as a payload file.  Its path in the package will be "web\data\lang\pt.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\ro.js" as a payload file.  Its path in the package will be "web\data\lang\ro.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\ru.js" as a payload file.  Its path in the package will be "web\data\lang\ru.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\sk.js" as a payload file.  Its path in the package will be "web\data\lang\sk.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\sq.js" as a payload file.  Its path in the package will be "web\data\lang\sq.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\sr.js" as a payload file.  Its path in the package will be "web\data\lang\sr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\sv.js" as a payload file.  Its path in the package will be "web\data\lang\sv.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\ta.js" as a payload file.  Its path in the package will be "web\data\lang\ta.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\te.js" as a payload file.  Its path in the package will be "web\data\lang\te.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\th.js" as a payload file.  Its path in the package will be "web\data\lang\th.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\tr.js" as a payload file.  Its path in the package will be "web\data\lang\tr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\uk.js" as a payload file.  Its path in the package will be "web\data\lang\uk.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\uz.js" as a payload file.  Its path in the package will be "web\data\lang\uz.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\zh-CN.js" as a payload file.  Its path in the package will be "web\data\lang\zh-CN.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\zh-TW.js" as a payload file.  Its path in the package will be "web\data\lang\zh-TW.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\index.html" as a payload file.  Its path in the package will be "web\index.html".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\js\app.js" as a payload file.  Its path in the package will be "web\js\app.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\js\i18n.js" as a payload file.  Its path in the package will be "web\js\i18n.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\js\lunar.js" as a payload file.  Its path in the package will be "web\js\lunar.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\js\platform.js" as a payload file.  Its path in the package will be "web\js\platform.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\js\theme.js" as a payload file.  Its path in the package will be "web\js\theme.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\changelog.js" as a payload file.  Its path in the package will be "web\data\changelog.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\am.js" as a payload file.  Its path in the package will be "web\data\lang\am.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\as.js" as a payload file.  Its path in the package will be "web\data\lang\as.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\be.js" as a payload file.  Its path in the package will be "web\data\lang\be.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\ceb.js" as a payload file.  Its path in the package will be "web\data\lang\ceb.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\cv.js" as a payload file.  Its path in the package will be "web\data\lang\cv.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\eo.js" as a payload file.  Its path in the package will be "web\data\lang\eo.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\fil.js" as a payload file.  Its path in the package will be "web\data\lang\fil.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\jv.js" as a payload file.  Its path in the package will be "web\data\lang\jv.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\kn.js" as a payload file.  Its path in the package will be "web\data\lang\kn.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\ml.js" as a payload file.  Its path in the package will be "web\data\lang\ml.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\mr.js" as a payload file.  Its path in the package will be "web\data\lang\mr.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\my.js" as a payload file.  Its path in the package will be "web\data\lang\my.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\ne.js" as a payload file.  Its path in the package will be "web\data\lang\ne.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\sa.js" as a payload file.  Its path in the package will be "web\data\lang\sa.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\sah.js" as a payload file.  Its path in the package will be "web\data\lang\sah.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\sc.js" as a payload file.  Its path in the package will be "web\data\lang\sc.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\data\lang\sdh.js" as a payload file.  Its path in the package will be "web\data\lang\sdh.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\js\about.js" as a payload file.  Its path in the package will be "web\js\about.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\web\js\calendar.js" as a payload file.  Its path in the package will be "web\js\calendar.js".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\AppliedAstrology.exe" as a payload file.  Its path in the package will be "AppliedAstrology.exe".
+    
+    Processing "\\?\D:\yh\aa003\windows\appx\layout-arm64\README.txt" as a payload file.  Its path in the package will be "README.txt".
+    
+    Package creation succeeded.
+    
+16:13:41 [INFO] > makeappx.exe bundle /o /bv 0.0.3.0 /d D:\yh\aa003\windows\appx\bundle /p ***
+    Microsoft (R) MakeAppx Tool
+    
+    Copyright (C) 2013 Microsoft.  All rights reserved.
+    
+    
+    
+    The path (/p) parameter is: "\\?\D:\A.I Project\A.I Project - Applied Astrology (T? Vi ?ng D?ng)\Applied Astrology (T? Vi)\Applied Astrology (T? Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows.appxbundle"
+    
+    The content directory (/d) parameter is: "\\?\D:\yh\aa003\windows\appx\bundle"
+    
+    Enumerating files from directory "\\?\D:\yh\aa003\windows\appx\bundle"
+    
+    Packing 3 file(s) in "\\?\D:\yh\aa003\windows\appx\bundle" (content directory) to "\\?\D:\A.I Project\A.I Project - Applied Astrology (T? Vi ?ng D?ng)\Applied Astrology (T? Vi)\Applied Astrology (T? Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows.appxbundle" (output file name).
+    
+    Adding "\\?\D:\yh\aa003\windows\appx\bundle\AppliedAstrology_0.0.3_x86.appx" to the bundle as a payload package.  Its path in the bundle is "AppliedAstrology_0.0.3_x86.appx".
+    
+    Adding "\\?\D:\yh\aa003\windows\appx\bundle\AppliedAstrology_0.0.3_x64.appx" to the bundle as a payload package.  Its path in the bundle is "AppliedAstrology_0.0.3_x64.appx".
+    
+    Adding "\\?\D:\yh\aa003\windows\appx\bundle\AppliedAstrology_0.0.3_arm64.appx" to the bundle as a payload package.  Its path in the bundle is "AppliedAstrology_0.0.3_arm64.appx".
+    
+    Bundle creation succeeded.
+    
+16:13:42 [INFO] > signtool.exe sign /fd SHA256 /f D:\yh\aa002_keys\AppliedAstrology-codesign.pfx /p *** D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows.appxbundle
+    Done Adding Additional Store
+    Successfully signed: D:\A.I Project\A.I Project - Applied Astrology (T Vi ng Dng)\Applied Astrology (T Vi)\Applied Astrology (T Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows.appxbundle
+    
+16:13:44 [OK] 10_windows_appxbundle: OK 
+16:13:44 [STEP] 11_windows_msi: RUN 
+16:13:44 [INFO] > candle.exe -nologo -arch x86 -out D:\yh\aa003\windows\aa_x86.wixobj D:\yh\aa003\windows\aa_x86.wxs
+    aa_x86.wxs
+16:13:46 [INFO] > light.exe -nologo -sval -spdb -out D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows-x86.msi D:\yh\aa003\windows\aa_x86.wixobj
+16:13:57 [INFO] > signtool.exe sign /fd SHA256 /f D:\yh\aa002_keys\AppliedAstrology-codesign.pfx /p *** D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows-x86.msi
+    Done Adding Additional Store
+    Successfully signed: D:\A.I Project\A.I Project - Applied Astrology (T Vi ng Dng)\Applied Astrology (T Vi)\Applied Astrology (T Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows-x86.msi
+    
+16:13:58 [INFO] > candle.exe -nologo -arch x64 -out D:\yh\aa003\windows\aa_x64.wixobj D:\yh\aa003\windows\aa_x64.wxs
+    aa_x64.wxs
+16:13:59 [INFO] > light.exe -nologo -sval -spdb -out D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows-x64.msi D:\yh\aa003\windows\aa_x64.wixobj
+16:14:09 [INFO] > signtool.exe sign /fd SHA256 /f D:\yh\aa002_keys\AppliedAstrology-codesign.pfx /p *** D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows-x64.msi
+    Done Adding Additional Store
+    Successfully signed: D:\A.I Project\A.I Project - Applied Astrology (T Vi ng Dng)\Applied Astrology (T Vi)\Applied Astrology (T Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows-x64.msi
+    
+16:14:09 [INFO] > candle.exe -nologo -arch arm64 -out D:\yh\aa003\windows\aa_arm64.wixobj D:\yh\aa003\windows\aa_arm64.wxs
+    aa_arm64.wxs
+16:14:10 [INFO] > light.exe -nologo -sval -spdb -out D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows-arm64.msi D:\yh\aa003\windows\aa_arm64.wixobj
+16:14:20 [INFO] > signtool.exe sign /fd SHA256 /f D:\yh\aa002_keys\AppliedAstrology-codesign.pfx /p *** D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows-arm64.msi
+    Done Adding Additional Store
+    Successfully signed: D:\A.I Project\A.I Project - Applied Astrology (T Vi ng Dng)\Applied Astrology (T Vi)\Applied Astrology (T Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows-arm64.msi
+    
+16:14:21 [INFO] > signtool.exe sign /fd SHA256 /f D:\yh\aa002_keys\AppliedAstrology-codesign.pfx /p *** D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows-Setup.exe
+    Done Adding Additional Store
+    Successfully signed: D:\A.I Project\A.I Project - Applied Astrology (T Vi ng Dng)\Applied Astrology (T Vi)\Applied Astrology (T Vi)\output\0.0.3\AppliedAstrology-0.0.3-windows-Setup.exe
+    
+16:14:21 [OK] 11_windows_msi: OK 
+16:14:21 [STEP] 12_checksums: RUN 
+16:14:21 [INFO]   7e96270c14f12f99f6d5016f2a71ae7105945cfe88a770413128abb1b2f64c6d *AppliedAstrology-0.0.3-arm64-v8a.apk
+16:14:21 [INFO]   3ae9210450ad97fbf2ef84642d56beb79519301eaf8d134500e797aaa346fd6d *AppliedAstrology-0.0.3-armeabi-v7a.apk
+16:14:21 [INFO]   2d208698cad1bf9672284d91571c0f74d5dafd93ad7fecef3b0d86f75a52fe73 *AppliedAstrology-0.0.3-signing-certificate.cer
+16:14:21 [INFO]   9c8a2f36afe770aa907ce9bc33c4c667c010dba44c8cc80935d1466521f8e0f0 *AppliedAstrology-0.0.3-windows.appxbundle
+16:14:21 [INFO]   3ed27284f167b8f0fa895893fa447d7a35b8d900fbb4f28c813351fa94a5685c *AppliedAstrology-0.0.3-windows-arm64.msi
+16:14:21 [INFO]   573a9184a26df43003aa98e0caa8ccda070ae53d8d41d871da38a9aeb903870a *AppliedAstrology-0.0.3-windows-portable.zip
+16:14:21 [INFO]   0e95b8de9046a9eedeeb46fe1e0f5336a30aaa3c74ec5a8dac93dd693bbeb644 *AppliedAstrology-0.0.3-windows-Setup.exe
+16:14:21 [INFO]   b5f9a354b4aa824cca730d25b95aa472bf0dc88e1296e41df51df629e27068ca *AppliedAstrology-0.0.3-windows-x64.msi
+16:14:21 [INFO]   e0033c852ce037e6dbe86f25f65dcfe0da1163563d1f70f0d6e6ed1170607e82 *AppliedAstrology-0.0.3-windows-x86.msi
+16:14:21 [INFO]   c8e481e63d4e6f43836923c24a03174371fd113b2f3b1de0ad6a50ee997ae479 *AppliedAstrology-0.0.3-x86_64.apk
+16:14:21 [OK] 12_checksums: OK 
+16:14:21 [STEP] 20_android_emulator_and_devices: RUN 
+16:14:21 [INFO] > adb.exe start-server
+    adb devices | List of devices attached
+    adb devices | <device-serial>	device
+    adb devices | 
+16:14:22 [INFO]   device <device-serial> (SM-N960N, API 29, abis arm64-v8a,armeabi-v7a,armeabi) -> arm64-v8a
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | Success
+    adb -s <device-serial> install -g D:\yh\aa003\prev\AppliedAstrology-0.0.2-arm64-v8a.apk | Performing Streamed Install
+    adb -s <device-serial> install -g D:\yh\aa003\prev\AppliedAstrology-0.0.2-arm64-v8a.apk | Success
+    adb -s <device-serial> install -r -g D:\yh\aa003\android\AppliedAstrology-0.0.3-arm64-v8a.apk | Performing Streamed Install
+    adb -s <device-serial> install -r -g D:\yh\aa003\android\AppliedAstrology-0.0.3-arm64-v8a.apk | Success
+16:14:50 [OK]   upgrade test device_SM-N960N : prev=1 versionName=0.0.2 -> versionName=0.0.3 result=Success
+    adb -s <device-serial> shell am start -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Starting: Intent { cmp=com.appliedastrology.tuvi/.MainActivity (has extras) }
+    adb -s <device-serial> pull /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest D:\yh\aa003\reports\android\device_SM-N960N | /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest/: 39 files pulled, 0 skipped. 18.4 MB/s (7589205 bytes in 0.394s)
+    adb -s <device-serial> pull /sdcard/aa_test.mp4 D:\yh\aa003\reports\android\device_SM-N960N\android_test_video.mp4 | /sdcard/aa_test.mp4: 1 file pulled, 0 skipped. 34.2 MB/s (5226544 bytes in 0.146s)
+16:17:24 [OK]   SELFTEST device_SM-N960N: 36/36 passed
+16:17:24 [INFO]     PASS 01_chart_build palaces=12 lunar=20/7/1995 cuc=Thổ Ngũ Cục
+16:17:24 [INFO]     PASS 02_palace_detail related=4
+16:17:24 [INFO]     PASS 03_lunar_input solar=22/3/2023
+16:17:24 [INFO]     PASS 04_qr size=29
+16:17:24 [INFO]     PASS 05_png bytes=377602
+16:17:24 [INFO]     PASS 06_save_profile saved=1
+16:17:24 [INFO]     PASS 07_library_home chapters=13 articles=611
+16:17:24 [INFO]     PASS 08_library_chapter 
+16:17:24 [INFO]     PASS 09_reader chars=21432
+16:17:24 [INFO]     PASS 10_search results=300 native=true
+16:17:24 [INFO]     PASS 11_search_noaccent results=300
+16:17:24 [INFO]     PASS 12_assistant_overview chars=1379
+16:17:24 [INFO]     PASS 13_assistant_question chars=1322
+16:17:24 [INFO]     PASS 14_assistant_year 
+16:17:24 [INFO]     PASS 15_settings_theme 
+16:17:24 [INFO]     PASS 16_settings_language_en 
+16:17:24 [INFO]     PASS 17_settings_language_ja ライブラリ
+16:17:24 [INFO]     PASS 18_settings_font_layout 
+16:17:24 [INFO]     PASS 19_chart_list_layout 
+16:17:24 [INFO]     PASS 20_desktop_dex 
+16:17:24 [INFO]     PASS 21_backup_export 
+16:17:24 [INFO]     PASS 22_backup_import 
+16:17:24 [INFO]     PASS 23_network_check Connected · Latency: 971 msIP: 222.252.212.181 · Location: VN · PoP HKG · WARP not detected
+16:17:24 [INFO]     PASS 24_calendar_view days=30/30 today=3/11
+16:17:24 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+16:17:24 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+16:17:24 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+16:17:24 [INFO]     PASS 28_paper_background paper=vangchanh
+16:17:24 [INFO]     PASS 29_about_view sections=5
+16:17:24 [INFO]     PASS 30_update_check latest=0.0.2 current=0.0.3 newer=false assets=15 asset=AppliedAstrology-0.0.2-arm64-v8a.apk
+16:17:24 [INFO]     PASS 31_update_download AppliedAstrology-0.0.2-arm64-v8a.apk done 2750568/2750568 3516ms 
+16:17:24 [INFO]     PASS 32_app_logs native=2992 chars
+16:17:24 [INFO]     PASS 33_error_report crash files=0 url=1021 chars
+16:17:24 [INFO]     PASS 34_safe_area nav 66-133 / viewport 387 header.top=0
+16:17:24 [INFO]     PASS 35_language_fr_new Calendrier
+16:17:24 [INFO]     PASS 36_restore_defaults 
+16:17:24 [INFO]   AVDs: Medium_Phone_API_37.0, OOS_Android6_API23, YomiHub_TV_API34
+16:17:30 [INFO]   starting emulator Medium_Phone_API_37.0 on emulator-5580
+16:18:45 [INFO]   device emulator-5580 (sdk_gphone64_x86_64, API 37, abis x86_64,arm64-v8a) -> x86_64
+    adb -s emulator-5580 uninstall com.appliedastrology.tuvi | Success
+    adb -s emulator-5580 install -g D:\yh\aa003\prev\AppliedAstrology-0.0.2-x86_64.apk | Performing Streamed Install
+    adb -s emulator-5580 install -g D:\yh\aa003\prev\AppliedAstrology-0.0.2-x86_64.apk | Success
+    adb -s emulator-5580 install -r -g D:\yh\aa003\android\AppliedAstrology-0.0.3-x86_64.apk | Performing Streamed Install
+    adb -s emulator-5580 install -r -g D:\yh\aa003\android\AppliedAstrology-0.0.3-x86_64.apk | Success
+16:18:54 [OK]   upgrade test emulator_Medium_Phone_API_37.0 : prev=1 versionName=0.0.2 -> versionName=0.0.3 result=Success
+    adb -s emulator-5580 shell am start -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Starting: Intent { cmp=com.appliedastrology.tuvi/.MainActivity (has extras) }
+    adb -s emulator-5580 pull /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest D:\yh\aa003\reports\android\emulator_Medium_Phone_API_37.0 | /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest/: 39 files pulled, 0 skipped. 20.4 MB/s (8924063 bytes in 0.418s)
+    adb -s emulator-5580 pull /sdcard/aa_test.mp4 D:\yh\aa003\reports\android\emulator_Medium_Phone_API_37.0\android_test_video.mp4 | /sdcard/aa_test.mp4: 1 file pulled, 0 skipped. 59.3 MB/s (2980494 bytes in 0.048s)
+16:21:25 [OK]   SELFTEST emulator_Medium_Phone_API_37.0: 36/36 passed
+16:21:25 [INFO]     PASS 01_chart_build palaces=12 lunar=20/7/1995 cuc=Thổ Ngũ Cục
+16:21:25 [INFO]     PASS 02_palace_detail related=4
+16:21:25 [INFO]     PASS 03_lunar_input solar=22/3/2023
+16:21:25 [INFO]     PASS 04_qr size=29
+16:21:25 [INFO]     PASS 05_png bytes=373794
+16:21:25 [INFO]     PASS 06_save_profile saved=1
+16:21:25 [INFO]     PASS 07_library_home chapters=13 articles=611
+16:21:25 [INFO]     PASS 08_library_chapter 
+16:21:25 [INFO]     PASS 09_reader chars=21432
+16:21:25 [INFO]     PASS 10_search results=300 native=true
+16:21:25 [INFO]     PASS 11_search_noaccent results=300
+16:21:25 [INFO]     PASS 12_assistant_overview chars=1379
+16:21:25 [INFO]     PASS 13_assistant_question chars=1322
+16:21:25 [INFO]     PASS 14_assistant_year 
+16:21:25 [INFO]     PASS 15_settings_theme 
+16:21:25 [INFO]     PASS 16_settings_language_en 
+16:21:25 [INFO]     PASS 17_settings_language_ja ライブラリ
+16:21:25 [INFO]     PASS 18_settings_font_layout 
+16:21:25 [INFO]     PASS 19_chart_list_layout 
+16:21:25 [INFO]     PASS 20_desktop_dex 
+16:21:25 [INFO]     PASS 21_backup_export 
+16:21:25 [INFO]     PASS 22_backup_import 
+16:21:25 [INFO]     PASS 23_network_check Connected · Latency: 228 msIP: 222.252.212.181 · Location: VN · PoP HKG · WARP not detected
+16:21:25 [INFO]     PASS 24_calendar_view days=30/30 today=3/11
+16:21:25 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+16:21:25 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+16:21:25 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+16:21:25 [INFO]     PASS 28_paper_background paper=vangchanh
+16:21:25 [INFO]     PASS 29_about_view sections=5
+16:21:25 [INFO]     PASS 30_update_check latest=0.0.2 current=0.0.3 newer=false assets=15 asset=AppliedAstrology-0.0.2-x86_64.apk
+16:21:25 [INFO]     PASS 31_update_download AppliedAstrology-0.0.2-x86_64.apk done 2750565/2750565 1410ms 
+16:21:25 [INFO]     PASS 32_app_logs native=3077 chars
+16:21:25 [INFO]     PASS 33_error_report crash files=0 url=1042 chars
+16:21:25 [INFO]     PASS 34_safe_area nav 785-866 / viewport 866 header.top=0
+16:21:25 [INFO]     PASS 35_language_fr_new Calendrier
+16:21:25 [INFO]     PASS 36_restore_defaults 
+16:21:33 [INFO]   starting emulator OOS_Android6_API23 on emulator-5582
+16:22:16 [INFO]   device emulator-5582 (Android SDK built for x86_64, API 23, abis x86_64,x86,) -> x86_64
+    adb -s emulator-5582 uninstall com.appliedastrology.tuvi | Success
+    adb -s emulator-5582 uninstall com.appliedastrology.tuvi | 
+    adb -s emulator-5582 install -g D:\yh\aa003\prev\AppliedAstrology-0.0.2-x86_64.apk | D:\yh\aa003\prev\AppliedAstrology-0.0.2-x86_64.apk: 1 file pushed, 0 skipped. 34.2 MB/s (2750565 bytes in 0.077s)
+    adb -s emulator-5582 install -g D:\yh\aa003\prev\AppliedAstrology-0.0.2-x86_64.apk | Performing Push Install
+    adb -s emulator-5582 install -g D:\yh\aa003\prev\AppliedAstrology-0.0.2-x86_64.apk | 	pkg: /data/local/tmp/AppliedAstrology-0.0.2-x86_64.apk
+    adb -s emulator-5582 install -g D:\yh\aa003\prev\AppliedAstrology-0.0.2-x86_64.apk | 
+    adb -s emulator-5582 install -g D:\yh\aa003\prev\AppliedAstrology-0.0.2-x86_64.apk | Success
+    adb -s emulator-5582 install -g D:\yh\aa003\prev\AppliedAstrology-0.0.2-x86_64.apk | 
+    adb -s emulator-5582 install -r -g D:\yh\aa003\android\AppliedAstrology-0.0.3-x86_64.apk | D:\yh\aa003\android\AppliedAstrology-0.0.3-x86_64.apk: 1 file pushed, 0 skipped. 20.4 MB/s (2919942 bytes in 0.137s)
+    adb -s emulator-5582 install -r -g D:\yh\aa003\android\AppliedAstrology-0.0.3-x86_64.apk | Performing Push Install
+    adb -s emulator-5582 install -r -g D:\yh\aa003\android\AppliedAstrology-0.0.3-x86_64.apk | 	pkg: /data/local/tmp/AppliedAstrology-0.0.3-x86_64.apk
+    adb -s emulator-5582 install -r -g D:\yh\aa003\android\AppliedAstrology-0.0.3-x86_64.apk | 
+    adb -s emulator-5582 install -r -g D:\yh\aa003\android\AppliedAstrology-0.0.3-x86_64.apk | Success
+    adb -s emulator-5582 install -r -g D:\yh\aa003\android\AppliedAstrology-0.0.3-x86_64.apk | 
+16:22:22 [OK]   upgrade test emulator_OOS_Android6_API23 : prev=1 versionName=0.0.2 -> versionName=0.0.3 result=
+    adb -s emulator-5582 shell am start -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Starting: Intent { cmp=com.appliedastrology.tuvi/.MainActivity (has extras) }
+    adb -s emulator-5582 shell am start -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | 
+    adb -s emulator-5582 pull /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest D:\yh\aa003\reports\android\emulator_OOS_Android6_API23 | /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest/: 39 files pulled, 0 skipped. 34.5 MB/s (7677781 bytes in 0.212s)
+    adb -s emulator-5582 pull /sdcard/aa_test.mp4 D:\yh\aa003\reports\android\emulator_OOS_Android6_API23\android_test_video.mp4 | /sdcard/aa_test.mp4: 1 file pulled, 0 skipped. 82.0 MB/s (3547761 bytes in 0.041s)
+16:24:43 [ERR]   SELFTEST emulator_OOS_Android6_API23: 35/36 passed
+16:24:43 [INFO]     PASS 01_chart_build palaces=12 lunar=20/7/1995 cuc=Thổ Ngũ Cục
+16:24:43 [INFO]     PASS 02_palace_detail related=4
+16:24:43 [INFO]     PASS 03_lunar_input solar=22/3/2023
+16:24:43 [INFO]     PASS 04_qr size=29
+16:24:43 [INFO]     PASS 05_png bytes=388502
+16:24:43 [INFO]     PASS 06_save_profile saved=1
+16:24:43 [INFO]     PASS 07_library_home chapters=13 articles=611
+16:24:43 [INFO]     PASS 08_library_chapter 
+16:24:43 [INFO]     PASS 09_reader chars=21432
+16:24:43 [INFO]     PASS 10_search results=300 native=true
+16:24:43 [INFO]     PASS 11_search_noaccent results=300
+16:24:43 [INFO]     PASS 12_assistant_overview chars=1379
+16:24:43 [INFO]     PASS 13_assistant_question chars=1322
+16:24:43 [INFO]     PASS 14_assistant_year 
+16:24:43 [INFO]     PASS 15_settings_theme 
+16:24:43 [INFO]     PASS 16_settings_language_en 
+16:24:43 [INFO]     PASS 17_settings_language_ja ライブラリ
+16:24:43 [INFO]     PASS 18_settings_font_layout 
+16:24:43 [INFO]     PASS 19_chart_list_layout 
+16:24:43 [INFO]     PASS 20_desktop_dex 
+16:24:43 [INFO]     PASS 21_backup_export 
+16:24:43 [INFO]     PASS 22_backup_import 
+16:24:43 [INFO]     PASS 23_network_check No Internet connection
+16:24:43 [INFO]     PASS 24_calendar_view days=30/30 today=3/11
+16:24:43 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+16:24:43 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+16:24:43 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+16:24:43 [INFO]     PASS 28_paper_background paper=vangchanh
+16:24:43 [INFO]     PASS 29_about_view sections=5
+16:24:43 [INFO]     PASS 30_update_check latest=0.0.2 current=0.0.3 newer=false assets=15 asset=AppliedAstrology-0.0.2-x86_64.apk
+16:24:43 [INFO]     FAIL 31_update_download AppliedAstrology-0.0.2-x86_64.apk error 0/0 705ms javax.net.ssl.SSLHandshakeException: java.security.cert.CertPathValidatorException: Trust anchor for certification path not found.
+16:24:43 [INFO]     PASS 32_app_logs native=3008 chars
+16:24:43 [INFO]     PASS 33_error_report crash files=0 url=1069 chars
+16:24:43 [INFO]     PASS 34_safe_area nav 650-708 / viewport 708 header.top=0
+16:24:43 [INFO]     PASS 35_language_fr_new Calendrier
+16:24:43 [INFO]     PASS 36_restore_defaults 
+16:24:51 [OK] 20_android_emulator_and_devices: OK 
+16:24:51 [STEP] 21_windows_tests: RUN 
+16:26:54 [OK]   SELFTEST portable_webview2: 36/36 passed (Edge WebView2 156.0.4314.58)
+16:26:54 [INFO]     PASS 01_chart_build palaces=12 lunar=20/7/1995 cuc=Thổ Ngũ Cục
+16:26:54 [INFO]     PASS 02_palace_detail related=4
+16:26:54 [INFO]     PASS 03_lunar_input solar=22/3/2023
+16:26:54 [INFO]     PASS 04_qr size=29
+16:26:54 [INFO]     PASS 05_png bytes=331122
+16:26:54 [INFO]     PASS 06_save_profile saved=1
+16:26:54 [INFO]     PASS 07_library_home chapters=13 articles=611
+16:26:54 [INFO]     PASS 08_library_chapter 
+16:26:54 [INFO]     PASS 09_reader chars=21432
+16:26:54 [INFO]     PASS 10_search results=599 native=false
+16:26:54 [INFO]     PASS 11_search_noaccent results=604
+16:26:54 [INFO]     PASS 12_assistant_overview chars=1379
+16:26:54 [INFO]     PASS 13_assistant_question chars=1322
+16:26:54 [INFO]     PASS 14_assistant_year 
+16:26:54 [INFO]     PASS 15_settings_theme 
+16:26:54 [INFO]     PASS 16_settings_language_en 
+16:26:54 [INFO]     PASS 17_settings_language_ja ライブラリ
+16:26:54 [INFO]     PASS 18_settings_font_layout 
+16:26:54 [INFO]     PASS 19_chart_list_layout 
+16:26:54 [INFO]     PASS 20_desktop_dex 
+16:26:54 [INFO]     PASS 21_backup_export 
+16:26:54 [INFO]     PASS 22_backup_import 
+16:26:54 [INFO]     PASS 23_network_check Connected · Latency: 276 msIP: 222.252.212.181 · Location: VN · PoP HKG · WARP not detected
+16:26:54 [INFO]     PASS 24_calendar_view days=30/30 today=3/11
+16:26:54 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+16:26:54 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+16:26:54 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+16:26:54 [INFO]     PASS 28_paper_background paper=vangchanh
+16:26:54 [INFO]     PASS 29_about_view sections=5
+16:26:54 [INFO]     PASS 30_update_check latest=0.0.2 current=0.0.3 newer=false assets=15 asset=AppliedAstrology-0.0.2-windows-portable.zip
+16:26:54 [INFO]     PASS 31_update_download AppliedAstrology-0.0.2-windows-portable.zip done 3003885/3003885 2136ms 
+16:26:54 [INFO]     PASS 32_app_logs native=3742 chars
+16:26:54 [INFO]     PASS 33_error_report crash files=0 url=1032 chars
+16:26:54 [INFO]     PASS 34_safe_area nav 66-134 / viewport 861 header.top=0
+16:26:54 [INFO]     PASS 35_language_fr_new Calendrier
+16:26:54 [INFO]     PASS 36_restore_defaults 
+16:28:50 [OK]   SELFTEST portable_ie11: 36/36 passed (Internet Explorer 11 (MSHTML))
+16:28:50 [INFO]     PASS 01_chart_build palaces=12 lunar=20/7/1995 cuc=Thổ Ngũ Cục
+16:28:50 [INFO]     PASS 02_palace_detail related=4
+16:28:50 [INFO]     PASS 03_lunar_input solar=22/3/2023
+16:28:50 [INFO]     PASS 04_qr size=29
+16:28:50 [INFO]     PASS 05_png bytes=211738
+16:28:50 [INFO]     PASS 06_save_profile saved=2
+16:28:50 [INFO]     PASS 07_library_home chapters=13 articles=611
+16:28:50 [INFO]     PASS 08_library_chapter 
+16:28:50 [INFO]     PASS 09_reader chars=21432
+16:28:50 [INFO]     PASS 10_search results=599 native=false
+16:28:50 [INFO]     PASS 11_search_noaccent results=604
+16:28:50 [INFO]     PASS 12_assistant_overview chars=1379
+16:28:50 [INFO]     PASS 13_assistant_question chars=1322
+16:28:50 [INFO]     PASS 14_assistant_year 
+16:28:50 [INFO]     PASS 15_settings_theme 
+16:28:50 [INFO]     PASS 16_settings_language_en 
+16:28:50 [INFO]     PASS 17_settings_language_ja ライブラリ
+16:28:50 [INFO]     PASS 18_settings_font_layout 
+16:28:50 [INFO]     PASS 19_chart_list_layout 
+16:28:50 [INFO]     PASS 20_desktop_dex 
+16:28:50 [INFO]     PASS 21_backup_export 
+16:28:50 [INFO]     PASS 22_backup_import 
+16:28:50 [INFO]     PASS 23_network_check Connected · Latency: 220 msIP: 222.252.212.181 · Location: VN · PoP HKG · WARP not detected
+16:28:50 [INFO]     PASS 24_calendar_view days=30/30 today=3/11
+16:28:50 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+16:28:50 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+16:28:50 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+16:28:50 [INFO]     PASS 28_paper_background paper=vangchanh
+16:28:50 [INFO]     PASS 29_about_view sections=5
+16:28:50 [INFO]     PASS 30_update_check latest=0.0.2 current=0.0.3 newer=false assets=15 asset=AppliedAstrology-0.0.2-windows-portable.zip
+16:28:50 [INFO]     PASS 31_update_download AppliedAstrology-0.0.2-windows-portable.zip done 3003885/3003885 1406ms 
+16:28:50 [INFO]     PASS 32_app_logs native=11008 chars
+16:28:50 [INFO]     PASS 33_error_report crash files=0 url=971 chars
+16:28:50 [INFO]     PASS 34_safe_area nav 66-134 / viewport 861 header.top=0
+16:28:50 [INFO]     PASS 35_language_fr_new Calendrier
+16:28:50 [INFO]     PASS 36_restore_defaults 
+16:28:52 [INFO]   previous Setup.exe 0.0.2 installed: file version 0.0.2.0
+16:28:53 [OK]   Setup.exe /S exit 0; installed: True; file version after upgrade: 0.0.3.0
+16:30:49 [OK]   SELFTEST setup_exe_installed: 36/36 passed (Edge WebView2 156.0.4314.58)
+16:30:49 [INFO]     PASS 01_chart_build palaces=12 lunar=20/7/1995 cuc=Thổ Ngũ Cục
+16:30:49 [INFO]     PASS 02_palace_detail related=4
+16:30:49 [INFO]     PASS 03_lunar_input solar=22/3/2023
+16:30:49 [INFO]     PASS 04_qr size=29
+16:30:49 [INFO]     PASS 05_png bytes=331122
+16:30:49 [INFO]     PASS 06_save_profile saved=8
+16:30:49 [INFO]     PASS 07_library_home chapters=13 articles=611
+16:30:49 [INFO]     PASS 08_library_chapter 
+16:30:49 [INFO]     PASS 09_reader chars=21432
+16:30:49 [INFO]     PASS 10_search results=599 native=false
+16:30:49 [INFO]     PASS 11_search_noaccent results=604
+16:30:49 [INFO]     PASS 12_assistant_overview chars=1379
+16:30:49 [INFO]     PASS 13_assistant_question chars=1322
+16:30:49 [INFO]     PASS 14_assistant_year 
+16:30:49 [INFO]     PASS 15_settings_theme 
+16:30:49 [INFO]     PASS 16_settings_language_en 
+16:30:49 [INFO]     PASS 17_settings_language_ja ライブラリ
+16:30:49 [INFO]     PASS 18_settings_font_layout 
+16:30:49 [INFO]     PASS 19_chart_list_layout 
+16:30:49 [INFO]     PASS 20_desktop_dex 
+16:30:49 [INFO]     PASS 21_backup_export 
+16:30:49 [INFO]     PASS 22_backup_import 
+16:30:49 [INFO]     PASS 23_network_check Connected · Latency: 166 msIP: 222.252.212.181 · Location: VN · PoP HKG · WARP not detected
+16:30:49 [INFO]     PASS 24_calendar_view days=30/30 today=3/11
+16:30:49 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+16:30:49 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+16:30:49 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+16:30:49 [INFO]     PASS 28_paper_background paper=vangchanh
+16:30:49 [INFO]     PASS 29_about_view sections=5
+16:30:49 [INFO]     PASS 30_update_check latest=0.0.2 current=0.0.3 newer=false assets=15 asset=AppliedAstrology-0.0.2-windows-Setup.exe
+16:30:49 [INFO]     PASS 31_update_download AppliedAstrology-0.0.2-windows-Setup.exe done 3024784/3024784 2120ms 
+16:30:49 [INFO]     PASS 32_app_logs native=34030 chars
+16:30:49 [INFO]     PASS 33_error_report crash files=0 url=1029 chars
+16:30:49 [INFO]     PASS 34_safe_area nav 66-134 / viewport 861 header.top=0
+16:30:49 [INFO]     PASS 35_language_fr_new Calendrier
+16:30:49 [INFO]     PASS 36_restore_defaults 
+16:30:57 [INFO]   uninstall: folder removed = True; ARP key removed = True
+16:31:00 [INFO]   msiexec /i exit 0
+16:32:57 [OK]   SELFTEST msi_x64: 36/36 passed (Edge WebView2 156.0.4314.58)
+16:32:57 [INFO]     PASS 01_chart_build palaces=12 lunar=20/7/1995 cuc=Thổ Ngũ Cục
+16:32:57 [INFO]     PASS 02_palace_detail related=4
+16:32:57 [INFO]     PASS 03_lunar_input solar=22/3/2023
+16:32:57 [INFO]     PASS 04_qr size=29
+16:32:57 [INFO]     PASS 05_png bytes=331122
+16:32:57 [INFO]     PASS 06_save_profile saved=9
+16:32:57 [INFO]     PASS 07_library_home chapters=13 articles=611
+16:32:57 [INFO]     PASS 08_library_chapter 
+16:32:57 [INFO]     PASS 09_reader chars=21432
+16:32:57 [INFO]     PASS 10_search results=599 native=false
+16:32:57 [INFO]     PASS 11_search_noaccent results=604
+16:32:57 [INFO]     PASS 12_assistant_overview chars=1379
+16:32:57 [INFO]     PASS 13_assistant_question chars=1322
+16:32:57 [INFO]     PASS 14_assistant_year 
+16:32:57 [INFO]     PASS 15_settings_theme 
+16:32:57 [INFO]     PASS 16_settings_language_en 
+16:32:57 [INFO]     PASS 17_settings_language_ja ライブラリ
+16:32:57 [INFO]     PASS 18_settings_font_layout 
+16:32:57 [INFO]     PASS 19_chart_list_layout 
+16:32:57 [INFO]     PASS 20_desktop_dex 
+16:32:57 [INFO]     PASS 21_backup_export 
+16:32:57 [INFO]     PASS 22_backup_import 
+16:32:57 [INFO]     PASS 23_network_check Connected · Latency: 232 msIP: 222.252.212.181 · Location: VN · PoP HKG · WARP not detected
+16:32:58 [INFO]     PASS 24_calendar_view days=30/30 today=3/11
+16:32:58 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+16:32:58 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+16:32:58 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+16:32:58 [INFO]     PASS 28_paper_background paper=vangchanh
+16:32:58 [INFO]     PASS 29_about_view sections=5
+16:32:58 [INFO]     PASS 30_update_check latest=0.0.2 current=0.0.3 newer=false assets=15 asset=AppliedAstrology-0.0.2-windows-x64.msi
+16:32:58 [INFO]     PASS 31_update_download AppliedAstrology-0.0.2-windows-x64.msi done 2187264/2187264 3550ms 
+16:32:58 [INFO]     PASS 32_app_logs native=41222 chars
+16:32:58 [INFO]     PASS 33_error_report crash files=0 url=1027 chars
+16:32:58 [INFO]     PASS 34_safe_area nav 66-134 / viewport 861 header.top=0
+16:32:58 [INFO]     PASS 35_language_fr_new Calendrier
+16:32:58 [INFO]     PASS 36_restore_defaults 
+16:33:00 [INFO]   msiexec /x exit 0
+16:33:00 [INFO]   (LocalMachine\TrustedPeople needs admin - trying user install)
+16:33:06 [ERR]   signed bundle install failed (Deployment failed with HRESULT: 0x80073CF0, Package could not be opened.
+
+error 0x800B0109: The root certificate of the signature in the app package or bundle must be trusted.
+
+NOTE: For additional information, look for [ActivityId] 8de4a9ed-6ad0-0006-c7a3-ed8ed06add01 in the Event Log or use the command line Get-AppPackageLog -ActivityID 8de4a9ed-6ad0-0006-c7a3-ed8ed06add01
+); trying developer-mode registration of the x64 layout
+16:33:10 [INFO]   appx installed: AppliedAstrology.TuViUngDung_0.0.3.0_x64__5ttbhtpmk0d5g
+16:35:07 [OK]   SELFTEST appxbundle: 36/36
+16:35:13 [OK] 21_windows_tests: OK 
+16:35:13 [STEP] 22_test_report: RUN 
+16:35:13 [OK] 22_test_report: OK 
+16:35:13 [OK] === ALL DONE ===

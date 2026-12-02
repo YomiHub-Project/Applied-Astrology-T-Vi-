@@ -1,0 +1,139 @@
+﻿19:21:12 [INFO] === Applied Astrology 0.0.3 build started. Repo: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi) ===
+19:21:12 [STEP] 00_probe_tools: RUN 
+19:21:18 [INFO]   adb         = D:\yh\tools\android-sdk\platform-tools\adb.exe
+19:21:18 [INFO]   androidJar  = D:\yh\tools\android-sdk\platforms\android-35\android.jar
+19:21:18 [INFO]   avdmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\avdmanager.bat
+19:21:18 [INFO]   bt          = D:\yh\tools\android-sdk\build-tools\36.0.0
+19:21:18 [INFO]   clang       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe
+19:21:18 [INFO]   csc         = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+19:21:18 [INFO]   csc4        = C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+19:21:18 [INFO]   emulator    = C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe
+19:21:18 [INFO]   ffmpeg      = D:\yh\tools\ffmpeg-9.0.2-essentials_build\bin\ffmpeg.exe
+19:21:18 [INFO]   git         = C:\Program Files\Git\cmd\git.exe
+19:21:18 [INFO]   java        = D:\yh\tools\jdk\bin\java.exe
+19:21:18 [INFO]   jdk         = D:\yh\tools\jdk
+19:21:18 [INFO]   makeappx    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makeappx.exe
+19:21:18 [INFO]   ndk         = D:\yh\tools\android-sdk\ndk\28.2.13676358
+19:21:18 [INFO]   netref      = C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+19:21:18 [INFO]   node        = C:\Program Files\nodejs\node.exe
+19:21:18 [INFO]   nuget       = D:\yh\tools\nuget\nuget.exe
+19:21:18 [INFO]   roslyn      = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+19:21:18 [INFO]   sdk         = D:\yh\tools\android-sdk
+19:21:18 [INFO]   sdkEmu      = C:\Users\<user>\AppData\Local\Android\Sdk
+19:21:18 [INFO]   sdkmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\sdkmanager.bat
+19:21:18 [INFO]   signtool    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+19:21:18 [INFO]   strip       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\llvm-strip.exe
+19:21:18 [OK] 00_probe_tools: OK 
+19:21:18 [STEP] 01_stage_and_unit_tests: RUN 
+19:21:24 [INFO] > node.exe D:\yh\aa003\stage\tools\tests\engine_test.js
+    Templates tested: 120 checks pass: 3893 fail: 72
+     FAIL Quß╗æc ß║ñn 4 Gi├íp T├¡ Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nam: exp Tß╗ï got Th├¼n ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn
+     FAIL Thi├¬n Viß╗çt 2 Mß║¡u Th├¼n Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Lß╗▒c S─⌐ 2 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL K├¼nh D╞░╞íng 4 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Qu├╜ Tß╗ï Nam: exp Dß║ºn got Sß╗¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Thanh Long 2 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nam: exp Dß║¡u got Tuß║Ñt
+     FAIL T╞░ß╗¢ng Qu├ón 4 Canh Ngß╗ì Nam: exp  got T├¡ ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp  got T├¡
+     FAIL Tß║Ñu Th╞░ 3 Canh Ngß╗ì Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL L╞░u H├á 2 Canh Ngß╗ì Nam: exp Th├¼n got M├úo ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL ─É├áo Hoa 1 Canh Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Long Tr├¼ 3 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Kiß║┐p S├ít 4 Canh Ngß╗ì Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Phi Li├¬m 4 Canh Ngß╗ì Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp M├úo got Dß║ºn ; Canh Ngß╗ì Nß╗»: exp M├úo got Dß║ºn
+     FAIL Tiß╗âu Hao 1 Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éiß║┐u Kh├ích 7 Canh Dß║ºn Nam: exp  got T├¡ ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u ; ─Éinh M├úo Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quß║ú T├║ 12 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u
+     FAIL Hß╗ông Loan 2 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├ón got Dß║¡u
+     FAIL Ph├í To├íi 6 Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Mß║¡u Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u ; Canh Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quan Phß╗º 1 Qu├╜ Tß╗ï Nam: exp Dß║ºn,Dß║¡u got Sß╗¡u
+     FAIL Phß╗Ñc Binh 2 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Hß╗ë Thß║ºn 2 Canh Ngß╗ì Nß╗»: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Hoa C├íi 1 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Thi├¬n Khß╗æc 1 Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éß║íi Hao 1 Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Th├íi Tuß║┐ 1 Canh Dß║ºn Nß╗»: exp M├úo got Dß║ºn
+    Ex Gi├íp T├¡ T3 giß╗¥ M├úo: Mß╗çnh Sß╗¡u Th├ón M├╣i Hß╗Åa Tß╗ï Linh M├╣i
+    Ex2 d╞░╞íng nß╗»: Hß╗Åa Hß╗úi Linh Sß╗¡u
+    Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n)
+    Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+19:21:24 [INFO]   Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n) Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+19:21:24 [INFO] > node.exe D:\yh\aa003\stage\tools\tests\calendar_test.js
+    calendar_test: 15/15 passed
+19:21:24 [INFO]   calendar_test: 15/15 passed
+19:21:24 [INFO] > node.exe D:\yh\aa003\stage\tools\tests\i18n_test.js
+    languages complete: 68/68
+19:21:24 [INFO]   languages complete: 68/68
+19:21:24 [OK] 01_stage_and_unit_tests: OK 
+19:21:24 [STEP] 20_android_emulator_and_devices: RUN 
+19:21:24 [INFO] > adb.exe start-server
+    adb devices | List of devices attached
+    adb devices | <device-serial>	device
+    adb devices | 
+19:21:25 [INFO]   device <device-serial> (SM-N960N, API 29, abis arm64-v8a,armeabi-v7a,armeabi) -> arm64-v8a
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | System.Management.Automation.RemoteException
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | Exception occurred while executing:
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | java.lang.IllegalArgumentException: Unknown package: com.appliedastrology.tuvi
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at com.android.server.pm.Settings.getInstallerPackageNameLPr(Settings.java:4649)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at com.android.server.pm.PackageManagerService.getInstallerPackageName(PackageManagerService.java:26519)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at com.android.server.pm.PackageManagerService.isOrphaned(PackageManagerService.java:26525)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at com.android.server.pm.PackageManagerService.deletePackageVersioned(PackageManagerService.java:22144)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at com.android.server.pm.PackageInstallerService.uninstall(PackageInstallerService.java:1063)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at com.android.server.pm.PackageManagerShellCommand.runUninstall(PackageManagerShellCommand.java:1701)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:206)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at android.os.ShellCommand.exec(ShellCommand.java:104)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at com.android.server.pm.PackageManagerService.onShellCommand(PackageManagerService.java:27148)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at android.os.Binder.shellCommand(Binder.java:916)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at android.os.Binder.onTransact(Binder.java:790)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:5452)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at com.android.server.pm.PackageManagerService.onTransact(PackageManagerService.java:5158)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at android.os.Binder.execTransactInternal(Binder.java:1056)
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | 	at android.os.Binder.execTransact(Binder.java:1029)
+    adb -s <device-serial> install -g D:\yh\aa003\prev\AppliedAstrology-0.0.2-arm64-v8a.apk | Performing Streamed Install
+    adb -s <device-serial> install -g D:\yh\aa003\prev\AppliedAstrology-0.0.2-arm64-v8a.apk | Success
+    adb -s <device-serial> install -r -g D:\yh\aa003\android\AppliedAstrology-0.0.3-arm64-v8a.apk | Performing Streamed Install
+    adb -s <device-serial> install -r -g D:\yh\aa003\android\AppliedAstrology-0.0.3-arm64-v8a.apk | Success
+19:25:09 [OK]   upgrade test device_SM-N960N : prev=1 versionName=0.0.2 -> versionName=0.0.3 result=Success
+    adb -s <device-serial> shell am start -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Starting: Intent { cmp=com.appliedastrology.tuvi/.MainActivity (has extras) }
+    adb -s <device-serial> shell pkill -INT screenrecord | pkill: INT->1668: Operation not permitted
+    adb -s <device-serial> pull /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest D:\yh\aa003\reports\android\device_SM-N960N | /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest/: 39 files pulled, 0 skipped. 19.6 MB/s (11295693 bytes in 0.551s)
+    adb -s <device-serial> pull /sdcard/aa_test.mp4 D:\yh\aa003\reports\android\device_SM-N960N\android_test_video.mp4 | /sdcard/aa_test.mp4: 1 file pulled, 0 skipped. 34.2 MB/s (7842124 bytes in 0.219s)
+19:27:54 [OK]   SELFTEST device_SM-N960N: 36/36 passed
+19:27:54 [INFO]     PASS 01_chart_build palaces=12 lunar=20/7/1995 cuc=Thổ Ngũ Cục
+19:27:54 [INFO]     PASS 02_palace_detail related=4
+19:27:54 [INFO]     PASS 03_lunar_input solar=22/3/2023
+19:27:54 [INFO]     PASS 04_qr size=29
+19:27:54 [INFO]     PASS 05_png bytes=377602
+19:27:54 [INFO]     PASS 06_save_profile saved=1
+19:27:54 [INFO]     PASS 07_library_home chapters=13 articles=611
+19:27:54 [INFO]     PASS 08_library_chapter 
+19:27:54 [INFO]     PASS 09_reader chars=21432
+19:27:54 [INFO]     PASS 10_search results=300 native=true
+19:27:54 [INFO]     PASS 11_search_noaccent results=300
+19:27:54 [INFO]     PASS 12_assistant_overview chars=1379
+19:27:54 [INFO]     PASS 13_assistant_question chars=1322
+19:27:54 [INFO]     PASS 14_assistant_year 
+19:27:54 [INFO]     PASS 15_settings_theme 
+19:27:54 [INFO]     PASS 16_settings_language_en 
+19:27:54 [INFO]     PASS 17_settings_language_ja ライブラリ
+19:27:54 [INFO]     PASS 18_settings_font_layout 
+19:27:54 [INFO]     PASS 19_chart_list_layout 
+19:27:54 [INFO]     PASS 20_desktop_dex 
+19:27:54 [INFO]     PASS 21_backup_export 
+19:27:54 [INFO]     PASS 22_backup_import 
+19:27:54 [INFO]     PASS 23_network_check Connected · Latency: 466 msIP: 2001:ee0:4965:4170:98c1:5290:fe97:d6b6 · Location: VN · PoP HKG · WARP not detected
+19:27:54 [INFO]     PASS 24_calendar_view days=30/30 today=3/11
+19:27:54 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+19:27:54 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+19:27:54 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+19:27:54 [INFO]     PASS 28_paper_background paper=vangchanh
+19:27:54 [INFO]     PASS 29_about_view sections=5
+19:27:54 [INFO]     PASS 30_update_check latest=0.0.3 current=0.0.3 newer=false assets=16 asset=AppliedAstrology-0.0.3-arm64-v8a.apk
+19:27:54 [INFO]     PASS 31_update_download AppliedAstrology-0.0.3-arm64-v8a.apk done 2937467/2937467 11230ms 
+19:27:54 [INFO]     PASS 32_app_logs native=3039 chars
+19:27:54 [INFO]     PASS 33_error_report crash files=0 url=1021 chars
+19:27:54 [INFO]     PASS 34_safe_area nav 715-774 / viewport 773 header.top=0
+19:27:54 [INFO]     PASS 35_language_fr_new Calendrier
+19:27:54 [INFO]     PASS 36_restore_defaults 
+19:27:54 [OK] 20_android_emulator_and_devices: OK 
+19:27:55 [STEP] 22_test_report: RUN 
+19:27:55 [OK] 22_test_report: OK 
+19:27:55 [OK] === ALL DONE ===

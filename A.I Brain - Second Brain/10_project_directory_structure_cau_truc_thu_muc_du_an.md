@@ -64,7 +64,7 @@ D:\yh\
 - `D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\`: chứa thư mục dự án + `Tử Vi Ứng Dụng - Bửu Đình.swf` (25 MB, nguồn nội dung gốc).
 - `D:\A.I Project\GitHub\`: các repo tham chiếu khác của Kiệt (PdfBox-Android, QR-Code-generator, onedrive-sync…).
 - `D:\A.I Project\Claude outputs\`: ảnh/tệp xuất từ các phiên Claude cho nhiều dự án.
-- Emulator: `C:\Users\nguye\AppData\Local\Android\Sdk\emulator`.
+- Emulator: `C:\Users\<user>\AppData\Local\Android\Sdk\emulator`.
 
 ## 4. Đường dẫn trên điện thoại (Android)
 - Dữ liệu app: SharedPreferences `aa_store`.

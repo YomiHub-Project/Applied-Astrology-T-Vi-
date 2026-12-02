@@ -1,0 +1,269 @@
+﻿23:35:40 [INFO] === Applied Astrology 0.0.4 build started. Repo: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi) ===
+23:35:40 [STEP] 00_probe_tools: RUN 
+23:36:38 [INFO]   adb         = D:\yh\tools\android-sdk\platform-tools\adb.exe
+23:36:38 [INFO]   androidJar  = D:\yh\tools\android-sdk\platforms\android-35\android.jar
+23:36:38 [INFO]   avdmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\avdmanager.bat
+23:36:38 [INFO]   bt          = D:\yh\tools\android-sdk\build-tools\36.0.0
+23:36:38 [INFO]   clang       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe
+23:36:38 [INFO]   csc         = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+23:36:38 [INFO]   csc4        = C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+23:36:38 [INFO]   emulator    = C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe
+23:36:38 [INFO]   ffmpeg      = D:\yh\tools\ffmpeg-9.0.2-essentials_build\bin\ffmpeg.exe
+23:36:38 [INFO]   git         = C:\Program Files\Git\cmd\git.exe
+23:36:38 [INFO]   java        = D:\yh\tools\jdk\bin\java.exe
+23:36:38 [INFO]   jdk         = D:\yh\tools\jdk
+23:36:38 [INFO]   makeappx    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makeappx.exe
+23:36:38 [INFO]   ndk         = D:\yh\tools\android-sdk\ndk\28.2.13676358
+23:36:38 [INFO]   netref      = C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+23:36:38 [INFO]   node        = C:\Program Files\nodejs\node.exe
+23:36:38 [INFO]   nuget       = D:\yh\tools\nuget\nuget.exe
+23:36:38 [INFO]   roslyn      = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+23:36:38 [INFO]   sdk         = D:\yh\tools\android-sdk
+23:36:38 [INFO]   sdkEmu      = C:\Users\<user>\AppData\Local\Android\Sdk
+23:36:38 [INFO]   sdkmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\sdkmanager.bat
+23:36:38 [INFO]   signtool    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+23:36:38 [INFO]   strip       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\llvm-strip.exe
+23:36:38 [OK] 00_probe_tools: OK 
+23:36:38 [STEP] 01_stage_and_unit_tests: RUN 
+23:36:43 [INFO] > node.exe D:\yh\aa004\stage\tools\build_native_data.js
+    library: 13 chapters, 611 articles; langs: 68 (268 keys, 0 filled from en/vi); changelog: 4
+23:36:44 [INFO]   library: 13 chapters, 611 articles; langs: 68 (268 keys, 0 filled from en/vi); changelog: 4
+23:36:44 [INFO] > node.exe D:\yh\aa004\stage\tools\tests\engine_test.js
+    Templates tested: 120 checks pass: 3893 fail: 72
+     FAIL Quß╗æc ß║ñn 4 Gi├íp T├¡ Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nam: exp Tß╗ï got Th├¼n ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn
+     FAIL Thi├¬n Viß╗çt 2 Mß║¡u Th├¼n Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Lß╗▒c S─⌐ 2 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL K├¼nh D╞░╞íng 4 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Qu├╜ Tß╗ï Nam: exp Dß║ºn got Sß╗¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Thanh Long 2 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nam: exp Dß║¡u got Tuß║Ñt
+     FAIL T╞░ß╗¢ng Qu├ón 4 Canh Ngß╗ì Nam: exp  got T├¡ ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp  got T├¡
+     FAIL Tß║Ñu Th╞░ 3 Canh Ngß╗ì Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL L╞░u H├á 2 Canh Ngß╗ì Nam: exp Th├¼n got M├úo ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL ─É├áo Hoa 1 Canh Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Long Tr├¼ 3 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Kiß║┐p S├ít 4 Canh Ngß╗ì Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Phi Li├¬m 4 Canh Ngß╗ì Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp M├úo got Dß║ºn ; Canh Ngß╗ì Nß╗»: exp M├úo got Dß║ºn
+     FAIL Tiß╗âu Hao 1 Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éiß║┐u Kh├ích 7 Canh Dß║ºn Nam: exp  got T├¡ ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u ; ─Éinh M├úo Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quß║ú T├║ 12 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u
+     FAIL Hß╗ông Loan 2 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├ón got Dß║¡u
+     FAIL Ph├í To├íi 6 Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Mß║¡u Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u ; Canh Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quan Phß╗º 1 Qu├╜ Tß╗ï Nam: exp Dß║ºn,Dß║¡u got Sß╗¡u
+     FAIL Phß╗Ñc Binh 2 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Hß╗ë Thß║ºn 2 Canh Ngß╗ì Nß╗»: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Hoa C├íi 1 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Thi├¬n Khß╗æc 1 Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éß║íi Hao 1 Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Th├íi Tuß║┐ 1 Canh Dß║ºn Nß╗»: exp M├úo got Dß║ºn
+    Ex Gi├íp T├¡ T3 giß╗¥ M├úo: Mß╗çnh Sß╗¡u Th├ón M├╣i Hß╗Åa Tß╗ï Linh M├╣i
+    Ex2 d╞░╞íng nß╗»: Hß╗Åa Hß╗úi Linh Sß╗¡u
+    Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n)
+    Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+23:36:45 [INFO]   Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n) Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+23:36:45 [INFO] > node.exe D:\yh\aa004\stage\tools\tests\calendar_test.js
+    calendar_test: 15/15 passed
+23:36:45 [INFO]   calendar_test: 15/15 passed
+23:36:45 [INFO] > node.exe D:\yh\aa004\stage\tools\tests\i18n_test.js
+    languages complete: 68/68
+23:36:45 [INFO]   languages complete: 68/68
+23:36:45 [OK] 01_stage_and_unit_tests: OK 
+23:36:45 [STEP] 01b_native_crosscheck: RUN 
+23:36:46 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa004\crosscheck\cls D:\yh\aa004\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa004\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa004\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa004\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa004\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa004\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa004\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa004\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa004\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa004\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa004\stage\tools\tests\native\Dump.java
+23:36:51 [INFO] > java.exe -cp D:\yh\aa004\crosscheck\cls Dump D:\yh\aa004\crosscheck\j_charts.json D:\yh\aa004\crosscheck\j_cal.json D:\yh\aa004\crosscheck\j_l2s.json
+23:36:56 [INFO] > node.exe D:\yh\aa004\stage\tools\tests\native\js_dump.js D:\yh\aa004\crosscheck\j_charts.json D:\yh\aa004\crosscheck\j_cal.json D:\yh\aa004\crosscheck\j_l2s.json
+    charts: 3000 compared, 3000 identical, 0 different
+    calendar days: 4000 compared, 4000 identical
+    lunar2solar: 1608 compared, 1608 identical
+23:36:57 [OK]   JS vs Java: charts: 3000 compared, 3000 identical, 0 different
+23:36:57 [OK]   JS vs Java: calendar days: 4000 compared, 4000 identical
+23:36:57 [OK]   JS vs Java: lunar2solar: 1608 compared, 1608 identical
+23:36:57 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa004\crosscheck\DumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa004\stage\src\windows\Core.cs D:\yh\aa004\stage\src\windows\Core2.cs D:\yh\aa004\stage\src\windows\Qr.cs D:\yh\aa004\stage\tools\tests\native\DumpCs.cs
+23:36:58 [INFO] > DumpCs.exe D:\yh\aa004\crosscheck\c_charts.json D:\yh\aa004\crosscheck\c_cal.json D:\yh\aa004\crosscheck\c_l2s.json D:\yh\aa004\crosscheck\c_qr.txt
+23:36:59 [OK]   C# vs Java (byte-identical): charts=identical, cal=identical, l2s=identical
+23:36:59 [OK] 01b_native_crosscheck: OK 
+23:36:59 [STEP] 30_git_commit_push: RUN 
+23:36:59 [INFO] > git.exe config core.quotepath false
+23:37:00 [INFO] > git.exe add -A src tools assets docs output/0.0.4 test_reports/0.0.4 screenshots A.I Brain - Second Brain WORK_PROGRESS_v0.0.4.md README.md TECHNICAL_UPDATE_NOTES.md CHANGELOG.md build_release_0.0.4.ps1 BUILD_v0.0.4.bat BUILD_TEST_v0.0.4.bat BUILD_ONLY_v0.0.4.bat PUBLISH_v0.0.4.bat .gitignore .gitattributes LICENSE
+    warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/00_READ_FIRST.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/01_architecture.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/02_build_release.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/03_lessons_learned.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/04_testing.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/05_ai_session_tips.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'TECHNICAL_UPDATE_NOTES.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'WORK_PROGRESS_v0.0.4.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'build_release_0.0.4.ps1', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'docs/RELEASE_NOTES_0.0.4.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/AndroidManifest.xml', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/ApkProvider.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/ChartViews.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/GlassViews.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/Host.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/MainActivity.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/MonthView.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/NativeCore.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/Screens.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/SelfTest.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/TlsCompat.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/Ui.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/Updates.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Assistant.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Cal.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Engine.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Fold.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Glass.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/I18n.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Json.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Library.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Lunar.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Theme.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/jni/aacore.c', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/jni/fold_table.h', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/res/values-vi/strings.xml', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/res/values/strings.xml', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/res/values/styles.xml', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/Core.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/Core2.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/Qr.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinHost.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinMain.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinScreens.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinSelfTest.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinUi.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/build_native_data.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/changelog_v4.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/am.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/ar.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/as.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/be.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/bg.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/bn.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/ca.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/ceb.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/cs.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/cv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/da.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/de.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/el.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/en.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/eo.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/es-419.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/es.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/eu.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/fa.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/fi.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/fil.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/fr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/gl.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/he.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/hi.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/hr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/hu.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/id.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/it.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/ja.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/jv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/ka.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/kk.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/km.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/kn.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/ko.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/lt.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/lv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/make_i18n_v4.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/ml.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/mr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/ms.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/my.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/nb.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/ne.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/nl.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/nn.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/pl.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/pt-BR.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/pt.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/ro.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/ru.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/sa.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/sah.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/sc.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/sdh.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/sk.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/sq.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/sr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/sv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/ta.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/te.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/th.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/tr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/uk.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/uz.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/vi.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/zh-CN.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v4/zh-TW.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/native/Dump.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/native/DumpCs.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/native/GlassDemo.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/native/QrJ.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/native/js_dump.js', LF will be replaced by CRLF the next time Git touches it
+23:37:01 [INFO] > git.exe -c user.name=kiritokmn1403 -c user.email=kiritokmn1403@users.noreply.github.com commit -m release: Applied Astrology v0.0.4 - native rewrite (Android Java Views, Windows WinForms/GDI+, no WebView), Liquid Glass UI + settings, 68 languages, 44-step selftest (Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/exe/portable)
+    [main ab52adc] release: Applied Astrology v0.0.4 - native rewrite (Android Java Views, Windows WinForms/GDI+, no WebView), Liquid Glass UI + settings, 68 languages, 44-step selftest (Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/exe/portable)
+     4 files changed, 52 insertions(+), 1 deletion(-)
+23:37:02 [INFO] > git.exe config http.postBuffer 524288000
+23:37:02 [INFO] > git.exe config http.lowSpeedLimit 0
+23:37:02 [INFO] > git.exe fetch origin main
+    From https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-
+     * branch            main       -> FETCH_HEAD
+23:37:03 [INFO] > git.exe rev-list --count HEAD..origin/main
+    1
+23:37:03 [INFO]   local branch is 1 commit(s) behind origin/main - rebasing
+23:37:03 [INFO] > git.exe -c user.name=kiritokmn1403 -c user.email=kiritokmn1403@users.noreply.github.com rebase origin/main
+    Rebasing (1/2)
+    Rebasing (2/2)
+    Successfully rebased and updated refs/heads/main.
+23:37:12 [INFO] > git.exe push origin HEAD:main
+    To https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-.git
+       68f4560..1864247  HEAD -> main
+23:37:43 [INFO] > git.exe tag -f v0.0.4
+23:37:43 [INFO] > git.exe push -f origin v0.0.4
+    To https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-.git
+     + 68f4560...1864247 v0.0.4 -> v0.0.4 (forced update)
+23:37:46 [OK] 30_git_commit_push: OK 
+23:37:46 [STEP] 31_github_release: RUN 
+23:37:49 [INFO]   release id 447295730 https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-/releases/tag/v0.0.4
+23:37:49 [INFO]   already uploaded AppliedAstrology-0.0.4-arm64-v8a.apk (sha256 match) - skip
+23:37:49 [INFO]   already uploaded AppliedAstrology-0.0.4-armeabi-v7a.apk (sha256 match) - skip
+23:37:49 [INFO]   already uploaded AppliedAstrology-0.0.4-signing-certificate.cer (sha256 match) - skip
+23:37:50 [INFO]   uploading AppliedAstrology-0.0.4-windows-appx-install.bat (0.00 MB)
+23:37:51 [INFO]   already uploaded AppliedAstrology-0.0.4-windows-arm64.msi (sha256 match) - skip
+23:37:51 [INFO]   already uploaded AppliedAstrology-0.0.4-windows-portable.zip (sha256 match) - skip
+23:37:51 [INFO]   already uploaded AppliedAstrology-0.0.4-windows-Setup.exe (sha256 match) - skip
+23:37:51 [INFO]   already uploaded AppliedAstrology-0.0.4-windows-x64.msi (sha256 match) - skip
+23:37:51 [INFO]   already uploaded AppliedAstrology-0.0.4-windows-x86.msi (sha256 match) - skip
+23:37:51 [INFO]   already uploaded AppliedAstrology-0.0.4-windows.appxbundle (sha256 match) - skip
+23:37:51 [INFO]   already uploaded AppliedAstrology-0.0.4-x86_64.apk (sha256 match) - skip
+23:37:51 [INFO]   already uploaded SHA256SUMS-0.0.4.txt (sha256 match) - skip
+23:37:52 [INFO]   already uploaded test-video-device_SM-N960N.mp4 (sha256 match) - skip
+23:37:52 [INFO]   already uploaded test-video-emulator_Medium_Phone_API_37.0.mp4 (sha256 match) - skip
+23:37:52 [INFO]   already uploaded test-video-emulator_OOS_Android6_API23.mp4 (sha256 match) - skip
+23:37:52 [INFO]   already uploaded test-video-windows.mp4 (sha256 match) - skip
+23:37:52 [OK]   verified AppliedAstrology-0.0.4-arm64-v8a.apk 3010273 bytes state=uploaded sha256:36e6efa5ee4e99c139e618b0fb82c2f2a6cb207f137591d5d9640c36d3a154d1
+23:37:52 [OK]   verified AppliedAstrology-0.0.4-armeabi-v7a.apk 3006179 bytes state=uploaded sha256:715de03662cadcbe4cefa87ecf44b2f785cbcc54b5df3aa6a48e8298dc85dba2
+23:37:52 [OK]   verified AppliedAstrology-0.0.4-signing-certificate.cer 794 bytes state=uploaded sha256:2d208698cad1bf9672284d91571c0f74d5dafd93ad7fecef3b0d86f75a52fe73
+23:37:52 [OK]   verified AppliedAstrology-0.0.4-windows-appx-install.bat 1719 bytes state=uploaded sha256:71a6e9378416d6b3d6f402134f6ef3af8f62d17a7754a59604295d1c5b0b4907
+23:37:52 [OK]   verified AppliedAstrology-0.0.4-windows-arm64.msi 2138112 bytes state=uploaded sha256:49897726c93c5f0de305191896106844731f515e62c57df61d3b6582eb23f6c1
+23:37:52 [OK]   verified AppliedAstrology-0.0.4-windows-portable.zip 2850092 bytes state=uploaded sha256:addf712c0826c87a985ec68fec24370e4dc92ddf342298a2170cd8bf20e949cb
+23:37:52 [OK]   verified AppliedAstrology-0.0.4-windows-Setup.exe 2871184 bytes state=uploaded sha256:5ed5b833183794f679f6efd82d84bbe0bd371ad6a7a41b868c6579e8487ad680
+23:37:52 [OK]   verified AppliedAstrology-0.0.4-windows-x64.msi 2138112 bytes state=uploaded sha256:ac28d58f8013722d61717c57683aa083211c7413bf13cc95ef074a556257f353
+23:37:52 [OK]   verified AppliedAstrology-0.0.4-windows-x86.msi 2129920 bytes state=uploaded sha256:84c43ba2e1ea9e6f343f722de84df53d18265d11278ec428639cf18c808035db
+23:37:52 [OK]   verified AppliedAstrology-0.0.4-windows.appxbundle 9452065 bytes state=uploaded sha256:edefd4ac9c2082acac0772b617f7c2e47bb5d8b8a0ef8b8bb6c0710a65854fb4
+23:37:52 [OK]   verified AppliedAstrology-0.0.4-x86_64.apk 3010270 bytes state=uploaded sha256:b0225670b29cf7be92920f4851d9963c8645bc5d3012e328991fad79952affb7
+23:37:52 [OK]   verified SHA256SUMS-0.0.4.txt 1188 bytes state=uploaded sha256:36ab5d92b413de02d955e9aa238484403ca91480b973ce32ae4a885c018b5d08
+23:37:52 [OK]   verified test-video-device_SM-N960N.mp4 15973497 bytes state=uploaded sha256:ffc1e5e6c76e612e95787951ccf8f95848b60ffdef0257931be5f1c960d61737
+23:37:52 [OK]   verified test-video-emulator_Medium_Phone_API_37.0.mp4 4682615 bytes state=uploaded sha256:b652100f18afdb603a6346ee753997ce4a2500a23bf153208f1061446f551907
+23:37:52 [OK]   verified test-video-emulator_OOS_Android6_API23.mp4 5157184 bytes state=uploaded sha256:52e002e2bc05d1cfa010f25e3bfa2cb9fb01bff20bb9e3155b6a6bf357925179
+23:37:52 [OK]   verified test-video-windows.mp4 2740874 bytes state=uploaded sha256:d78e43894c1739775491c4c6f517e0d18c2a17733bc74fce8e2f78c23575b7b7
+23:37:52 [OK]   Release: https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-/releases/tag/v0.0.4
+23:37:52 [OK] 31_github_release: OK 
+23:37:52 [OK] === ALL DONE ===

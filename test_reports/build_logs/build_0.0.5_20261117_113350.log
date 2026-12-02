@@ -1,0 +1,1076 @@
+﻿11:33:50 [INFO] === Applied Astrology 0.0.5 build started. Repo: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi) ===
+11:33:50 [STEP] 00_probe_tools: RUN 
+11:34:21 [INFO]   adb         = D:\yh\tools\android-sdk\platform-tools\adb.exe
+11:34:21 [INFO]   androidJar  = D:\yh\tools\android-sdk\platforms\android-35\android.jar
+11:34:21 [INFO]   avdmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\avdmanager.bat
+11:34:21 [INFO]   bt          = D:\yh\tools\android-sdk\build-tools\36.0.0
+11:34:21 [INFO]   clang       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe
+11:34:21 [INFO]   csc         = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+11:34:21 [INFO]   csc4        = C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+11:34:21 [INFO]   emulator    = C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe
+11:34:21 [INFO]   ffmpeg      = D:\yh\tools\ffmpeg-9.0.2-essentials_build\bin\ffmpeg.exe
+11:34:21 [INFO]   git         = C:\Program Files\Git\cmd\git.exe
+11:34:21 [INFO]   java        = D:\yh\tools\jdk\bin\java.exe
+11:34:21 [INFO]   jdk         = D:\yh\tools\jdk
+11:34:21 [INFO]   makeappx    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makeappx.exe
+11:34:21 [INFO]   ndk         = D:\yh\tools\android-sdk\ndk\28.2.13676358
+11:34:21 [INFO]   netref      = C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+11:34:21 [INFO]   node        = C:\Program Files\nodejs\node.exe
+11:34:21 [INFO]   nuget       = D:\yh\tools\nuget\nuget.exe
+11:34:21 [INFO]   roslyn      = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+11:34:21 [INFO]   sdk         = D:\yh\tools\android-sdk
+11:34:21 [INFO]   sdkEmu      = C:\Users\<user>\AppData\Local\Android\Sdk
+11:34:21 [INFO]   sdkmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\sdkmanager.bat
+11:34:21 [INFO]   signtool    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+11:34:21 [INFO]   strip       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\llvm-strip.exe
+11:34:21 [OK] 00_probe_tools: OK 
+11:34:21 [STEP] 01_stage_and_unit_tests: RUN 
+11:34:27 [INFO] > node.exe D:\yh\aa005\stage\tools\build_native_data.js
+    library: 13 chapters, 611 articles; langs: 68 (272 keys, 0 filled from en/vi); changelog: 5
+11:34:27 [INFO]   library: 13 chapters, 611 articles; langs: 68 (272 keys, 0 filled from en/vi); changelog: 5
+11:34:27 [INFO] > node.exe D:\yh\aa005\stage\tools\tests\engine_test.js
+    Templates tested: 120 checks pass: 3893 fail: 72
+     FAIL Quốc Ấn 4 Giáp Tí Nam: exp Dậu got Tuất ; Canh Ngọ Nam: exp Tị got Thìn ; Đinh Sửu Nam: exp Mão got Dần
+     FAIL Thiên Việt 2 Mậu Thìn Nam: exp  got Sửu ; Canh Dần Nữ: exp  got Sửu
+     FAIL Lực Sĩ 2 Canh Ngọ Nam: exp Thân got Dậu ; Giáp Ngọ Nam: exp Thìn got Mão
+     FAIL Kình Dương 4 Canh Ngọ Nam: exp Thân got Dậu ; Quý Tị Nam: exp Dần got Sửu ; Giáp Ngọ Nam: exp Thìn got Mão
+     FAIL Thanh Long 2 Canh Ngọ Nam: exp Dậu got Tuất ; Canh Dần Nam: exp Dậu got Tuất
+     FAIL Tướng Quân 4 Canh Ngọ Nam: exp  got Tí ; Đinh Sửu Nam: exp Mão got Dần ; Canh Dần Nam: exp  got Tí
+     FAIL Tấu Thư 3 Canh Ngọ Nam: exp  got Sửu ; Canh Dần Nam: exp  got Sửu ; Canh Ngọ Nữ: exp Thìn got Mão
+     FAIL Lưu Hà 2 Canh Ngọ Nam: exp Thìn got Mão ; Canh Ngọ Nữ: exp Thìn got Mão
+     FAIL Đào Hoa 1 Canh Ngọ Nam: exp Thìn got Mão
+     FAIL Long Trì 3 Canh Ngọ Nam: exp Dậu got Tuất ; Canh Ngọ Nữ: exp Dậu got Tuất ; Quý Mùi Nữ: exp Tuất got Hợi
+     FAIL Kiếp Sát 4 Canh Ngọ Nam: exp Tuất got Hợi ; Canh Dần Nam: exp Tuất got Hợi ; Canh Dần Nữ: exp Tuất got Hợi
+     FAIL Phi Liêm 4 Canh Ngọ Nam: exp Mão got Dần ; Canh Dần Nam: exp Mão got Dần ; Canh Ngọ Nữ: exp Mão got Dần
+     FAIL Tiểu Hao 1 Canh Dần Nam: exp Tuất got Hợi
+     FAIL Điếu Khách 7 Canh Dần Nam: exp  got Tí ; Quý Mão Nam: exp Dần got Sửu ; Đinh Mão Nữ: exp Dần got Sửu
+     FAIL Quả Tú 12 Canh Dần Nam: exp  got Sửu ; Nhâm Thìn Nam: exp Dần got Sửu ; Quý Mão Nam: exp Dần got Sửu
+     FAIL Hồng Loan 2 Canh Dần Nam: exp  got Sửu ; Canh Ngọ Nữ: exp Thân got Dậu
+     FAIL Phá Toái 6 Nhâm Thìn Nam: exp Dần got Sửu ; Mậu Thìn Nữ: exp Dần got Sửu ; Canh Thìn Nữ: exp Dần got Sửu
+     FAIL Quan Phủ 1 Quý Tị Nam: exp Dần,Dậu got Sửu
+     FAIL Phục Binh 2 Canh Ngọ Nữ: exp Dậu got Tuất ; Canh Dần Nữ: exp Dậu got Tuất
+     FAIL Hỉ Thần 2 Canh Ngọ Nữ: exp  got Sửu ; Canh Dần Nữ: exp  got Sửu
+     FAIL Hoa Cái 1 Canh Ngọ Nữ: exp Dậu got Tuất
+     FAIL Thiên Khốc 1 Quý Mùi Nữ: exp Tuất got Hợi
+     FAIL Đại Hao 1 Canh Dần Nữ: exp Tuất got Hợi
+     FAIL Thái Tuế 1 Canh Dần Nữ: exp Mão got Dần
+    Ex Giáp Tí T3 giờ Mão: Mệnh Sửu Thân Mùi Hỏa Tị Linh Mùi
+    Ex2 dương nữ: Hỏa Hợi Linh Sửu
+    Thiên Hình T4: Tí Diêu: Thìn (sách: Tý, Thìn)
+    Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+11:34:27 [INFO]   Thiên Hình T4: Tí Diêu: Thìn (sách: Tý, Thìn) Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+11:34:27 [INFO] > node.exe D:\yh\aa005\stage\tools\tests\calendar_test.js
+    calendar_test: 18/18 passed
+11:34:28 [INFO]   calendar_test: 18/18 passed
+11:34:28 [INFO] > node.exe D:\yh\aa005\stage\tools\tests\i18n_test.js
+    languages complete: 68/68
+11:34:28 [INFO]   languages complete: 68/68
+11:34:28 [OK] 01_stage_and_unit_tests: OK 
+11:34:28 [STEP] 01b_native_crosscheck: RUN 
+11:34:28 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa005\crosscheck\cls D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa005\stage\tools\tests\native\Dump.java
+11:34:31 [INFO] > java.exe -cp D:\yh\aa005\crosscheck\cls Dump D:\yh\aa005\crosscheck\j_charts.json D:\yh\aa005\crosscheck\j_cal.json D:\yh\aa005\crosscheck\j_l2s.json
+11:34:32 [INFO] > node.exe D:\yh\aa005\stage\tools\tests\native\js_dump.js D:\yh\aa005\crosscheck\j_charts.json D:\yh\aa005\crosscheck\j_cal.json D:\yh\aa005\crosscheck\j_l2s.json
+    charts: 3000 compared, 3000 identical, 0 different
+    calendar days: 4000 compared, 4000 identical
+    lunar2solar: 1608 compared, 1608 identical
+11:34:33 [OK]   JS vs Java: charts: 3000 compared, 3000 identical, 0 different
+11:34:33 [OK]   JS vs Java: calendar days: 4000 compared, 4000 identical
+11:34:33 [OK]   JS vs Java: lunar2solar: 1608 compared, 1608 identical
+11:34:33 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa005\crosscheck\DumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa005\stage\src\windows\Core.cs D:\yh\aa005\stage\src\windows\Core2.cs D:\yh\aa005\stage\src\windows\Qr.cs D:\yh\aa005\stage\tools\tests\native\DumpCs.cs
+11:34:33 [INFO] > DumpCs.exe D:\yh\aa005\crosscheck\c_charts.json D:\yh\aa005\crosscheck\c_cal.json D:\yh\aa005\crosscheck\c_l2s.json D:\yh\aa005\crosscheck\c_qr.txt
+11:34:35 [OK]   C# vs Java (byte-identical): charts=identical, cal=identical, l2s=identical
+11:34:35 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa005\crosscheck\cls D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa005\stage\tools\tests\native\GlassDumpJ.java
+11:34:36 [INFO] > java.exe -cp D:\yh\aa005\crosscheck\cls GlassDumpJ D:\yh\aa005\crosscheck\g_j.bin
+11:34:37 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa005\crosscheck\GlassDumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa005\stage\src\windows\Core.cs D:\yh\aa005\stage\src\windows\Core2.cs D:\yh\aa005\stage\tools\tests\native\GlassDumpCs.cs
+11:34:37 [INFO] > GlassDumpCs.exe D:\yh\aa005\crosscheck\g_c.bin
+11:34:39 [OK]   Liquid Glass C# vs Java: identical (8828016 bytes, sha256 83543d2c1720420a)
+11:34:39 [OK] 01b_native_crosscheck: OK 
+11:34:39 [STEP] 30_git_commit_push: RUN 
+11:34:39 [INFO] > git.exe config core.quotepath false
+11:34:39 [INFO] > git.exe add -A src tools assets docs output/0.0.5 test_reports/0.0.5 screenshots A.I Brain - Second Brain WORK_PROGRESS_v0.0.5.md README.md TECHNICAL_UPDATE_NOTES.md CHANGELOG.md build_release_0.0.5.ps1 BUILD_v0.0.5.bat BUILD_TEST_v0.0.5.bat BUILD_ONLY_v0.0.5.bat PUBLISH_v0.0.5.bat .gitignore .gitattributes LICENSE
+    warning: in the working copy of 'A.I Brain - Second Brain/00_READ_FIRST.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/01_architecture.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/02_build_release.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/03_lessons_learned.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/04_testing.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/05_ai_session_tips.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'CHANGELOG.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'TECHNICAL_UPDATE_NOTES.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/GlassViews.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/MainActivity.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/Screens.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/SelfTest.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Glass.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Lunar.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/lunar.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/Core.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/Core2.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinMain.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinScreens.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinSelfTest.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinUi.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/build_native_data.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/calendar_test.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/06_performance_rules.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'WORK_PROGRESS_v0.0.5.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'build_release_0.0.5.ps1', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'docs/RELEASE_NOTES_0.0.5.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'output/0.0.5/AppliedAstrology-0.0.5-windows-appx-install.bat', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/android/device_SM-N960N/selftest/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/windows/appxbundle/app.log', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/windows/appxbundle/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/windows/msi_x64/app.log', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/windows/msi_x64/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/windows/portable_compat_win7/app.log', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/windows/portable_compat_win7/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/windows/portable_native/app.log', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/windows/portable_native/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/windows/setup_exe_installed/app.log', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.5/windows/setup_exe_installed/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/changelog_v5.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/am.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ar.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/as.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/be.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/bg.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/bn.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ca.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ceb.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/cs.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/cv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/da.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/de.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/el.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/en.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/eo.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/es-419.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/es.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/eu.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/fa.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/fi.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/fil.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/fr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/gl.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/he.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/hi.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/hr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/hu.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/id.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/it.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ja.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/jv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ka.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/kk.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/km.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/kn.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ko.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/lt.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/lv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/make_i18n_v5.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ml.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/mr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ms.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/my.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/nb.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ne.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/nl.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/nn.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/pl.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/pt-BR.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/pt.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ro.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ru.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sa.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sah.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sc.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sdh.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sk.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sq.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ta.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/te.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/th.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/tr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/uk.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/uz.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/vi.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/zh-CN.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/zh-TW.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/native/GlassDumpCs.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/native/GlassDumpJ.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zip_recompress.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/base64-js/LICENSE', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/base64-js/README.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/base64-js/index.d.ts', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/base64-js/index.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/base64-js/package.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/CHANGES.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/LICENSE.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/README.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/dist/index.d.ts', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/dist/index.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/dist/libzopfli-wasm.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/dist/libzopfli.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/package.json', LF will be replaced by CRLF the next time Git touches it
+11:35:34 [INFO] > git.exe -c user.name=kiritokmn1403 -c user.email=kiritokmn1403@users.noreply.github.com commit -m release: Applied Astrology v0.0.5 - performance fix (no more lag/stutter/freeze): Liquid Glass rewritten (band-only refraction on a background thread, cached frames, unscaled GDI+), Liquid Glass On/Off switch, 68 languages, 51-step selftest + gfxinfo comparison (Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/exe/portable)
+    [main a8eb2e8] release: Applied Astrology v0.0.5 - performance fix (no more lag/stutter/freeze): Liquid Glass rewritten (band-only refraction on a background thread, cached frames, unscaled GDI+), Liquid Glass On/Off switch, 68 languages, 51-step selftest + gfxinfo comparison (Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/exe/portable)
+     818 files changed, 8545 insertions(+), 397 deletions(-)
+     create mode 100644 A.I Brain - Second Brain/06_performance_rules.md
+     create mode 100644 BUILD_ONLY_v0.0.5.bat
+     create mode 100644 BUILD_TEST_v0.0.5.bat
+     create mode 100644 BUILD_v0.0.5.bat
+     create mode 100644 PUBLISH_v0.0.5.bat
+     create mode 100644 WORK_PROGRESS_v0.0.5.md
+     create mode 100644 build_release_0.0.5.ps1
+     create mode 100644 docs/RELEASE_NOTES_0.0.5.md
+     create mode 100644 output/0.0.5/AppliedAstrology-0.0.5-arm64-v8a.apk
+     create mode 100644 output/0.0.5/AppliedAstrology-0.0.5-armeabi-v7a.apk
+     create mode 100644 output/0.0.5/AppliedAstrology-0.0.5-signing-certificate.cer
+     create mode 100644 output/0.0.5/AppliedAstrology-0.0.5-windows-Setup.exe
+     create mode 100644 output/0.0.5/AppliedAstrology-0.0.5-windows-appx-install.bat
+     create mode 100644 output/0.0.5/AppliedAstrology-0.0.5-windows-arm64.msi
+     create mode 100644 output/0.0.5/AppliedAstrology-0.0.5-windows-portable.zip
+     create mode 100644 output/0.0.5/AppliedAstrology-0.0.5-windows-x64.msi
+     create mode 100644 output/0.0.5/AppliedAstrology-0.0.5-windows-x86.msi
+     create mode 100644 output/0.0.5/AppliedAstrology-0.0.5-windows.appxbundle
+     create mode 100644 output/0.0.5/AppliedAstrology-0.0.5-x86_64.apk
+     create mode 100644 output/0.0.5/SHA256SUMS-0.0.5.txt
+     create mode 100644 test_reports/0.0.5/TEST_REPORT.md
+     create mode 100644 test_reports/0.0.5/all_results.json
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/gfx_0.0.4.txt
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/gfx_0.0.5.txt
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_01.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_02.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_03.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_04.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_05.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_06.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_07.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_08.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_09.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_10.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_11.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_12.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_13.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_14.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_15.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_16.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_17.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_18.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_19.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_20.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_21.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_22.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_23.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_24.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_25.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_26.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_27.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_28.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_29.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_30.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/live_31.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/logcat.txt
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/perf_compare.json
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/perf_settings_scroll.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/rotate_landscape.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/01_chart_build.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/02_palace_detail.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/03_lunar_input.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/04_qr.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/04_qr_modal.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/05_png.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/05_png_modal.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/06_save_profile.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/07_library_home.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/08_library_chapter.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/09_reader.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/10_search.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/13_assistant_question.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/14_assistant_year.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/15_settings_theme.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/21_backup_export.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/22_backup_import.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/23_network_check.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/24_calendar_view.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/28_paper_background.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/29_about_view.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/30_update_check.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/31_update_download.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/32_app_logs.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/33_error_report.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/34_safe_area.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/38_glass_frost.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/39_glass_off.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/42_glass_reset.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/47_perf_modal.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/49_perf_settings.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/50_glass_stability.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/51_perf_memory.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/99_done.png
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/results.json
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/selftest/steps.jsonl
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/upgrade_test.txt
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/webview_check.txt
+     create mode 100644 test_reports/0.0.5/android/device_SM-N960N/window_insets.txt
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/gfx_0.0.4.txt
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/gfx_0.0.5.txt
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_01.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_02.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_03.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_04.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_05.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_06.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_07.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_08.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_09.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_10.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_100.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_101.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_102.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_103.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_11.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_12.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_13.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_14.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_15.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_16.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_17.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_18.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_19.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_20.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_21.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_22.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_23.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_24.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_25.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_26.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_27.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_28.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_29.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_30.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_31.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_32.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_33.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_34.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_35.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_36.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_37.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_38.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_39.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_40.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_41.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_42.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_43.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_44.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_45.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_46.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_47.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_48.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_49.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_50.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_51.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_52.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_53.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_54.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_55.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_56.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_57.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_58.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_59.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_60.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_61.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_62.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_63.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_64.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_65.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_66.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_67.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_68.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_69.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_70.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_71.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_72.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_73.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_74.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_75.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_76.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_77.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_78.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_79.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_80.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_81.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_82.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_83.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_84.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_85.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_86.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_87.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_88.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_89.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_90.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_91.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_92.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_93.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_94.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_95.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_96.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_97.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_98.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/live_99.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/logcat.txt
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/perf_compare.json
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/perf_settings_scroll.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/rotate_landscape.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/01_chart_build.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/02_palace_detail.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/03_lunar_input.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/04_qr.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/04_qr_modal.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/05_png.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/05_png_modal.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/06_save_profile.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/07_library_home.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/08_library_chapter.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/09_reader.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/10_search.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/13_assistant_question.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/14_assistant_year.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/15_settings_theme.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/21_backup_export.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/22_backup_import.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/23_network_check.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/24_calendar_view.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/28_paper_background.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/29_about_view.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/30_update_check.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/31_update_download.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/32_app_logs.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/33_error_report.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/34_safe_area.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/38_glass_frost.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/39_glass_off.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/42_glass_reset.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/47_perf_modal.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/49_perf_settings.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/50_glass_stability.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/51_perf_memory.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/99_done.png
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/results.json
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/selftest/steps.jsonl
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/upgrade_test.txt
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/webview_check.txt
+     create mode 100644 test_reports/0.0.5/android/emulator_Medium_Phone_API_37.0/window_insets.txt
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/gfx_0.0.4.txt
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/gfx_0.0.5.txt
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_01.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_02.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_03.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_04.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_05.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_06.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_07.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_08.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_09.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_10.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_11.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_12.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_13.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_14.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_15.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_16.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_17.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_18.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_19.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_20.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_21.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_22.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_23.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_24.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_25.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_26.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_27.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_28.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_29.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_30.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_31.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_32.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_33.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_34.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/live_35.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/logcat.txt
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/perf_compare.json
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/perf_settings_scroll.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/rotate_landscape.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/01_chart_build.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/02_palace_detail.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/03_lunar_input.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/04_qr.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/04_qr_modal.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/05_png.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/05_png_modal.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/06_save_profile.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/07_library_home.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/08_library_chapter.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/09_reader.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/10_search.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/13_assistant_question.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/14_assistant_year.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/15_settings_theme.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/21_backup_export.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/22_backup_import.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/23_network_check.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/24_calendar_view.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/28_paper_background.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/29_about_view.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/30_update_check.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/31_update_download.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/32_app_logs.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/33_error_report.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/34_safe_area.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/38_glass_frost.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/39_glass_off.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/42_glass_reset.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/47_perf_modal.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/49_perf_settings.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/50_glass_stability.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/51_perf_memory.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/99_done.png
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/results.json
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/selftest/steps.jsonl
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/upgrade_test.txt
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/webview_check.txt
+     create mode 100644 test_reports/0.0.5/android/emulator_OOS_Android6_API23/window_insets.txt
+     create mode 100644 test_reports/0.0.5/native_crosscheck.txt
+     create mode 100644 test_reports/0.0.5/perf_compare_android.json
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/01_chart_build.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/02_palace_detail.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/03_lunar_input.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/04_qr.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/04_qr_modal.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/05_png.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/05_png_modal.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/06_save_profile.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/07_library_home.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/08_library_chapter.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/09_reader.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/10_search.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/13_assistant_question.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/14_assistant_year.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/15_settings_theme.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/21_backup_export.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/22_backup_import.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/23_network_check.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/24_calendar_view.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/28_paper_background.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/29_about_view.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/30_update_check.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/31_update_download.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/32_app_logs.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/33_error_report.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/34_safe_area.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/38_glass_frost.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/39_glass_off.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/42_glass_reset.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/47_perf_modal.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/49_perf_settings.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/50_glass_stability.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/51_perf_memory.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/99_done.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/app.log
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/exports/AppliedAstrology-backup-2026-11-17.json
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/exports/LaSo-Nguyễn_Văn_An-2023.png
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/results.json
+     create mode 100644 test_reports/0.0.5/windows/appxbundle/steps.jsonl
+     create mode 100644 test_reports/0.0.5/windows/loaded_modules.txt
+     create mode 100644 test_reports/0.0.5/windows/msi_install.log
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/01_chart_build.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/02_palace_detail.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/03_lunar_input.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/04_qr.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/04_qr_modal.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/05_png.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/05_png_modal.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/06_save_profile.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/07_library_home.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/08_library_chapter.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/09_reader.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/10_search.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/13_assistant_question.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/14_assistant_year.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/15_settings_theme.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/21_backup_export.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/22_backup_import.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/23_network_check.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/24_calendar_view.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/28_paper_background.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/29_about_view.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/30_update_check.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/31_update_download.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/32_app_logs.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/33_error_report.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/34_safe_area.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/38_glass_frost.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/39_glass_off.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/42_glass_reset.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/47_perf_modal.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/49_perf_settings.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/50_glass_stability.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/51_perf_memory.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/99_done.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/app.log
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/exports/AppliedAstrology-backup-2026-11-17.json
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/exports/LaSo-Nguyễn_Văn_An-2023.png
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/results.json
+     create mode 100644 test_reports/0.0.5/windows/msi_x64/steps.jsonl
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/01_chart_build.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/02_palace_detail.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/03_lunar_input.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/04_qr.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/04_qr_modal.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/05_png.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/05_png_modal.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/06_save_profile.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/07_library_home.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/08_library_chapter.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/09_reader.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/10_search.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/13_assistant_question.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/14_assistant_year.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/15_settings_theme.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/21_backup_export.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/22_backup_import.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/23_network_check.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/24_calendar_view.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/28_paper_background.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/29_about_view.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/30_update_check.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/31_update_download.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/32_app_logs.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/33_error_report.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/34_safe_area.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/38_glass_frost.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/39_glass_off.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/42_glass_reset.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/47_perf_modal.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/49_perf_settings.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/50_glass_stability.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/51_perf_memory.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/99_done.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/app.log
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/exports/AppliedAstrology-backup-2026-11-17.json
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/exports/LaSo-Nguyễn_Văn_An-2023.png
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/results.json
+     create mode 100644 test_reports/0.0.5/windows/portable_compat_win7/steps.jsonl
+     create mode 100644 test_reports/0.0.5/windows/portable_native/01_chart_build.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/02_palace_detail.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/03_lunar_input.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/04_qr.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/04_qr_modal.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/05_png.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/05_png_modal.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/06_save_profile.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/07_library_home.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/08_library_chapter.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/09_reader.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/10_search.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/13_assistant_question.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/14_assistant_year.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/15_settings_theme.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/21_backup_export.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/22_backup_import.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/23_network_check.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/24_calendar_view.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/28_paper_background.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/29_about_view.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/30_update_check.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/31_update_download.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/32_app_logs.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/33_error_report.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/34_safe_area.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/38_glass_frost.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/39_glass_off.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/42_glass_reset.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/47_perf_modal.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/49_perf_settings.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/50_glass_stability.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/51_perf_memory.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/99_done.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/app.log
+     create mode 100644 test_reports/0.0.5/windows/portable_native/exports/AppliedAstrology-backup-2026-11-17.json
+     create mode 100644 test_reports/0.0.5/windows/portable_native/exports/LaSo-Nguyễn_Văn_An-2023.png
+     create mode 100644 test_reports/0.0.5/windows/portable_native/results.json
+     create mode 100644 test_reports/0.0.5/windows/portable_native/steps.jsonl
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/01_chart_build.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/02_palace_detail.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/03_lunar_input.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/04_qr.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/04_qr_modal.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/05_png.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/05_png_modal.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/06_save_profile.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/07_library_home.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/08_library_chapter.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/09_reader.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/10_search.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/13_assistant_question.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/14_assistant_year.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/15_settings_theme.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/21_backup_export.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/22_backup_import.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/23_network_check.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/24_calendar_view.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/28_paper_background.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/29_about_view.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/30_update_check.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/31_update_download.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/32_app_logs.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/33_error_report.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/34_safe_area.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/38_glass_frost.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/39_glass_off.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/42_glass_reset.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/47_perf_modal.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/49_perf_settings.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/50_glass_stability.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/51_perf_memory.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/99_done.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/app.log
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/exports/AppliedAstrology-backup-2026-11-17.json
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/exports/LaSo-Nguyễn_Văn_An-2023.png
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/results.json
+     create mode 100644 test_reports/0.0.5/windows/setup_exe_installed/steps.jsonl
+     create mode 100644 tools/changelog_v5.json
+     create mode 100644 tools/i18n_v5/am.json
+     create mode 100644 tools/i18n_v5/ar.json
+     create mode 100644 tools/i18n_v5/as.json
+     create mode 100644 tools/i18n_v5/be.json
+     create mode 100644 tools/i18n_v5/bg.json
+     create mode 100644 tools/i18n_v5/bn.json
+     create mode 100644 tools/i18n_v5/ca.json
+     create mode 100644 tools/i18n_v5/ceb.json
+     create mode 100644 tools/i18n_v5/cs.json
+     create mode 100644 tools/i18n_v5/cv.json
+     create mode 100644 tools/i18n_v5/da.json
+     create mode 100644 tools/i18n_v5/de.json
+     create mode 100644 tools/i18n_v5/el.json
+     create mode 100644 tools/i18n_v5/en.json
+     create mode 100644 tools/i18n_v5/eo.json
+     create mode 100644 tools/i18n_v5/es-419.json
+     create mode 100644 tools/i18n_v5/es.json
+     create mode 100644 tools/i18n_v5/eu.json
+     create mode 100644 tools/i18n_v5/fa.json
+     create mode 100644 tools/i18n_v5/fi.json
+     create mode 100644 tools/i18n_v5/fil.json
+     create mode 100644 tools/i18n_v5/fr.json
+     create mode 100644 tools/i18n_v5/gl.json
+     create mode 100644 tools/i18n_v5/he.json
+     create mode 100644 tools/i18n_v5/hi.json
+     create mode 100644 tools/i18n_v5/hr.json
+     create mode 100644 tools/i18n_v5/hu.json
+     create mode 100644 tools/i18n_v5/id.json
+     create mode 100644 tools/i18n_v5/it.json
+     create mode 100644 tools/i18n_v5/ja.json
+     create mode 100644 tools/i18n_v5/jv.json
+     create mode 100644 tools/i18n_v5/ka.json
+     create mode 100644 tools/i18n_v5/kk.json
+     create mode 100644 tools/i18n_v5/km.json
+     create mode 100644 tools/i18n_v5/kn.json
+     create mode 100644 tools/i18n_v5/ko.json
+     create mode 100644 tools/i18n_v5/lt.json
+     create mode 100644 tools/i18n_v5/lv.json
+     create mode 100644 tools/i18n_v5/make_i18n_v5.py
+     create mode 100644 tools/i18n_v5/ml.json
+     create mode 100644 tools/i18n_v5/mr.json
+     create mode 100644 tools/i18n_v5/ms.json
+     create mode 100644 tools/i18n_v5/my.json
+     create mode 100644 tools/i18n_v5/nb.json
+     create mode 100644 tools/i18n_v5/ne.json
+     create mode 100644 tools/i18n_v5/nl.json
+     create mode 100644 tools/i18n_v5/nn.json
+     create mode 100644 tools/i18n_v5/pl.json
+     create mode 100644 tools/i18n_v5/pt-BR.json
+     create mode 100644 tools/i18n_v5/pt.json
+     create mode 100644 tools/i18n_v5/ro.json
+     create mode 100644 tools/i18n_v5/ru.json
+     create mode 100644 tools/i18n_v5/sa.json
+     create mode 100644 tools/i18n_v5/sah.json
+     create mode 100644 tools/i18n_v5/sc.json
+     create mode 100644 tools/i18n_v5/sdh.json
+     create mode 100644 tools/i18n_v5/sk.json
+     create mode 100644 tools/i18n_v5/sq.json
+     create mode 100644 tools/i18n_v5/sr.json
+     create mode 100644 tools/i18n_v5/sv.json
+     create mode 100644 tools/i18n_v5/ta.json
+     create mode 100644 tools/i18n_v5/te.json
+     create mode 100644 tools/i18n_v5/th.json
+     create mode 100644 tools/i18n_v5/tr.json
+     create mode 100644 tools/i18n_v5/uk.json
+     create mode 100644 tools/i18n_v5/uz.json
+     create mode 100644 tools/i18n_v5/vi.json
+     create mode 100644 tools/i18n_v5/zh-CN.json
+     create mode 100644 tools/i18n_v5/zh-TW.json
+     create mode 100644 tools/tests/native/GlassDumpCs.cs
+     create mode 100644 tools/tests/native/GlassDumpJ.java
+     create mode 100644 tools/zip_recompress.js
+     create mode 100644 tools/zopfli_vendor/base64-js/LICENSE
+     create mode 100644 tools/zopfli_vendor/base64-js/README.md
+     create mode 100644 tools/zopfli_vendor/base64-js/base64js.min.js
+     create mode 100644 tools/zopfli_vendor/base64-js/index.d.ts
+     create mode 100644 tools/zopfli_vendor/base64-js/index.js
+     create mode 100644 tools/zopfli_vendor/base64-js/package.json
+     create mode 100644 tools/zopfli_vendor/zopfli/CHANGES.md
+     create mode 100644 tools/zopfli_vendor/zopfli/LICENSE.md
+     create mode 100644 tools/zopfli_vendor/zopfli/README.md
+     create mode 100644 tools/zopfli_vendor/zopfli/dist/index.d.ts
+     create mode 100644 tools/zopfli_vendor/zopfli/dist/index.js
+     create mode 100644 tools/zopfli_vendor/zopfli/dist/libzopfli-wasm.json
+     create mode 100644 tools/zopfli_vendor/zopfli/dist/libzopfli.js
+     create mode 100644 tools/zopfli_vendor/zopfli/package.json
+11:35:38 [INFO] > git.exe config http.postBuffer 524288000
+11:35:38 [INFO] > git.exe config http.lowSpeedLimit 0
+11:35:38 [INFO] > git.exe fetch origin main
+    From https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-
+     * branch            main       -> FETCH_HEAD
+11:35:39 [INFO] > git.exe rev-list --count HEAD..origin/main
+    0
+11:35:39 [INFO] > git.exe push origin HEAD:main
+    To https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-.git
+       1864247..a8eb2e8  HEAD -> main
+11:36:16 [INFO] > git.exe tag -f v0.0.5
+11:36:16 [INFO] > git.exe push -f origin v0.0.5
+    To https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-.git
+     * [new tag]         v0.0.5 -> v0.0.5
+11:36:19 [OK] 30_git_commit_push: OK 
+11:36:19 [STEP] 31_github_release: RUN 
+11:36:22 [INFO]   release id 448138918 https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-/releases/tag/v0.0.5
+11:36:23 [INFO]   uploading AppliedAstrology-0.0.5-arm64-v8a.apk (2.71 MB)
+11:36:24 [INFO]   uploading AppliedAstrology-0.0.5-armeabi-v7a.apk (2.71 MB)
+11:36:26 [INFO]   uploading AppliedAstrology-0.0.5-signing-certificate.cer (0.00 MB)
+11:36:27 [INFO]   uploading AppliedAstrology-0.0.5-windows-appx-install.bat (0.00 MB)
+11:36:28 [INFO]   uploading AppliedAstrology-0.0.5-windows-arm64.msi (2.05 MB)
+11:36:29 [INFO]   uploading AppliedAstrology-0.0.5-windows-portable.zip (2.55 MB)
+11:36:30 [INFO]   uploading AppliedAstrology-0.0.5-windows-Setup.exe (2.57 MB)
+11:36:31 [INFO]   uploading AppliedAstrology-0.0.5-windows-x64.msi (2.04 MB)
+11:36:33 [INFO]   uploading AppliedAstrology-0.0.5-windows-x86.msi (2.05 MB)
+11:36:34 [INFO]   uploading AppliedAstrology-0.0.5-windows.appxbundle (9.05 MB)
+11:36:37 [INFO]   uploading AppliedAstrology-0.0.5-x86_64.apk (2.71 MB)
+11:36:38 [INFO]   uploading SHA256SUMS-0.0.5.txt (0.00 MB)
+11:36:39 [INFO]   uploading test-video-device_SM-N960N.mp4 (1.89 MB)
+11:36:40 [INFO]   uploading test-video-device_SM-N960N.mp4 (1.89 MB)
+11:36:40 [ERR]   upload attempt 1 of test-video-device_SM-N960N.mp4 failed: The remote server returned an error: (422) Unprocessable Entity.
+11:36:52 [INFO]   uploading test-video-emulator_Medium_Phone_API_37.0.mp4 (0.70 MB)
+11:36:53 [INFO]   uploading test-video-emulator_Medium_Phone_API_37.0.mp4 (0.70 MB)
+11:36:55 [ERR]   upload attempt 1 of test-video-emulator_Medium_Phone_API_37.0.mp4 failed: The remote server returned an error: (422) Unprocessable Entity.
+11:37:06 [INFO]   uploading test-video-emulator_Medium_Phone_API_37.0.mp4 (0.70 MB)
+11:37:07 [ERR]   upload attempt 1 of test-video-emulator_Medium_Phone_API_37.0.mp4 failed: The remote server returned an error: (422) Unprocessable Entity.
+11:37:19 [INFO]   uploading test-video-emulator_Medium_Phone_API_37.0.mp4 (0.70 MB)
+11:37:20 [ERR]   upload attempt 1 of test-video-emulator_Medium_Phone_API_37.0.mp4 failed: The remote server returned an error: (422) Unprocessable Entity.
+11:37:32 [INFO]   uploading test-video-emulator_OOS_Android6_API23.mp4 (0.08 MB)
+11:37:33 [INFO]   uploading test-video-emulator_OOS_Android6_API23.mp4 (0.08 MB)
+11:37:34 [ERR]   upload attempt 1 of test-video-emulator_OOS_Android6_API23.mp4 failed: The remote server returned an error: (422) Unprocessable Entity.
+11:37:45 [INFO]   uploading test-video-windows.mp4 (2.78 MB)
+11:37:47 [OK]   verified AppliedAstrology-0.0.5-arm64-v8a.apk 2838241 bytes state=uploaded sha256:5d2d114bd07f401310ddf591f60ea5a5cedace6c189a173c0f6f1603544b9cf9
+11:37:47 [OK]   verified AppliedAstrology-0.0.5-armeabi-v7a.apk 2838243 bytes state=uploaded sha256:fc0e302d4f1073ec0c9b95efa2c983e5c456506e40e7763e6fd16b3f09383777
+11:37:47 [OK]   verified AppliedAstrology-0.0.5-signing-certificate.cer 794 bytes state=uploaded sha256:2d208698cad1bf9672284d91571c0f74d5dafd93ad7fecef3b0d86f75a52fe73
+11:37:47 [OK]   verified AppliedAstrology-0.0.5-windows-appx-install.bat 1693 bytes state=uploaded sha256:fa5766e204c963515546f1ec93c847b162511f7cdf188245501420c73c264a26
+11:37:47 [OK]   verified AppliedAstrology-0.0.5-windows-arm64.msi 2146304 bytes state=uploaded sha256:b0c19cff8652783d9a52a9bb195d34e741b9b472944d226696e974c0f9e16213
+11:37:47 [OK]   verified AppliedAstrology-0.0.5-windows-portable.zip 2677671 bytes state=uploaded sha256:0b5b5e186614752c28acba8c98054d5f1b245846fcd9ffd53ebd97a27122a463
+11:37:47 [OK]   verified AppliedAstrology-0.0.5-windows-Setup.exe 2698640 bytes state=uploaded sha256:501544fdcb9ce67f90960266a39ad6fa351f112462d237adaacb74612f3f53d7
+11:37:47 [OK]   verified AppliedAstrology-0.0.5-windows-x64.msi 2142208 bytes state=uploaded sha256:ba7c9bdbdf5535a5ecd92539ee3a6bef5cc67bd2fbc8b269f506c3a8b484cb4b
+11:37:47 [OK]   verified AppliedAstrology-0.0.5-windows-x86.msi 2150400 bytes state=uploaded sha256:6388ded856afe0cb469b1d595dbd8f8a330c1375b44b954927e7adb40440115a
+11:37:47 [OK]   verified AppliedAstrology-0.0.5-windows.appxbundle 9484463 bytes state=uploaded sha256:2592cf18ca00f28ef3ef068fcb68404ae720dbbdc756c8d19a5f00d86c7826c3
+11:37:47 [OK]   verified AppliedAstrology-0.0.5-x86_64.apk 2838238 bytes state=uploaded sha256:b6821ce37bc82ac12d3f6b0d8862fe998e56d51d4ec150092aa43b0de5a814ac
+11:37:47 [OK]   verified SHA256SUMS-0.0.5.txt 1188 bytes state=uploaded sha256:d78567b0d33e74ddcf4c61422c732d80d8ca222d98be68b552fea5991f34fd74
+11:37:47 [OK]   verified test-video-device_SM-N960N.mp4 1985189 bytes state=uploaded sha256:2b3c678b9c052c1af523eabf03ddf86f15a0ae1dbb6cc7088b7ec978b758bf48
+11:37:47 [OK]   verified test-video-device_SM-N960N.mp4 1985189 bytes state=uploaded sha256:2b3c678b9c052c1af523eabf03ddf86f15a0ae1dbb6cc7088b7ec978b758bf48
+11:37:47 [OK]   verified test-video-emulator_Medium_Phone_API_37.0.mp4 735442 bytes state=uploaded sha256:aec558f8c44c67848dbc9da33f6aa032f9d11dbf1131765f0671e1096fcc62ed
+11:37:47 [OK]   verified test-video-emulator_Medium_Phone_API_37.0.mp4 735442 bytes state=uploaded sha256:aec558f8c44c67848dbc9da33f6aa032f9d11dbf1131765f0671e1096fcc62ed
+11:37:47 [OK]   verified test-video-emulator_Medium_Phone_API_37.0.mp4 735442 bytes state=uploaded sha256:aec558f8c44c67848dbc9da33f6aa032f9d11dbf1131765f0671e1096fcc62ed
+11:37:47 [OK]   verified test-video-emulator_Medium_Phone_API_37.0.mp4 735442 bytes state=uploaded sha256:aec558f8c44c67848dbc9da33f6aa032f9d11dbf1131765f0671e1096fcc62ed
+11:37:47 [OK]   verified test-video-emulator_OOS_Android6_API23.mp4 79327 bytes state=uploaded sha256:46363db1baea0648401d8019d9f187ef0c22329cc9147c71f405320821bc6d3b
+11:37:47 [OK]   verified test-video-emulator_OOS_Android6_API23.mp4 79327 bytes state=uploaded sha256:46363db1baea0648401d8019d9f187ef0c22329cc9147c71f405320821bc6d3b
+11:37:47 [OK]   verified test-video-windows.mp4 2919875 bytes state=uploaded sha256:41b56c90b5f448a696ac6c0c15bad99fa5ee109757ffb1040469f108e1bdecae
+11:37:47 [OK]   Release: https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-/releases/tag/v0.0.5
+11:37:47 [OK] 31_github_release: OK 
+11:37:47 [OK] === ALL DONE ===

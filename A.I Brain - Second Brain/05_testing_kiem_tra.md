@@ -38,7 +38,7 @@
 ## 4. Thiết bị
 | Thiết bị | Ghi chú |
 |---|---|
-| Samsung Galaxy Note 9 SM-N960N, Android 10, arm64 (USB, serial `281038ac31217ece`) | Máy thật duy nhất được cắm; xác nhận bằng `adb devices` |
+| Samsung Galaxy Note 9 SM-N960N, Android 10, arm64 (USB, serial `<device-serial>`) | Máy thật duy nhất được cắm; xác nhận bằng `adb devices` |
 | AVD `Medium_Phone_API_37.0` (Android 17, x86_64) | Emulator chính |
 | AVD `OOS_Android6_API23` (Android 6.0, x86_64) | Kiểm minSdk 23 |
 | AVD khác có sẵn: `YH_Android10_API29`, `YomiHub056_Phone_API34`, `YomiHub_TV_API34` | Chưa dùng cho dự án này |

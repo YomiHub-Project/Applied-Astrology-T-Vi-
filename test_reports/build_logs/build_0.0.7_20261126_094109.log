@@ -1,0 +1,947 @@
+﻿09:41:10 [INFO] === Yomi-Applied Astrology 0.0.7 build started. Repo: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi) ===
+09:41:10 [STEP] 00_probe_tools: RUN 
+09:42:39 [INFO]   adb         = D:\yh\tools\android-sdk\platform-tools\adb.exe
+09:42:39 [INFO]   androidJar  = D:\yh\tools\android-sdk\platforms\android-35\android.jar
+09:42:39 [INFO]   avdmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\avdmanager.bat
+09:42:39 [INFO]   bt          = D:\yh\tools\android-sdk\build-tools\36.0.0
+09:42:39 [INFO]   clang       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe
+09:42:39 [INFO]   csc         = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+09:42:39 [INFO]   csc4        = C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+09:42:39 [INFO]   emulator    = C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe
+09:42:39 [INFO]   ffmpeg      = D:\yh\tools\ffmpeg-9.0.2-essentials_build\bin\ffmpeg.exe
+09:42:39 [INFO]   git         = C:\Program Files\Git\cmd\git.exe
+09:42:39 [INFO]   java        = D:\yh\tools\jdk\bin\java.exe
+09:42:39 [INFO]   jdk         = D:\yh\tools\jdk
+09:42:39 [INFO]   makeappx    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makeappx.exe
+09:42:39 [INFO]   ndk         = D:\yh\tools\android-sdk\ndk\28.2.13676358
+09:42:39 [INFO]   netref      = C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+09:42:39 [INFO]   node        = C:\Program Files\nodejs\node.exe
+09:42:39 [INFO]   nuget       = D:\yh\tools\nuget\nuget.exe
+09:42:39 [INFO]   roslyn      = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+09:42:39 [INFO]   sdk         = D:\yh\tools\android-sdk
+09:42:39 [INFO]   sdkEmu      = C:\Users\<user>\AppData\Local\Android\Sdk
+09:42:39 [INFO]   sdkmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\sdkmanager.bat
+09:42:39 [INFO]   signtool    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+09:42:39 [INFO]   strip       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\llvm-strip.exe
+09:42:39 [OK] 00_probe_tools: OK 
+09:42:39 [STEP] 01_stage_and_unit_tests: RUN 
+09:42:40 [INFO] > node.exe D:\yh\aa007\stage\tools\build_native_data.js
+    library: 13 chapters, 611 articles; langs: 68 (273 keys, 0 filled from en/vi); changelog: 7
+09:42:41 [INFO]   library: 13 chapters, 611 articles; langs: 68 (273 keys, 0 filled from en/vi); changelog: 7
+09:42:41 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\engine_test.js
+    Templates tested: 120 checks pass: 3893 fail: 72
+     FAIL Quß╗æc ß║ñn 4 Gi├íp T├¡ Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nam: exp Tß╗ï got Th├¼n ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn
+     FAIL Thi├¬n Viß╗çt 2 Mß║¡u Th├¼n Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Lß╗▒c S─⌐ 2 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL K├¼nh D╞░╞íng 4 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Qu├╜ Tß╗ï Nam: exp Dß║ºn got Sß╗¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Thanh Long 2 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nam: exp Dß║¡u got Tuß║Ñt
+     FAIL T╞░ß╗¢ng Qu├ón 4 Canh Ngß╗ì Nam: exp  got T├¡ ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp  got T├¡
+     FAIL Tß║Ñu Th╞░ 3 Canh Ngß╗ì Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL L╞░u H├á 2 Canh Ngß╗ì Nam: exp Th├¼n got M├úo ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL ─É├áo Hoa 1 Canh Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Long Tr├¼ 3 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Kiß║┐p S├ít 4 Canh Ngß╗ì Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Phi Li├¬m 4 Canh Ngß╗ì Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp M├úo got Dß║ºn ; Canh Ngß╗ì Nß╗»: exp M├úo got Dß║ºn
+     FAIL Tiß╗âu Hao 1 Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éiß║┐u Kh├ích 7 Canh Dß║ºn Nam: exp  got T├¡ ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u ; ─Éinh M├úo Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quß║ú T├║ 12 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u
+     FAIL Hß╗ông Loan 2 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├ón got Dß║¡u
+     FAIL Ph├í To├íi 6 Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Mß║¡u Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u ; Canh Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quan Phß╗º 1 Qu├╜ Tß╗ï Nam: exp Dß║ºn,Dß║¡u got Sß╗¡u
+     FAIL Phß╗Ñc Binh 2 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Hß╗ë Thß║ºn 2 Canh Ngß╗ì Nß╗»: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Hoa C├íi 1 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Thi├¬n Khß╗æc 1 Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éß║íi Hao 1 Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Th├íi Tuß║┐ 1 Canh Dß║ºn Nß╗»: exp M├úo got Dß║ºn
+    Ex Gi├íp T├¡ T3 giß╗¥ M├úo: Mß╗çnh Sß╗¡u Th├ón M├╣i Hß╗Åa Tß╗ï Linh M├╣i
+    Ex2 d╞░╞íng nß╗»: Hß╗Åa Hß╗úi Linh Sß╗¡u
+    Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n)
+    Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+09:42:41 [INFO]   Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n) Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+09:42:41 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\calendar_test.js
+    calendar_test: 18/18 passed
+09:42:41 [INFO]   calendar_test: 18/18 passed
+09:42:41 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\i18n_test.js
+    languages complete: 68/68
+09:42:41 [INFO]   languages complete: 68/68
+09:42:41 [OK] 01_stage_and_unit_tests: OK 
+09:42:41 [STEP] 01b_native_crosscheck: RUN 
+09:42:41 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa007\crosscheck\cls D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa007\stage\tools\tests\native\Dump.java
+09:42:45 [INFO] > java.exe -cp D:\yh\aa007\crosscheck\cls Dump D:\yh\aa007\crosscheck\j_charts.json D:\yh\aa007\crosscheck\j_cal.json D:\yh\aa007\crosscheck\j_l2s.json
+09:42:48 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\native\js_dump.js D:\yh\aa007\crosscheck\j_charts.json D:\yh\aa007\crosscheck\j_cal.json D:\yh\aa007\crosscheck\j_l2s.json
+    charts: 3000 compared, 3000 identical, 0 different
+    calendar days: 4000 compared, 4000 identical
+    lunar2solar: 1608 compared, 1608 identical
+09:42:50 [OK]   JS vs Java: charts: 3000 compared, 3000 identical, 0 different
+09:42:50 [OK]   JS vs Java: calendar days: 4000 compared, 4000 identical
+09:42:50 [OK]   JS vs Java: lunar2solar: 1608 compared, 1608 identical
+09:42:50 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa007\crosscheck\DumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa007\stage\src\windows\Core.cs D:\yh\aa007\stage\src\windows\Core2.cs D:\yh\aa007\stage\src\windows\Qr.cs D:\yh\aa007\stage\tools\tests\native\DumpCs.cs
+09:42:55 [INFO] > DumpCs.exe D:\yh\aa007\crosscheck\c_charts.json D:\yh\aa007\crosscheck\c_cal.json D:\yh\aa007\crosscheck\c_l2s.json D:\yh\aa007\crosscheck\c_qr.txt
+09:42:55 [OK]   C# vs Java (byte-identical): charts=identical, cal=identical, l2s=identical
+09:42:55 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa007\crosscheck\cls D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa007\stage\tools\tests\native\GlassDumpJ.java
+09:42:57 [INFO] > java.exe -cp D:\yh\aa007\crosscheck\cls GlassDumpJ D:\yh\aa007\crosscheck\g_j.bin
+09:42:58 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa007\crosscheck\GlassDumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa007\stage\src\windows\Core.cs D:\yh\aa007\stage\src\windows\Core2.cs D:\yh\aa007\stage\tools\tests\native\GlassDumpCs.cs
+09:43:02 [INFO] > GlassDumpCs.exe D:\yh\aa007\crosscheck\g_c.bin
+09:43:02 [OK]   Liquid Glass C# vs Java: identical (8828016 bytes, sha256 83543d2c1720420a)
+09:43:02 [OK] 01b_native_crosscheck: OK 
+09:43:02 [STEP] 02_android_keystore: RUN 
+09:43:02 [OK] 02_android_keystore: OK 
+09:43:03 [STEP] 03_android_build: RUN 
+09:43:03 [INFO] > aapt2.exe compile --dir D:\yh\aa007\stage\src\android\res -o D:\yh\aa007\android\compiled\res.zip
+09:43:03 [INFO] > javac.exe -encoding UTF-8 -source 8 -target 8 -Xlint:-options -bootclasspath D:\yh\tools\android-sdk\platforms\android-35\android.jar -d D:\yh\aa007\android\classes D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\ApkProvider.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\ChartViews.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\GlassViews.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\Host.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\MainActivity.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\MonthView.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\NativeCore.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\Screens.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\SelfTest.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\TlsCompat.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\Ui.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\Updates.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa007\stage\src\android\java\io\nayuki\qrcodegen\BitBuffer.java D:\yh\aa007\stage\src\android\java\io\nayuki\qrcodegen\DataTooLongException.java D:\yh\aa007\stage\src\android\java\io\nayuki\qrcodegen\QrCode.java D:\yh\aa007\stage\src\android\java\io\nayuki\qrcodegen\QrSegment.java
+    Note: D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\MainActivity.java uses or overrides a deprecated API.
+    Note: Recompile with -Xlint:deprecation for details.
+09:43:10 [INFO] > jar.exe cf D:\yh\aa007\android\classes.jar -C D:\yh\aa007\android\classes .
+09:43:13 [INFO] > d8.bat --release --min-api 23 --lib D:\yh\tools\android-sdk\platforms\android-35\android.jar --output D:\yh\aa007\android\dex D:\yh\aa007\android\classes.jar
+09:43:20 [INFO] > clang.exe --target=armv7a-linux-androideabi23 -mthumb -shared -fPIC -O2 -fvisibility=default -ID:\yh\aa007\stage\src\android\jni -o D:\yh\aa007\android\lib\armeabi-v7a\libaacore.so D:\yh\aa007\stage\src\android\jni\aacore.c -landroid -llog -Wl,-z,max-page-size=16384 -Wl,--build-id=none
+09:43:28 [INFO] > llvm-strip.exe --strip-unneeded D:\yh\aa007\android\lib\armeabi-v7a\libaacore.so
+09:43:29 [INFO] > aapt2.exe link -o D:\yh\aa007\android\app-armeabi-v7a-unsigned.apk -I D:\yh\tools\android-sdk\platforms\android-35\android.jar --manifest D:\yh\aa007\android\AndroidManifest_armeabi-v7a.xml --min-sdk-version 23 --target-sdk-version 35 --version-code 7001 --version-name 0.0.7 D:\yh\aa007\android\compiled\res.zip --auto-add-overlay
+09:43:30 [INFO] > node.exe D:\yh\aa007\stage\tools\zip_recompress.js D:\yh\aa007\android\app-armeabi-v7a-unsigned.apk D:\yh\aa007\android\app-armeabi-v7a-unsigned.apk.z 10
+    zip_recompress: 106 entries, 88 recompressed, data 2999248 -> 2814034 bytes (6.2% smaller), file 3012946 -> 2827732 bytes, 28.0 s
+09:43:58 [OK]   zip_recompress: 106 entries, 88 recompressed, data 2999248 -> 2814034 bytes (6.2% smaller), file 3012946 -> 2827732 bytes, 28.0 s
+09:43:58 [INFO] > zipalign.exe -f -P 16 4 D:\yh\aa007\android\app-armeabi-v7a-unsigned.apk D:\yh\aa007\android\app-armeabi-v7a-aligned.apk
+09:43:59 [INFO] > apksigner.bat sign --ks D:\yh\aa002_keys\appliedastrology-release.jks --ks-key-alias appliedastrology --ks-pass pass:*** --key-pass pass:*** --v4-signing-enabled false --out D:\yh\aa007\android\AppliedAstrology-0.0.7-armeabi-v7a.apk D:\yh\aa007\android\app-armeabi-v7a-aligned.apk
+09:44:01 [INFO] > apksigner.bat verify --min-sdk-version 23 D:\yh\aa007\android\AppliedAstrology-0.0.7-armeabi-v7a.apk
+09:44:02 [INFO] > aapt2.exe dump badging D:\yh\aa007\android\AppliedAstrology-0.0.7-armeabi-v7a.apk
+    package: name='com.appliedastrology.tuvi' versionCode='7001' versionName='0.0.7' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+    install-location:'auto'
+    minSdkVersion:'23'
+    targetSdkVersion:'35'
+    uses-permission: name='android.permission.INTERNET'
+    uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+    uses-permission: name='android.permission.REQUEST_INSTALL_PACKAGES'
+    application-label:'Yomi-Applied Astrology'
+    application-label-vi:'Yomi-Tß╗¡ Vi ß╗¿ng Dß╗Ñng'
+    application-icon-160:'res/mipmap-mdpi-v4/ic_launcher.png'
+    application-icon-240:'res/mipmap-hdpi-v4/ic_launcher.png'
+    application-icon-320:'res/mipmap-xhdpi-v4/ic_launcher.png'
+    application-icon-480:'res/mipmap-xxhdpi-v4/ic_launcher.png'
+    application-icon-640:'res/mipmap-xxxhdpi-v4/ic_launcher.png'
+    application: label='Yomi-Applied Astrology' icon='res/mipmap-mdpi-v4/ic_launcher.png'
+    launchable-activity: name='com.appliedastrology.tuvi.MainActivity'  label='' icon=''
+    feature-group: label=''
+      uses-feature: name='android.hardware.faketouch'
+      uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+    main
+    supports-screens: 'small' 'normal' 'large' 'xlarge'
+    supports-any-density: 'true'
+    locales: '--_--' 'vi'
+    densities: '160' '240' '320' '480' '640'
+    native-code: 'armeabi-v7a'
+09:44:02 [INFO]   armeabi-v7a: 2.71 MB  package: name='com.appliedastrology.tuvi' versionCode='7001' versionName='0.0.7' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+09:44:02 [INFO] > clang.exe --target=x86_64-linux-android23 -shared -fPIC -O2 -fvisibility=default -ID:\yh\aa007\stage\src\android\jni -o D:\yh\aa007\android\lib\x86_64\libaacore.so D:\yh\aa007\stage\src\android\jni\aacore.c -landroid -llog -Wl,-z,max-page-size=16384 -Wl,--build-id=none
+09:44:03 [INFO] > llvm-strip.exe --strip-unneeded D:\yh\aa007\android\lib\x86_64\libaacore.so
+09:44:03 [INFO] > aapt2.exe link -o D:\yh\aa007\android\app-x86_64-unsigned.apk -I D:\yh\tools\android-sdk\platforms\android-35\android.jar --manifest D:\yh\aa007\android\AndroidManifest_x86_64.xml --min-sdk-version 23 --target-sdk-version 35 --version-code 7002 --version-name 0.0.7 D:\yh\aa007\android\compiled\res.zip --auto-add-overlay
+09:44:04 [INFO] > node.exe D:\yh\aa007\stage\tools\zip_recompress.js D:\yh\aa007\android\app-x86_64-unsigned.apk D:\yh\aa007\android\app-x86_64-unsigned.apk.z 10
+    zip_recompress: 106 entries, 88 recompressed, data 2999822 -> 2814494 bytes (6.2% smaller), file 3013510 -> 2828182 bytes, 27.6 s
+09:44:31 [OK]   zip_recompress: 106 entries, 88 recompressed, data 2999822 -> 2814494 bytes (6.2% smaller), file 3013510 -> 2828182 bytes, 27.6 s
+09:44:32 [INFO] > zipalign.exe -f -P 16 4 D:\yh\aa007\android\app-x86_64-unsigned.apk D:\yh\aa007\android\app-x86_64-aligned.apk
+09:44:32 [INFO] > apksigner.bat sign --ks D:\yh\aa002_keys\appliedastrology-release.jks --ks-key-alias appliedastrology --ks-pass pass:*** --key-pass pass:*** --v4-signing-enabled false --out D:\yh\aa007\android\AppliedAstrology-0.0.7-x86_64.apk D:\yh\aa007\android\app-x86_64-aligned.apk
+09:44:33 [INFO] > apksigner.bat verify --min-sdk-version 23 D:\yh\aa007\android\AppliedAstrology-0.0.7-x86_64.apk
+09:44:33 [INFO] > aapt2.exe dump badging D:\yh\aa007\android\AppliedAstrology-0.0.7-x86_64.apk
+    package: name='com.appliedastrology.tuvi' versionCode='7002' versionName='0.0.7' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+    install-location:'auto'
+    minSdkVersion:'23'
+    targetSdkVersion:'35'
+    uses-permission: name='android.permission.INTERNET'
+    uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+    uses-permission: name='android.permission.REQUEST_INSTALL_PACKAGES'
+    application-label:'Yomi-Applied Astrology'
+    application-label-vi:'Yomi-Tß╗¡ Vi ß╗¿ng Dß╗Ñng'
+    application-icon-160:'res/mipmap-mdpi-v4/ic_launcher.png'
+    application-icon-240:'res/mipmap-hdpi-v4/ic_launcher.png'
+    application-icon-320:'res/mipmap-xhdpi-v4/ic_launcher.png'
+    application-icon-480:'res/mipmap-xxhdpi-v4/ic_launcher.png'
+    application-icon-640:'res/mipmap-xxxhdpi-v4/ic_launcher.png'
+    application: label='Yomi-Applied Astrology' icon='res/mipmap-mdpi-v4/ic_launcher.png'
+    launchable-activity: name='com.appliedastrology.tuvi.MainActivity'  label='' icon=''
+    feature-group: label=''
+      uses-feature: name='android.hardware.faketouch'
+      uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+    main
+    supports-screens: 'small' 'normal' 'large' 'xlarge'
+    supports-any-density: 'true'
+    locales: '--_--' 'vi'
+    densities: '160' '240' '320' '480' '640'
+    native-code: 'x86_64'
+09:44:34 [INFO]   x86_64: 2.71 MB  package: name='com.appliedastrology.tuvi' versionCode='7002' versionName='0.0.7' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+09:44:34 [INFO] > clang.exe --target=aarch64-linux-android23 -shared -fPIC -O2 -fvisibility=default -ID:\yh\aa007\stage\src\android\jni -o D:\yh\aa007\android\lib\arm64-v8a\libaacore.so D:\yh\aa007\stage\src\android\jni\aacore.c -landroid -llog -Wl,-z,max-page-size=16384 -Wl,--build-id=none
+09:44:34 [INFO] > llvm-strip.exe --strip-unneeded D:\yh\aa007\android\lib\arm64-v8a\libaacore.so
+09:44:34 [INFO] > aapt2.exe link -o D:\yh\aa007\android\app-arm64-v8a-unsigned.apk -I D:\yh\tools\android-sdk\platforms\android-35\android.jar --manifest D:\yh\aa007\android\AndroidManifest_arm64-v8a.xml --min-sdk-version 23 --target-sdk-version 35 --version-code 7003 --version-name 0.0.7 D:\yh\aa007\android\compiled\res.zip --auto-add-overlay
+09:44:36 [INFO] > node.exe D:\yh\aa007\stage\tools\zip_recompress.js D:\yh\aa007\android\app-arm64-v8a-unsigned.apk D:\yh\aa007\android\app-arm64-v8a-unsigned.apk.z 10
+    zip_recompress: 106 entries, 88 recompressed, data 2999772 -> 2814504 bytes (6.2% smaller), file 3013466 -> 2828198 bytes, 26.7 s
+09:45:02 [OK]   zip_recompress: 106 entries, 88 recompressed, data 2999772 -> 2814504 bytes (6.2% smaller), file 3013466 -> 2828198 bytes, 26.7 s
+09:45:02 [INFO] > zipalign.exe -f -P 16 4 D:\yh\aa007\android\app-arm64-v8a-unsigned.apk D:\yh\aa007\android\app-arm64-v8a-aligned.apk
+09:45:02 [INFO] > apksigner.bat sign --ks D:\yh\aa002_keys\appliedastrology-release.jks --ks-key-alias appliedastrology --ks-pass pass:*** --key-pass pass:*** --v4-signing-enabled false --out D:\yh\aa007\android\AppliedAstrology-0.0.7-arm64-v8a.apk D:\yh\aa007\android\app-arm64-v8a-aligned.apk
+09:45:04 [INFO] > apksigner.bat verify --min-sdk-version 23 D:\yh\aa007\android\AppliedAstrology-0.0.7-arm64-v8a.apk
+09:45:04 [INFO] > aapt2.exe dump badging D:\yh\aa007\android\AppliedAstrology-0.0.7-arm64-v8a.apk
+    package: name='com.appliedastrology.tuvi' versionCode='7003' versionName='0.0.7' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+    install-location:'auto'
+    minSdkVersion:'23'
+    targetSdkVersion:'35'
+    uses-permission: name='android.permission.INTERNET'
+    uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+    uses-permission: name='android.permission.REQUEST_INSTALL_PACKAGES'
+    application-label:'Yomi-Applied Astrology'
+    application-label-vi:'Yomi-Tß╗¡ Vi ß╗¿ng Dß╗Ñng'
+    application-icon-160:'res/mipmap-mdpi-v4/ic_launcher.png'
+    application-icon-240:'res/mipmap-hdpi-v4/ic_launcher.png'
+    application-icon-320:'res/mipmap-xhdpi-v4/ic_launcher.png'
+    application-icon-480:'res/mipmap-xxhdpi-v4/ic_launcher.png'
+    application-icon-640:'res/mipmap-xxxhdpi-v4/ic_launcher.png'
+    application: label='Yomi-Applied Astrology' icon='res/mipmap-mdpi-v4/ic_launcher.png'
+    launchable-activity: name='com.appliedastrology.tuvi.MainActivity'  label='' icon=''
+    feature-group: label=''
+      uses-feature: name='android.hardware.faketouch'
+      uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+    main
+    supports-screens: 'small' 'normal' 'large' 'xlarge'
+    supports-any-density: 'true'
+    locales: '--_--' 'vi'
+    densities: '160' '240' '320' '480' '640'
+    native-code: 'arm64-v8a'
+09:45:04 [INFO]   arm64-v8a: 2.71 MB  package: name='com.appliedastrology.tuvi' versionCode='7003' versionName='0.0.7' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+09:45:04 [OK] 03_android_build: OK 
+09:45:04 [STEP] 05_windows_compile: RUN 
+09:45:04 [INFO] > csc.exe /nologo /target:winexe /optimize+ /platform:anycpu /codepage:65001 /win32icon:D:\yh\aa007\stage\assets\app_icon.ico /win32manifest:D:\yh\aa007\stage\src\windows\app.manifest /out:D:\yh\aa007\windows\bin\AppliedAstrology-anycpu.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.Forms.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.FileSystem.dll D:\yh\aa007\stage\src\windows\Core.cs D:\yh\aa007\stage\src\windows\Core2.cs D:\yh\aa007\stage\src\windows\Qr.cs D:\yh\aa007\stage\src\windows\WinHost.cs D:\yh\aa007\stage\src\windows\WinUi.cs D:\yh\aa007\stage\src\windows\WinMain.cs D:\yh\aa007\stage\src\windows\WinScreens.cs D:\yh\aa007\stage\src\windows\WinSelfTest.cs
+    D:\yh\aa007\stage\src\windows\WinUi.cs(270,72): warning CS0108: 'TextBlock.Size' hides inherited member 'Control.Size'. Use the new keyword if hiding was intended.
+    D:\yh\aa007\stage\src\windows\WinMain.cs(20,131): warning CS0108: 'MainForm.Scroll' hides inherited member 'ScrollableControl.Scroll'. Use the new keyword if hiding was intended.
+    D:\yh\aa007\stage\src\windows\WinMain.cs(236,23): warning CS0108: 'MainForm.Modal(string, Control)' hides inherited member 'Form.Modal'. Use the new keyword if hiding was intended.
+    D:\yh\aa007\stage\src\windows\WinHost.cs(258,243): warning CS1690: Accessing a member on 'MainForm.Dpi' may cause a runtime exception because it is a field of a marshal-by-reference class
+    D:\yh\aa007\stage\src\windows\WinUi.cs(113,42): warning CS0649: Field 'Box.Selected' is never assigned to, and will always have its default value false
+    D:\yh\aa007\stage\src\windows\WinUi.cs(270,95): warning CS0649: Field 'TextBlock.Style' is never assigned to, and will always have its default value 
+    D:\yh\aa007\stage\src\windows\WinUi.cs(270,72): warning CS0649: Field 'TextBlock.Size' is never assigned to, and will always have its default value 0
+09:45:10 [INFO] > csc.exe /nologo /target:winexe /optimize+ /platform:x86 /codepage:65001 /win32icon:D:\yh\aa007\stage\assets\app_icon.ico /win32manifest:D:\yh\aa007\stage\src\windows\app.manifest /out:D:\yh\aa007\windows\bin\AppliedAstrology-x86.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.Forms.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.FileSystem.dll D:\yh\aa007\stage\src\windows\Core.cs D:\yh\aa007\stage\src\windows\Core2.cs D:\yh\aa007\stage\src\windows\Qr.cs D:\yh\aa007\stage\src\windows\WinHost.cs D:\yh\aa007\stage\src\windows\WinUi.cs D:\yh\aa007\stage\src\windows\WinMain.cs D:\yh\aa007\stage\src\windows\WinScreens.cs D:\yh\aa007\stage\src\windows\WinSelfTest.cs
+    D:\yh\aa007\stage\src\windows\WinUi.cs(270,72): warning CS0108: 'TextBlock.Size' hides inherited member 'Control.Size'. Use the new keyword if hiding was intended.
+    D:\yh\aa007\stage\src\windows\WinMain.cs(20,131): warning CS0108: 'MainForm.Scroll' hides inherited member 'ScrollableControl.Scroll'. Use the new keyword if hiding was intended.
+    D:\yh\aa007\stage\src\windows\WinMain.cs(236,23): warning CS0108: 'MainForm.Modal(string, Control)' hides inherited member 'Form.Modal'. Use the new keyword if hiding was intended.
+    D:\yh\aa007\stage\src\windows\WinHost.cs(258,243): warning CS1690: Accessing a member on 'MainForm.Dpi' may cause a runtime exception because it is a field of a marshal-by-reference class
+    D:\yh\aa007\stage\src\windows\WinUi.cs(113,42): warning CS0649: Field 'Box.Selected' is never assigned to, and will always have its default value false
+    D:\yh\aa007\stage\src\windows\WinUi.cs(270,95): warning CS0649: Field 'TextBlock.Style' is never assigned to, and will always have its default value 
+    D:\yh\aa007\stage\src\windows\WinUi.cs(270,72): warning CS0649: Field 'TextBlock.Size' is never assigned to, and will always have its default value 0
+09:45:16 [INFO] > csc.exe /nologo /target:winexe /optimize+ /platform:x64 /codepage:65001 /win32icon:D:\yh\aa007\stage\assets\app_icon.ico /win32manifest:D:\yh\aa007\stage\src\windows\app.manifest /out:D:\yh\aa007\windows\bin\AppliedAstrology-x64.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.Forms.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.FileSystem.dll D:\yh\aa007\stage\src\windows\Core.cs D:\yh\aa007\stage\src\windows\Core2.cs D:\yh\aa007\stage\src\windows\Qr.cs D:\yh\aa007\stage\src\windows\WinHost.cs D:\yh\aa007\stage\src\windows\WinUi.cs D:\yh\aa007\stage\src\windows\WinMain.cs D:\yh\aa007\stage\src\windows\WinScreens.cs D:\yh\aa007\stage\src\windows\WinSelfTest.cs
+    D:\yh\aa007\stage\src\windows\WinUi.cs(270,72): warning CS0108: 'TextBlock.Size' hides inherited member 'Control.Size'. Use the new keyword if hiding was intended.
+    D:\yh\aa007\stage\src\windows\WinMain.cs(20,131): warning CS0108: 'MainForm.Scroll' hides inherited member 'ScrollableControl.Scroll'. Use the new keyword if hiding was intended.
+    D:\yh\aa007\stage\src\windows\WinMain.cs(236,23): warning CS0108: 'MainForm.Modal(string, Control)' hides inherited member 'Form.Modal'. Use the new keyword if hiding was intended.
+    D:\yh\aa007\stage\src\windows\WinHost.cs(258,243): warning CS1690: Accessing a member on 'MainForm.Dpi' may cause a runtime exception because it is a field of a marshal-by-reference class
+    D:\yh\aa007\stage\src\windows\WinUi.cs(270,72): warning CS0649: Field 'TextBlock.Size' is never assigned to, and will always have its default value 0
+    D:\yh\aa007\stage\src\windows\WinUi.cs(113,42): warning CS0649: Field 'Box.Selected' is never assigned to, and will always have its default value false
+    D:\yh\aa007\stage\src\windows\WinUi.cs(270,95): warning CS0649: Field 'TextBlock.Style' is never assigned to, and will always have its default value 
+09:45:22 [INFO] > csc.exe /nologo /target:winexe /optimize+ /platform:arm64 /codepage:65001 /win32icon:D:\yh\aa007\stage\assets\app_icon.ico /win32manifest:D:\yh\aa007\stage\src\windows\app.manifest /out:D:\yh\aa007\windows\bin\AppliedAstrology-arm64.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.Forms.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.FileSystem.dll D:\yh\aa007\stage\src\windows\Core.cs D:\yh\aa007\stage\src\windows\Core2.cs D:\yh\aa007\stage\src\windows\Qr.cs D:\yh\aa007\stage\src\windows\WinHost.cs D:\yh\aa007\stage\src\windows\WinUi.cs D:\yh\aa007\stage\src\windows\WinMain.cs D:\yh\aa007\stage\src\windows\WinScreens.cs D:\yh\aa007\stage\src\windows\WinSelfTest.cs
+    D:\yh\aa007\stage\src\windows\WinUi.cs(270,72): warning CS0108: 'TextBlock.Size' hides inherited member 'Control.Size'. Use the new keyword if hiding was intended.
+    D:\yh\aa007\stage\src\windows\WinMain.cs(20,131): warning CS0108: 'MainForm.Scroll' hides inherited member 'ScrollableControl.Scroll'. Use the new keyword if hiding was intended.
+    D:\yh\aa007\stage\src\windows\WinMain.cs(236,23): warning CS0108: 'MainForm.Modal(string, Control)' hides inherited member 'Form.Modal'. Use the new keyword if hiding was intended.
+    D:\yh\aa007\stage\src\windows\WinHost.cs(258,243): warning CS1690: Accessing a member on 'MainForm.Dpi' may cause a runtime exception because it is a field of a marshal-by-reference class
+    D:\yh\aa007\stage\src\windows\WinUi.cs(113,42): warning CS0649: Field 'Box.Selected' is never assigned to, and will always have its default value false
+    D:\yh\aa007\stage\src\windows\WinUi.cs(270,72): warning CS0649: Field 'TextBlock.Size' is never assigned to, and will always have its default value 0
+    D:\yh\aa007\stage\src\windows\WinUi.cs(270,95): warning CS0649: Field 'TextBlock.Style' is never assigned to, and will always have its default value 
+09:45:27 [OK] 05_windows_compile: OK 
+09:45:27 [STEP] 06_windows_layouts: RUN 
+09:45:28 [OK] 06_windows_layouts: OK 
+09:45:28 [STEP] 07_windows_portable_zip: RUN 
+09:45:29 [INFO] > node.exe D:\yh\aa007\stage\tools\zip_recompress.js D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-portable.zip D:\yh\aa007\windows\portable_z.zip 10
+    zip_recompress: 89 entries, 86 recompressed, data 3095230 -> 2909360 bytes (6.0% smaller), file 3111632 -> 2925762 bytes, 25.7 s
+09:45:55 [OK]   zip_recompress: 89 entries, 86 recompressed, data 3095230 -> 2909360 bytes (6.0% smaller), file 3111632 -> 2925762 bytes, 25.7 s
+09:45:55 [OK] 07_windows_portable_zip: OK 
+09:45:55 [STEP] 08_windows_setup_exe: RUN 
+09:45:56 [INFO] > node.exe D:\yh\aa007\stage\tools\zip_recompress.js D:\yh\aa007\windows\payload.zip D:\yh\aa007\windows\payload_z.zip 10
+    zip_recompress: 88 entries, 86 recompressed, data 3095204 -> 2909334 bytes (6.0% smaller), file 3104920 -> 2919050 bytes, 25.5 s
+09:46:21 [OK]   zip_recompress: 88 entries, 86 recompressed, data 3095204 -> 2909334 bytes (6.0% smaller), file 3104920 -> 2919050 bytes, 25.5 s
+09:46:21 [INFO] > csc.exe /nologo /target:winexe /optimize+ /platform:anycpu /codepage:65001 /win32icon:D:\yh\aa007\stage\assets\app_icon.ico /win32manifest:D:\yh\aa007\stage\src\windows\app.manifest /resource:D:\yh\aa007\windows\payload.zip,AppPayload /out:D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-Setup.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.Forms.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.IO.Compression.FileSystem.dll D:\yh\aa007\stage\src\windows\Setup.cs
+09:46:26 [OK] 08_windows_setup_exe: OK 
+09:46:26 [STEP] 09_windows_codesign_cert: RUN 
+09:46:26 [OK] 09_windows_codesign_cert: OK 
+09:46:26 [STEP] 10_windows_appxbundle: RUN 
+09:46:26 [INFO] > makeappx.exe pack /o /d D:\yh\aa007\windows\appx\layout-x86 /p ***
+    Microsoft (R) MakeAppx Tool
+    
+    Copyright (C) 2013 Microsoft.  All rights reserved.
+    
+    
+    
+    The path (/p) parameter is: "\\?\D:\yh\aa007\windows\appx\bundle\AppliedAstrology_0.0.7_x86.appx"
+    
+    The content directory (/d) parameter is: "\\?\D:\yh\aa007\windows\appx\layout-x86"
+    
+    Enumerating files from directory "\\?\D:\yh\aa007\windows\appx\layout-x86"
+    
+    Packing 94 file(s) in "\\?\D:\yh\aa007\windows\appx\layout-x86" (content directory) to "\\?\D:\yh\aa007\windows\appx\bundle\AppliedAstrology_0.0.7_x86.appx" (output file name).
+    
+    Memory limit defaulting to 8482615296 bytes.
+    
+    Using "\\?\D:\yh\aa007\windows\appx\layout-x86\AppxManifest.xml" as the manifest for the package.
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\Assets\Wide310x150Logo.png" as a payload file.  Its path in the package will be "Assets\Wide310x150Logo.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\Assets\SplashScreen.png" as a payload file.  Its path in the package will be "Assets\SplashScreen.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\Assets\Square44x44Logo.png" as a payload file.  Its path in the package will be "Assets\Square44x44Logo.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\Assets\StoreLogo.png" as a payload file.  Its path in the package will be "Assets\StoreLogo.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\Assets\Square150x150Logo.png" as a payload file.  Its path in the package will be "Assets\Square150x150Logo.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\AppliedAstrology.exe.config" as a payload file.  Its path in the package will be "AppliedAstrology.exe.config".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\app_icon.ico" as a payload file.  Its path in the package will be "app_icon.ico".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\01.json" as a payload file.  Its path in the package will be "data\lib\01.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\02.json" as a payload file.  Its path in the package will be "data\lib\02.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\03.json" as a payload file.  Its path in the package will be "data\lib\03.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\04.json" as a payload file.  Its path in the package will be "data\lib\04.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\05.json" as a payload file.  Its path in the package will be "data\lib\05.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\06.json" as a payload file.  Its path in the package will be "data\lib\06.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\07.json" as a payload file.  Its path in the package will be "data\lib\07.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\08.json" as a payload file.  Its path in the package will be "data\lib\08.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\09.json" as a payload file.  Its path in the package will be "data\lib\09.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\10.json" as a payload file.  Its path in the package will be "data\lib\10.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\11.json" as a payload file.  Its path in the package will be "data\lib\11.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\12.json" as a payload file.  Its path in the package will be "data\lib\12.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\13.json" as a payload file.  Its path in the package will be "data\lib\13.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lib\index.json" as a payload file.  Its path in the package will be "data\lib\index.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\vi.json" as a payload file.  Its path in the package will be "data\lang\vi.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\en.json" as a payload file.  Its path in the package will be "data\lang\en.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\am.json" as a payload file.  Its path in the package will be "data\lang\am.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\ar.json" as a payload file.  Its path in the package will be "data\lang\ar.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\as.json" as a payload file.  Its path in the package will be "data\lang\as.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\bg.json" as a payload file.  Its path in the package will be "data\lang\bg.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\be.json" as a payload file.  Its path in the package will be "data\lang\be.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\bn.json" as a payload file.  Its path in the package will be "data\lang\bn.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\ca.json" as a payload file.  Its path in the package will be "data\lang\ca.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\ceb.json" as a payload file.  Its path in the package will be "data\lang\ceb.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\cv.json" as a payload file.  Its path in the package will be "data\lang\cv.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\cs.json" as a payload file.  Its path in the package will be "data\lang\cs.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\da.json" as a payload file.  Its path in the package will be "data\lang\da.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\de.json" as a payload file.  Its path in the package will be "data\lang\de.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\eo.json" as a payload file.  Its path in the package will be "data\lang\eo.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\el.json" as a payload file.  Its path in the package will be "data\lang\el.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\es.json" as a payload file.  Its path in the package will be "data\lang\es.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\es-419.json" as a payload file.  Its path in the package will be "data\lang\es-419.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\eu.json" as a payload file.  Its path in the package will be "data\lang\eu.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\fa.json" as a payload file.  Its path in the package will be "data\lang\fa.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\fi.json" as a payload file.  Its path in the package will be "data\lang\fi.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\fil.json" as a payload file.  Its path in the package will be "data\lang\fil.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\fr.json" as a payload file.  Its path in the package will be "data\lang\fr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\gl.json" as a payload file.  Its path in the package will be "data\lang\gl.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\he.json" as a payload file.  Its path in the package will be "data\lang\he.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\hi.json" as a payload file.  Its path in the package will be "data\lang\hi.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\hr.json" as a payload file.  Its path in the package will be "data\lang\hr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\hu.json" as a payload file.  Its path in the package will be "data\lang\hu.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\it.json" as a payload file.  Its path in the package will be "data\lang\it.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\id.json" as a payload file.  Its path in the package will be "data\lang\id.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\ja.json" as a payload file.  Its path in the package will be "data\lang\ja.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\jv.json" as a payload file.  Its path in the package will be "data\lang\jv.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\ka.json" as a payload file.  Its path in the package will be "data\lang\ka.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\km.json" as a payload file.  Its path in the package will be "data\lang\km.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\kk.json" as a payload file.  Its path in the package will be "data\lang\kk.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\kn.json" as a payload file.  Its path in the package will be "data\lang\kn.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\ko.json" as a payload file.  Its path in the package will be "data\lang\ko.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\lt.json" as a payload file.  Its path in the package will be "data\lang\lt.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\lv.json" as a payload file.  Its path in the package will be "data\lang\lv.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\ml.json" as a payload file.  Its path in the package will be "data\lang\ml.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\mr.json" as a payload file.  Its path in the package will be "data\lang\mr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\ms.json" as a payload file.  Its path in the package will be "data\lang\ms.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\my.json" as a payload file.  Its path in the package will be "data\lang\my.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\nb.json" as a payload file.  Its path in the package will be "data\lang\nb.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\ne.json" as a payload file.  Its path in the package will be "data\lang\ne.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\nl.json" as a payload file.  Its path in the package will be "data\lang\nl.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\nn.json" as a payload file.  Its path in the package will be "data\lang\nn.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\pt.json" as a payload file.  Its path in the package will be "data\lang\pt.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\pl.json" as a payload file.  Its path in the package will be "data\lang\pl.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\pt-BR.json" as a payload file.  Its path in the package will be "data\lang\pt-BR.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\ro.json" as a payload file.  Its path in the package will be "data\lang\ro.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\ru.json" as a payload file.  Its path in the package will be "data\lang\ru.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\sa.json" as a payload file.  Its path in the package will be "data\lang\sa.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\sah.json" as a payload file.  Its path in the package will be "data\lang\sah.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\sc.json" as a payload file.  Its path in the package will be "data\lang\sc.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\sdh.json" as a payload file.  Its path in the package will be "data\lang\sdh.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\sk.json" as a payload file.  Its path in the package will be "data\lang\sk.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\sq.json" as a payload file.  Its path in the package will be "data\lang\sq.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\sr.json" as a payload file.  Its path in the package will be "data\lang\sr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\sv.json" as a payload file.  Its path in the package will be "data\lang\sv.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\ta.json" as a payload file.  Its path in the package will be "data\lang\ta.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\te.json" as a payload file.  Its path in the package will be "data\lang\te.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\th.json" as a payload file.  Its path in the package will be "data\lang\th.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\tr.json" as a payload file.  Its path in the package will be "data\lang\tr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\uz.json" as a payload file.  Its path in the package will be "data\lang\uz.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\uk.json" as a payload file.  Its path in the package will be "data\lang\uk.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\zh-CN.json" as a payload file.  Its path in the package will be "data\lang\zh-CN.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\langs.json" as a payload file.  Its path in the package will be "data\langs.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\lang\zh-TW.json" as a payload file.  Its path in the package will be "data\lang\zh-TW.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\data\changelog.json" as a payload file.  Its path in the package will be "data\changelog.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\AppliedAstrology.exe" as a payload file.  Its path in the package will be "AppliedAstrology.exe".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x86\README.txt" as a payload file.  Its path in the package will be "README.txt".
+    
+    Package creation succeeded.
+    
+09:46:28 [INFO] > makeappx.exe pack /o /d D:\yh\aa007\windows\appx\layout-x64 /p ***
+    Microsoft (R) MakeAppx Tool
+    
+    Copyright (C) 2013 Microsoft.  All rights reserved.
+    
+    
+    
+    The path (/p) parameter is: "\\?\D:\yh\aa007\windows\appx\bundle\AppliedAstrology_0.0.7_x64.appx"
+    
+    The content directory (/d) parameter is: "\\?\D:\yh\aa007\windows\appx\layout-x64"
+    
+    Enumerating files from directory "\\?\D:\yh\aa007\windows\appx\layout-x64"
+    
+    Packing 94 file(s) in "\\?\D:\yh\aa007\windows\appx\layout-x64" (content directory) to "\\?\D:\yh\aa007\windows\appx\bundle\AppliedAstrology_0.0.7_x64.appx" (output file name).
+    
+    Memory limit defaulting to 8482615296 bytes.
+    
+    Using "\\?\D:\yh\aa007\windows\appx\layout-x64\AppxManifest.xml" as the manifest for the package.
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\Assets\Wide310x150Logo.png" as a payload file.  Its path in the package will be "Assets\Wide310x150Logo.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\Assets\SplashScreen.png" as a payload file.  Its path in the package will be "Assets\SplashScreen.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\Assets\Square44x44Logo.png" as a payload file.  Its path in the package will be "Assets\Square44x44Logo.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\Assets\StoreLogo.png" as a payload file.  Its path in the package will be "Assets\StoreLogo.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\Assets\Square150x150Logo.png" as a payload file.  Its path in the package will be "Assets\Square150x150Logo.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\AppliedAstrology.exe.config" as a payload file.  Its path in the package will be "AppliedAstrology.exe.config".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\app_icon.ico" as a payload file.  Its path in the package will be "app_icon.ico".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\01.json" as a payload file.  Its path in the package will be "data\lib\01.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\02.json" as a payload file.  Its path in the package will be "data\lib\02.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\03.json" as a payload file.  Its path in the package will be "data\lib\03.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\04.json" as a payload file.  Its path in the package will be "data\lib\04.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\05.json" as a payload file.  Its path in the package will be "data\lib\05.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\06.json" as a payload file.  Its path in the package will be "data\lib\06.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\07.json" as a payload file.  Its path in the package will be "data\lib\07.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\08.json" as a payload file.  Its path in the package will be "data\lib\08.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\09.json" as a payload file.  Its path in the package will be "data\lib\09.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\10.json" as a payload file.  Its path in the package will be "data\lib\10.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\11.json" as a payload file.  Its path in the package will be "data\lib\11.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\12.json" as a payload file.  Its path in the package will be "data\lib\12.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\13.json" as a payload file.  Its path in the package will be "data\lib\13.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lib\index.json" as a payload file.  Its path in the package will be "data\lib\index.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\vi.json" as a payload file.  Its path in the package will be "data\lang\vi.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\en.json" as a payload file.  Its path in the package will be "data\lang\en.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\am.json" as a payload file.  Its path in the package will be "data\lang\am.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\ar.json" as a payload file.  Its path in the package will be "data\lang\ar.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\as.json" as a payload file.  Its path in the package will be "data\lang\as.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\bg.json" as a payload file.  Its path in the package will be "data\lang\bg.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\be.json" as a payload file.  Its path in the package will be "data\lang\be.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\bn.json" as a payload file.  Its path in the package will be "data\lang\bn.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\ca.json" as a payload file.  Its path in the package will be "data\lang\ca.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\ceb.json" as a payload file.  Its path in the package will be "data\lang\ceb.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\cv.json" as a payload file.  Its path in the package will be "data\lang\cv.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\cs.json" as a payload file.  Its path in the package will be "data\lang\cs.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\da.json" as a payload file.  Its path in the package will be "data\lang\da.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\de.json" as a payload file.  Its path in the package will be "data\lang\de.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\eo.json" as a payload file.  Its path in the package will be "data\lang\eo.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\el.json" as a payload file.  Its path in the package will be "data\lang\el.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\es.json" as a payload file.  Its path in the package will be "data\lang\es.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\es-419.json" as a payload file.  Its path in the package will be "data\lang\es-419.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\eu.json" as a payload file.  Its path in the package will be "data\lang\eu.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\fa.json" as a payload file.  Its path in the package will be "data\lang\fa.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\fi.json" as a payload file.  Its path in the package will be "data\lang\fi.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\fil.json" as a payload file.  Its path in the package will be "data\lang\fil.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\fr.json" as a payload file.  Its path in the package will be "data\lang\fr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\gl.json" as a payload file.  Its path in the package will be "data\lang\gl.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\he.json" as a payload file.  Its path in the package will be "data\lang\he.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\hi.json" as a payload file.  Its path in the package will be "data\lang\hi.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\hr.json" as a payload file.  Its path in the package will be "data\lang\hr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\hu.json" as a payload file.  Its path in the package will be "data\lang\hu.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\it.json" as a payload file.  Its path in the package will be "data\lang\it.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\id.json" as a payload file.  Its path in the package will be "data\lang\id.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\ja.json" as a payload file.  Its path in the package will be "data\lang\ja.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\jv.json" as a payload file.  Its path in the package will be "data\lang\jv.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\ka.json" as a payload file.  Its path in the package will be "data\lang\ka.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\km.json" as a payload file.  Its path in the package will be "data\lang\km.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\kk.json" as a payload file.  Its path in the package will be "data\lang\kk.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\kn.json" as a payload file.  Its path in the package will be "data\lang\kn.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\ko.json" as a payload file.  Its path in the package will be "data\lang\ko.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\lt.json" as a payload file.  Its path in the package will be "data\lang\lt.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\lv.json" as a payload file.  Its path in the package will be "data\lang\lv.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\ml.json" as a payload file.  Its path in the package will be "data\lang\ml.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\mr.json" as a payload file.  Its path in the package will be "data\lang\mr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\ms.json" as a payload file.  Its path in the package will be "data\lang\ms.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\my.json" as a payload file.  Its path in the package will be "data\lang\my.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\nb.json" as a payload file.  Its path in the package will be "data\lang\nb.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\ne.json" as a payload file.  Its path in the package will be "data\lang\ne.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\nl.json" as a payload file.  Its path in the package will be "data\lang\nl.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\nn.json" as a payload file.  Its path in the package will be "data\lang\nn.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\pt.json" as a payload file.  Its path in the package will be "data\lang\pt.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\pl.json" as a payload file.  Its path in the package will be "data\lang\pl.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\pt-BR.json" as a payload file.  Its path in the package will be "data\lang\pt-BR.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\ro.json" as a payload file.  Its path in the package will be "data\lang\ro.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\ru.json" as a payload file.  Its path in the package will be "data\lang\ru.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\sa.json" as a payload file.  Its path in the package will be "data\lang\sa.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\sah.json" as a payload file.  Its path in the package will be "data\lang\sah.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\sc.json" as a payload file.  Its path in the package will be "data\lang\sc.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\sdh.json" as a payload file.  Its path in the package will be "data\lang\sdh.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\sk.json" as a payload file.  Its path in the package will be "data\lang\sk.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\sq.json" as a payload file.  Its path in the package will be "data\lang\sq.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\sr.json" as a payload file.  Its path in the package will be "data\lang\sr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\sv.json" as a payload file.  Its path in the package will be "data\lang\sv.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\ta.json" as a payload file.  Its path in the package will be "data\lang\ta.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\te.json" as a payload file.  Its path in the package will be "data\lang\te.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\th.json" as a payload file.  Its path in the package will be "data\lang\th.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\tr.json" as a payload file.  Its path in the package will be "data\lang\tr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\uz.json" as a payload file.  Its path in the package will be "data\lang\uz.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\uk.json" as a payload file.  Its path in the package will be "data\lang\uk.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\zh-CN.json" as a payload file.  Its path in the package will be "data\lang\zh-CN.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\langs.json" as a payload file.  Its path in the package will be "data\langs.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\lang\zh-TW.json" as a payload file.  Its path in the package will be "data\lang\zh-TW.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\data\changelog.json" as a payload file.  Its path in the package will be "data\changelog.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\AppliedAstrology.exe" as a payload file.  Its path in the package will be "AppliedAstrology.exe".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-x64\README.txt" as a payload file.  Its path in the package will be "README.txt".
+    
+    Package creation succeeded.
+    
+09:46:30 [INFO] > makeappx.exe pack /o /d D:\yh\aa007\windows\appx\layout-arm64 /p ***
+    Microsoft (R) MakeAppx Tool
+    
+    Copyright (C) 2013 Microsoft.  All rights reserved.
+    
+    
+    
+    The path (/p) parameter is: "\\?\D:\yh\aa007\windows\appx\bundle\AppliedAstrology_0.0.7_arm64.appx"
+    
+    The content directory (/d) parameter is: "\\?\D:\yh\aa007\windows\appx\layout-arm64"
+    
+    Enumerating files from directory "\\?\D:\yh\aa007\windows\appx\layout-arm64"
+    
+    Packing 94 file(s) in "\\?\D:\yh\aa007\windows\appx\layout-arm64" (content directory) to "\\?\D:\yh\aa007\windows\appx\bundle\AppliedAstrology_0.0.7_arm64.appx" (output file name).
+    
+    Memory limit defaulting to 8482615296 bytes.
+    
+    Using "\\?\D:\yh\aa007\windows\appx\layout-arm64\AppxManifest.xml" as the manifest for the package.
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\Assets\Wide310x150Logo.png" as a payload file.  Its path in the package will be "Assets\Wide310x150Logo.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\Assets\SplashScreen.png" as a payload file.  Its path in the package will be "Assets\SplashScreen.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\Assets\Square44x44Logo.png" as a payload file.  Its path in the package will be "Assets\Square44x44Logo.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\Assets\StoreLogo.png" as a payload file.  Its path in the package will be "Assets\StoreLogo.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\Assets\Square150x150Logo.png" as a payload file.  Its path in the package will be "Assets\Square150x150Logo.png".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\AppliedAstrology.exe.config" as a payload file.  Its path in the package will be "AppliedAstrology.exe.config".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\app_icon.ico" as a payload file.  Its path in the package will be "app_icon.ico".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\01.json" as a payload file.  Its path in the package will be "data\lib\01.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\02.json" as a payload file.  Its path in the package will be "data\lib\02.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\03.json" as a payload file.  Its path in the package will be "data\lib\03.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\04.json" as a payload file.  Its path in the package will be "data\lib\04.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\05.json" as a payload file.  Its path in the package will be "data\lib\05.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\06.json" as a payload file.  Its path in the package will be "data\lib\06.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\07.json" as a payload file.  Its path in the package will be "data\lib\07.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\08.json" as a payload file.  Its path in the package will be "data\lib\08.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\09.json" as a payload file.  Its path in the package will be "data\lib\09.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\10.json" as a payload file.  Its path in the package will be "data\lib\10.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\11.json" as a payload file.  Its path in the package will be "data\lib\11.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\12.json" as a payload file.  Its path in the package will be "data\lib\12.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\13.json" as a payload file.  Its path in the package will be "data\lib\13.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lib\index.json" as a payload file.  Its path in the package will be "data\lib\index.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\vi.json" as a payload file.  Its path in the package will be "data\lang\vi.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\en.json" as a payload file.  Its path in the package will be "data\lang\en.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\am.json" as a payload file.  Its path in the package will be "data\lang\am.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\ar.json" as a payload file.  Its path in the package will be "data\lang\ar.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\as.json" as a payload file.  Its path in the package will be "data\lang\as.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\bg.json" as a payload file.  Its path in the package will be "data\lang\bg.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\be.json" as a payload file.  Its path in the package will be "data\lang\be.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\bn.json" as a payload file.  Its path in the package will be "data\lang\bn.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\ca.json" as a payload file.  Its path in the package will be "data\lang\ca.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\ceb.json" as a payload file.  Its path in the package will be "data\lang\ceb.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\cv.json" as a payload file.  Its path in the package will be "data\lang\cv.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\cs.json" as a payload file.  Its path in the package will be "data\lang\cs.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\da.json" as a payload file.  Its path in the package will be "data\lang\da.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\de.json" as a payload file.  Its path in the package will be "data\lang\de.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\eo.json" as a payload file.  Its path in the package will be "data\lang\eo.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\el.json" as a payload file.  Its path in the package will be "data\lang\el.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\es.json" as a payload file.  Its path in the package will be "data\lang\es.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\es-419.json" as a payload file.  Its path in the package will be "data\lang\es-419.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\eu.json" as a payload file.  Its path in the package will be "data\lang\eu.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\fa.json" as a payload file.  Its path in the package will be "data\lang\fa.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\fi.json" as a payload file.  Its path in the package will be "data\lang\fi.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\fil.json" as a payload file.  Its path in the package will be "data\lang\fil.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\fr.json" as a payload file.  Its path in the package will be "data\lang\fr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\gl.json" as a payload file.  Its path in the package will be "data\lang\gl.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\he.json" as a payload file.  Its path in the package will be "data\lang\he.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\hi.json" as a payload file.  Its path in the package will be "data\lang\hi.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\hr.json" as a payload file.  Its path in the package will be "data\lang\hr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\hu.json" as a payload file.  Its path in the package will be "data\lang\hu.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\it.json" as a payload file.  Its path in the package will be "data\lang\it.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\id.json" as a payload file.  Its path in the package will be "data\lang\id.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\ja.json" as a payload file.  Its path in the package will be "data\lang\ja.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\jv.json" as a payload file.  Its path in the package will be "data\lang\jv.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\ka.json" as a payload file.  Its path in the package will be "data\lang\ka.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\km.json" as a payload file.  Its path in the package will be "data\lang\km.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\kk.json" as a payload file.  Its path in the package will be "data\lang\kk.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\kn.json" as a payload file.  Its path in the package will be "data\lang\kn.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\ko.json" as a payload file.  Its path in the package will be "data\lang\ko.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\lt.json" as a payload file.  Its path in the package will be "data\lang\lt.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\lv.json" as a payload file.  Its path in the package will be "data\lang\lv.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\ml.json" as a payload file.  Its path in the package will be "data\lang\ml.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\mr.json" as a payload file.  Its path in the package will be "data\lang\mr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\ms.json" as a payload file.  Its path in the package will be "data\lang\ms.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\my.json" as a payload file.  Its path in the package will be "data\lang\my.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\nb.json" as a payload file.  Its path in the package will be "data\lang\nb.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\ne.json" as a payload file.  Its path in the package will be "data\lang\ne.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\nl.json" as a payload file.  Its path in the package will be "data\lang\nl.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\nn.json" as a payload file.  Its path in the package will be "data\lang\nn.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\pt.json" as a payload file.  Its path in the package will be "data\lang\pt.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\pl.json" as a payload file.  Its path in the package will be "data\lang\pl.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\pt-BR.json" as a payload file.  Its path in the package will be "data\lang\pt-BR.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\ro.json" as a payload file.  Its path in the package will be "data\lang\ro.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\ru.json" as a payload file.  Its path in the package will be "data\lang\ru.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\sa.json" as a payload file.  Its path in the package will be "data\lang\sa.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\sah.json" as a payload file.  Its path in the package will be "data\lang\sah.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\sc.json" as a payload file.  Its path in the package will be "data\lang\sc.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\sdh.json" as a payload file.  Its path in the package will be "data\lang\sdh.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\sk.json" as a payload file.  Its path in the package will be "data\lang\sk.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\sq.json" as a payload file.  Its path in the package will be "data\lang\sq.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\sr.json" as a payload file.  Its path in the package will be "data\lang\sr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\sv.json" as a payload file.  Its path in the package will be "data\lang\sv.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\ta.json" as a payload file.  Its path in the package will be "data\lang\ta.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\te.json" as a payload file.  Its path in the package will be "data\lang\te.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\th.json" as a payload file.  Its path in the package will be "data\lang\th.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\tr.json" as a payload file.  Its path in the package will be "data\lang\tr.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\uz.json" as a payload file.  Its path in the package will be "data\lang\uz.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\uk.json" as a payload file.  Its path in the package will be "data\lang\uk.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\zh-CN.json" as a payload file.  Its path in the package will be "data\lang\zh-CN.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\langs.json" as a payload file.  Its path in the package will be "data\langs.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\lang\zh-TW.json" as a payload file.  Its path in the package will be "data\lang\zh-TW.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\data\changelog.json" as a payload file.  Its path in the package will be "data\changelog.json".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\AppliedAstrology.exe" as a payload file.  Its path in the package will be "AppliedAstrology.exe".
+    
+    Processing "\\?\D:\yh\aa007\windows\appx\layout-arm64\README.txt" as a payload file.  Its path in the package will be "README.txt".
+    
+    Package creation succeeded.
+    
+09:46:31 [INFO] > makeappx.exe bundle /o /bv 0.0.7.0 /d D:\yh\aa007\windows\appx\bundle /p ***
+    Microsoft (R) MakeAppx Tool
+    
+    Copyright (C) 2013 Microsoft.  All rights reserved.
+    
+    
+    
+    The path (/p) parameter is: "\\?\D:\A.I Project\A.I Project - Applied Astrology (T? Vi ?ng D?ng)\Applied Astrology (T? Vi)\Applied Astrology (T? Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows.appxbundle"
+    
+    The content directory (/d) parameter is: "\\?\D:\yh\aa007\windows\appx\bundle"
+    
+    Enumerating files from directory "\\?\D:\yh\aa007\windows\appx\bundle"
+    
+    Packing 3 file(s) in "\\?\D:\yh\aa007\windows\appx\bundle" (content directory) to "\\?\D:\A.I Project\A.I Project - Applied Astrology (T? Vi ?ng D?ng)\Applied Astrology (T? Vi)\Applied Astrology (T? Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows.appxbundle" (output file name).
+    
+    Adding "\\?\D:\yh\aa007\windows\appx\bundle\AppliedAstrology_0.0.7_x86.appx" to the bundle as a payload package.  Its path in the bundle is "AppliedAstrology_0.0.7_x86.appx".
+    
+    Adding "\\?\D:\yh\aa007\windows\appx\bundle\AppliedAstrology_0.0.7_x64.appx" to the bundle as a payload package.  Its path in the bundle is "AppliedAstrology_0.0.7_x64.appx".
+    
+    Adding "\\?\D:\yh\aa007\windows\appx\bundle\AppliedAstrology_0.0.7_arm64.appx" to the bundle as a payload package.  Its path in the bundle is "AppliedAstrology_0.0.7_arm64.appx".
+    
+    Bundle creation succeeded.
+    
+09:46:32 [INFO] > signtool.exe sign /fd SHA256 /f D:\yh\aa002_keys\AppliedAstrology-codesign.pfx /p *** D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows.appxbundle
+    Done Adding Additional Store
+    Successfully signed: D:\A.I Project\A.I Project - Applied Astrology (T Vi ng Dng)\Applied Astrology (T Vi)\Applied Astrology (T Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows.appxbundle
+    
+09:46:37 [OK] 10_windows_appxbundle: OK 
+09:46:37 [STEP] 11_windows_msi: RUN 
+09:46:37 [INFO] > candle.exe -nologo -arch x86 -out D:\yh\aa007\windows\aa_x86.wixobj D:\yh\aa007\windows\aa_x86.wxs
+    aa_x86.wxs
+09:46:37 [INFO] > light.exe -nologo -sval -spdb -out D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-x86.msi D:\yh\aa007\windows\aa_x86.wixobj
+09:46:48 [INFO] > signtool.exe sign /fd SHA256 /f D:\yh\aa002_keys\AppliedAstrology-codesign.pfx /p *** D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-x86.msi
+    Done Adding Additional Store
+    Successfully signed: D:\A.I Project\A.I Project - Applied Astrology (T Vi ng Dng)\Applied Astrology (T Vi)\Applied Astrology (T Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-x86.msi
+    
+09:46:48 [INFO] > candle.exe -nologo -arch x64 -out D:\yh\aa007\windows\aa_x64.wixobj D:\yh\aa007\windows\aa_x64.wxs
+    aa_x64.wxs
+09:46:49 [INFO] > light.exe -nologo -sval -spdb -out D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-x64.msi D:\yh\aa007\windows\aa_x64.wixobj
+09:46:57 [INFO] > signtool.exe sign /fd SHA256 /f D:\yh\aa002_keys\AppliedAstrology-codesign.pfx /p *** D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-x64.msi
+    Done Adding Additional Store
+    Successfully signed: D:\A.I Project\A.I Project - Applied Astrology (T Vi ng Dng)\Applied Astrology (T Vi)\Applied Astrology (T Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-x64.msi
+    
+09:46:57 [INFO] > candle.exe -nologo -arch arm64 -out D:\yh\aa007\windows\aa_arm64.wixobj D:\yh\aa007\windows\aa_arm64.wxs
+    aa_arm64.wxs
+09:46:58 [INFO] > light.exe -nologo -sval -spdb -out D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-arm64.msi D:\yh\aa007\windows\aa_arm64.wixobj
+09:47:07 [INFO] > signtool.exe sign /fd SHA256 /f D:\yh\aa002_keys\AppliedAstrology-codesign.pfx /p *** D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-arm64.msi
+    Done Adding Additional Store
+    Successfully signed: D:\A.I Project\A.I Project - Applied Astrology (T Vi ng Dng)\Applied Astrology (T Vi)\Applied Astrology (T Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-arm64.msi
+    
+09:47:07 [INFO] > signtool.exe sign /fd SHA256 /f D:\yh\aa002_keys\AppliedAstrology-codesign.pfx /p *** D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-Setup.exe
+    Done Adding Additional Store
+    Successfully signed: D:\A.I Project\A.I Project - Applied Astrology (T Vi ng Dng)\Applied Astrology (T Vi)\Applied Astrology (T Vi)\output\0.0.7\Yomi-AppliedAstrology-0.0.7-windows-Setup.exe
+    
+09:47:07 [OK] 11_windows_msi: OK 
+09:47:07 [STEP] 11b_windows_appx_installer: RUN 
+09:47:07 [OK] 11b_windows_appx_installer: OK 
+09:47:07 [STEP] 12_checksums: RUN 
+09:47:08 [INFO]   aa56200b53023c8a7c0431ec129fa6858d6a7631b88bccbd916928a974164673 *Yomi-AppliedAstrology-0.0.7-arm64-v8a.apk
+09:47:08 [INFO]   93f5b4435ba8eea9087e7692ce3a27b9071bed2bdd3701a54dda3e9afb7fdab7 *Yomi-AppliedAstrology-0.0.7-armeabi-v7a.apk
+09:47:08 [INFO]   2d208698cad1bf9672284d91571c0f74d5dafd93ad7fecef3b0d86f75a52fe73 *Yomi-AppliedAstrology-0.0.7-signing-certificate.cer
+09:47:08 [INFO]   47bd48a56ee42bcce298a17b32e3b298464e96b7932a604b8b75386f17c33565 *Yomi-AppliedAstrology-0.0.7-windows.appxbundle
+09:47:08 [INFO]   fa5766e204c963515546f1ec93c847b162511f7cdf188245501420c73c264a26 *Yomi-AppliedAstrology-0.0.7-windows-appx-install.bat
+09:47:08 [INFO]   c61cb6abd8b5ae9d5e105ab4f6eb8f810d5b1582419e4cf8058be97665dbd480 *Yomi-AppliedAstrology-0.0.7-windows-arm64.msi
+09:47:08 [INFO]   8239ee619817701ca57f2332ce86f4a96d9fd3efcb21fb5e39450fb81663e72b *Yomi-AppliedAstrology-0.0.7-windows-portable.zip
+09:47:08 [INFO]   776304c0f403c72b23299a9f23fbc0d0e80ae875b409b36d25e7d9e969e9b1ff *Yomi-AppliedAstrology-0.0.7-windows-Setup.exe
+09:47:08 [INFO]   60a3914c60097bf13fc3d37eae613628c842499d309a30abe1a1d925553598a3 *Yomi-AppliedAstrology-0.0.7-windows-x64.msi
+09:47:08 [INFO]   e00621cb71c3a131eecbef88eab93308273394b1748874b8d5f68e2acee0a9dd *Yomi-AppliedAstrology-0.0.7-windows-x86.msi
+09:47:08 [INFO]   90109c2d739d6f85b79a36b7816895b2aa6f32e69ad4c03f1933b775b6be631b *Yomi-AppliedAstrology-0.0.7-x86_64.apk
+09:47:08 [OK] 12_checksums: OK 
+09:47:08 [OK] === ALL DONE ===

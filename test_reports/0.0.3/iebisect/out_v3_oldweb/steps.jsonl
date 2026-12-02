@@ -1,0 +1,5 @@
+{"step":"01_chart_build","data":{"step":"01_chart_build","ok":true,"detail":"palaces=12 lunar=20/7/1995 cuc=Thổ Ngũ Cục"}}
+{"step":"02_palace_detail","data":{"step":"02_palace_detail","ok":true,"detail":"related=4"}}
+{"step":"03_lunar_input","data":{"step":"03_lunar_input","ok":true,"detail":"solar=22/3/2023"}}
+{"step":"04_qr","data":{"step":"04_qr","ok":true,"detail":"size=29"}}
+{"step":"05_png","data":{"step":"05_png","ok":true,"detail":"bytes=211738"}}

@@ -1,0 +1,1510 @@
+﻿11:33:14 [INFO] === Yomi-Applied Astrology 0.0.7 build started. Repo: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi) ===
+11:33:14 [STEP] 00_probe_tools: RUN 
+11:33:26 [INFO]   adb         = D:\yh\tools\android-sdk\platform-tools\adb.exe
+11:33:26 [INFO]   androidJar  = D:\yh\tools\android-sdk\platforms\android-35\android.jar
+11:33:26 [INFO]   avdmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\avdmanager.bat
+11:33:26 [INFO]   bt          = D:\yh\tools\android-sdk\build-tools\36.0.0
+11:33:26 [INFO]   clang       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe
+11:33:26 [INFO]   csc         = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+11:33:26 [INFO]   csc4        = C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+11:33:26 [INFO]   emulator    = C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe
+11:33:26 [INFO]   ffmpeg      = D:\yh\tools\ffmpeg-9.0.2-essentials_build\bin\ffmpeg.exe
+11:33:26 [INFO]   git         = C:\Program Files\Git\cmd\git.exe
+11:33:26 [INFO]   java        = D:\yh\tools\jdk\bin\java.exe
+11:33:26 [INFO]   jdk         = D:\yh\tools\jdk
+11:33:26 [INFO]   makeappx    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makeappx.exe
+11:33:26 [INFO]   ndk         = D:\yh\tools\android-sdk\ndk\28.2.13676358
+11:33:26 [INFO]   netref      = C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+11:33:26 [INFO]   node        = C:\Program Files\nodejs\node.exe
+11:33:26 [INFO]   nuget       = D:\yh\tools\nuget\nuget.exe
+11:33:26 [INFO]   roslyn      = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+11:33:26 [INFO]   sdk         = D:\yh\tools\android-sdk
+11:33:26 [INFO]   sdkEmu      = C:\Users\<user>\AppData\Local\Android\Sdk
+11:33:26 [INFO]   sdkmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\sdkmanager.bat
+11:33:26 [INFO]   signtool    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+11:33:26 [INFO]   strip       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\llvm-strip.exe
+11:33:26 [OK] 00_probe_tools: OK 
+11:33:26 [STEP] 01_stage_and_unit_tests: RUN 
+11:33:28 [INFO] > node.exe D:\yh\aa007\stage\tools\build_native_data.js
+    library: 13 chapters, 611 articles; langs: 68 (273 keys, 0 filled from en/vi); changelog: 7
+11:33:29 [INFO]   library: 13 chapters, 611 articles; langs: 68 (273 keys, 0 filled from en/vi); changelog: 7
+11:33:29 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\engine_test.js
+    Templates tested: 120 checks pass: 3893 fail: 72
+     FAIL Quß╗æc ß║ñn 4 Gi├íp T├¡ Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nam: exp Tß╗ï got Th├¼n ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn
+     FAIL Thi├¬n Viß╗çt 2 Mß║¡u Th├¼n Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Lß╗▒c S─⌐ 2 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL K├¼nh D╞░╞íng 4 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Qu├╜ Tß╗ï Nam: exp Dß║ºn got Sß╗¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Thanh Long 2 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nam: exp Dß║¡u got Tuß║Ñt
+     FAIL T╞░ß╗¢ng Qu├ón 4 Canh Ngß╗ì Nam: exp  got T├¡ ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp  got T├¡
+     FAIL Tß║Ñu Th╞░ 3 Canh Ngß╗ì Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL L╞░u H├á 2 Canh Ngß╗ì Nam: exp Th├¼n got M├úo ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL ─É├áo Hoa 1 Canh Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Long Tr├¼ 3 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Kiß║┐p S├ít 4 Canh Ngß╗ì Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Phi Li├¬m 4 Canh Ngß╗ì Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp M├úo got Dß║ºn ; Canh Ngß╗ì Nß╗»: exp M├úo got Dß║ºn
+     FAIL Tiß╗âu Hao 1 Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éiß║┐u Kh├ích 7 Canh Dß║ºn Nam: exp  got T├¡ ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u ; ─Éinh M├úo Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quß║ú T├║ 12 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u
+     FAIL Hß╗ông Loan 2 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├ón got Dß║¡u
+     FAIL Ph├í To├íi 6 Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Mß║¡u Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u ; Canh Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quan Phß╗º 1 Qu├╜ Tß╗ï Nam: exp Dß║ºn,Dß║¡u got Sß╗¡u
+     FAIL Phß╗Ñc Binh 2 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Hß╗ë Thß║ºn 2 Canh Ngß╗ì Nß╗»: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Hoa C├íi 1 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Thi├¬n Khß╗æc 1 Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éß║íi Hao 1 Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Th├íi Tuß║┐ 1 Canh Dß║ºn Nß╗»: exp M├úo got Dß║ºn
+    Ex Gi├íp T├¡ T3 giß╗¥ M├úo: Mß╗çnh Sß╗¡u Th├ón M├╣i Hß╗Åa Tß╗ï Linh M├╣i
+    Ex2 d╞░╞íng nß╗»: Hß╗Åa Hß╗úi Linh Sß╗¡u
+    Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n)
+    Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+11:33:30 [INFO]   Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n) Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+11:33:30 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\calendar_test.js
+    calendar_test: 18/18 passed
+11:33:30 [INFO]   calendar_test: 18/18 passed
+11:33:30 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\i18n_test.js
+    languages complete: 68/68
+11:33:30 [INFO]   languages complete: 68/68
+11:33:30 [OK] 01_stage_and_unit_tests: OK 
+11:33:30 [STEP] 01b_native_crosscheck: RUN 
+11:33:31 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa007\crosscheck\cls D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa007\stage\tools\tests\native\Dump.java
+11:33:34 [INFO] > java.exe -cp D:\yh\aa007\crosscheck\cls Dump D:\yh\aa007\crosscheck\j_charts.json D:\yh\aa007\crosscheck\j_cal.json D:\yh\aa007\crosscheck\j_l2s.json
+11:33:35 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\native\js_dump.js D:\yh\aa007\crosscheck\j_charts.json D:\yh\aa007\crosscheck\j_cal.json D:\yh\aa007\crosscheck\j_l2s.json
+    charts: 3000 compared, 3000 identical, 0 different
+    calendar days: 4000 compared, 4000 identical
+    lunar2solar: 1608 compared, 1608 identical
+11:33:37 [OK]   JS vs Java: charts: 3000 compared, 3000 identical, 0 different
+11:33:37 [OK]   JS vs Java: calendar days: 4000 compared, 4000 identical
+11:33:37 [OK]   JS vs Java: lunar2solar: 1608 compared, 1608 identical
+11:33:37 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa007\crosscheck\DumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa007\stage\src\windows\Core.cs D:\yh\aa007\stage\src\windows\Core2.cs D:\yh\aa007\stage\src\windows\Qr.cs D:\yh\aa007\stage\tools\tests\native\DumpCs.cs
+11:33:43 [INFO] > DumpCs.exe D:\yh\aa007\crosscheck\c_charts.json D:\yh\aa007\crosscheck\c_cal.json D:\yh\aa007\crosscheck\c_l2s.json D:\yh\aa007\crosscheck\c_qr.txt
+11:33:44 [OK]   C# vs Java (byte-identical): charts=identical, cal=identical, l2s=identical
+11:33:44 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa007\crosscheck\cls D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa007\stage\tools\tests\native\GlassDumpJ.java
+11:33:46 [INFO] > java.exe -cp D:\yh\aa007\crosscheck\cls GlassDumpJ D:\yh\aa007\crosscheck\g_j.bin
+11:33:47 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa007\crosscheck\GlassDumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa007\stage\src\windows\Core.cs D:\yh\aa007\stage\src\windows\Core2.cs D:\yh\aa007\stage\tools\tests\native\GlassDumpCs.cs
+11:33:53 [INFO] > GlassDumpCs.exe D:\yh\aa007\crosscheck\g_c.bin
+11:33:53 [OK]   Liquid Glass C# vs Java: identical (8828016 bytes, sha256 83543d2c1720420a)
+11:33:53 [OK] 01b_native_crosscheck: OK 
+11:33:53 [STEP] 30_git_commit_push: RUN 
+11:33:53 [INFO] > git.exe config core.quotepath false
+11:33:55 [INFO] > git.exe remote set-url origin https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-.git
+11:33:55 [INFO]   origin: https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-.git -> https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-.git
+11:33:55 [INFO] > git.exe add -A src tools assets docs output/0.0.7 test_reports/0.0.7 screenshots A.I Brain - Second Brain reports build_scripts AG_REPORT_v0.0.7.md translations README.md TECHNICAL_UPDATE_NOTES.md CHANGELOG.md build_release_0.0.7.ps1 BUILD_v0.0.7.bat BUILD_TEST_v0.0.7.bat BUILD_ONLY_v0.0.7.bat PUBLISH_v0.0.7.bat .gitignore .gitattributes LICENSE
+    warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/00_README_READ_FIRST_DOC_TRUOC.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/03_build_release_xay_dung_ban_phat_hanh.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/04_technical_lesson_bai_hoc_ky_thuat.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/05_testing_kiem_tra.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/07_performance_rules_cac_quy_tac_thuc_hien.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/08_ai_session_tips_meo_su_dung_phien_lam_viec_voi_ai.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/09_A.I._agent orchestration_dieu_phoi_tac_nhan.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/10_project_directory_structure_cau_truc_thu_muc_du_an.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/11_project_handover_process_quy_trinh_ban_giao_du_an.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'A.I Brain - Second Brain/12_session log_nhat_ky_phien_lam_viec.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'CHANGELOG.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'TECHNICAL_UPDATE_NOTES.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'assets/logo.svg', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'docs/index.html', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'docs/privacy.html', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/AndroidManifest.xml', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/Amazon_Root_CA_1.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/DigiCert_Global_Root_G2.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/DigiCert_Global_Root_G3.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/DigiCert_TLS_RSA4096_Root_G5.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/GTS_Root_R1.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/GTS_Root_R4.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/GlobalSign_Root_R46.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/ISRG_Root_X1.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/ISRG_Root_X2.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/README.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/Sectigo_Public_Server_Authentication_Root_E46.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/Sectigo_Public_Server_Authentication_Root_R46.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/USERTrust_ECC_Certification_Authority.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/certs/USERTrust_RSA_Certification_Authority.pem', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/GlassViews.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/Host.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/MainActivity.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/NativeCore.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/Screens.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/SelfTest.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/TlsCompat.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/Updates.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Glass.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Library.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/java/com/appliedastrology/tuvi/core/Lunar.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/jni/fold_table.h', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/res/values-vi/strings.xml', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/res/values/strings.xml', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/android/res/values/styles.xml', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/css/app.css', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/data/changelog.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/index.html', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/about.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/app.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/assistant.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/calendar.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/chart_view.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/i18n.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/library.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/lunar.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/platform.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/qr.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/theme.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/web/js/tuvi_engine.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/App.config', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/AppxManifest.template.xml', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/Core.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/Core2.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/Install-AppliedAstrology-appx.bat', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/Setup.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinHost.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinMain.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinScreens.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinSelfTest.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/WinUi.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'src/windows/app.manifest', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/build_i18n.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/build_native_data.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/changelog_v5.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/changelog_v6.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/am.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/ar.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/as.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/be.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/bg.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/bn.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/ca.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/ceb.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/cs.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/cv.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/da.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/de.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/el.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/eo.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/es-419.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/es.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/eu.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/fa.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/fi.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/fil.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/fr.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/gl.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/he.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/hi.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/hr.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/hu.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/id.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/it.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/ja.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/jv.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/ka.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/kk.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/km.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/kn.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/ko.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/lt.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/lv.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/ml.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/mr.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/ms.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/my.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/nb.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/ne.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/nl.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/nn.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/pl.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/pt-BR.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/pt.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/ro.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/ru.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/sa.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/sah.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/sc.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/sdh.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/sk.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/sq.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/sr.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/sv.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/ta.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/te.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/th.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/tr.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/uk.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/uz.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/zh-CN.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_src/zh-TW.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/ar.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/bg.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/bn.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/ca.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/cs.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/da.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/de.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/el.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/es-419.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/es.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/eu.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/fa.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/fi.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/fr.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/am.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/as.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/be.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/ceb.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/cv.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/eo.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/fil.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/jv.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/kn.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/ml.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/mr.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/my.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/ne.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/sa.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/sah.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/sc.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/full/sdh.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/gl.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/he.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/hi.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/hr.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/hu.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/id.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/it.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/ja.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/ka.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/kk.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/km.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/ko.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/lt.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/lv.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/ms.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/nb.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/nl.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/nn.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/pl.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/pt-BR.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/pt.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/ro.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/ru.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/sk.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/sq.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/sr.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/sv.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/ta.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/te.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/th.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/tr.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/uk.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/uz.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/zh-CN.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v3/zh-TW.txt', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/am.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ar.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/as.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/be.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/bg.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/bn.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ca.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ceb.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/cs.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/cv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/da.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/de.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/el.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/en.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/eo.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/es-419.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/es.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/eu.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/fa.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/fi.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/fil.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/fr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/gl.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/he.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/hi.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/hr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/hu.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/id.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/it.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ja.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/jv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ka.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/kk.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/km.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/kn.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ko.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/lt.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/lv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/make_i18n_v5.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ml.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/mr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ms.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/my.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/nb.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ne.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/nl.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/nn.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/pl.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/pt-BR.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/pt.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ro.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ru.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sa.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sah.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sc.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sdh.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sk.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sq.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/sv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/ta.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/te.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/th.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/tr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/uk.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/uz.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/vi.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/zh-CN.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v5/zh-TW.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/am.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/ar.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/as.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/be.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/bg.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/bn.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/ca.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/ceb.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/cs.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/cv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/da.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/de.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/el.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/en.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/eo.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/es-419.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/es.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/eu.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/fa.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/fi.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/fil.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/fr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/gl.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/he.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/hi.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/hr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/hu.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/id.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/it.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/ja.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/jv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/ka.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/kk.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/km.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/kn.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/ko.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/lt.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/lv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/make_i18n_v6.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/ml.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/mr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/ms.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/my.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/nb.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/ne.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/nl.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/nn.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/pl.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/pt-BR.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/pt.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/ro.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/ru.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/sa.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/sah.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/sc.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/sdh.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/sk.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/sq.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/sr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/sv.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/ta.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/te.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/th.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/tr.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/uk.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/uz.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/vi.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/zh-CN.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/i18n_v6/zh-TW.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/merge_i18n_v3.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/swf_extract/README.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/swf_extract/build_library.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/swf_extract/decode.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/swf_extract/dump.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/swf_extract/glyphs.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/swf_extract/s3.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/swf_extract/swfparse.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/swf_extract/t.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/swf_extract/tmpl.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/swf_extract/tmpl2.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/swf_extract/vni.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/calendar_test.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/engine_test.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/i18n_test.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/native/GlassDumpCs.cs', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/native/GlassDumpJ.java', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/tests/swf_templates.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zip_recompress.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/base64-js/LICENSE', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/base64-js/README.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/base64-js/index.d.ts', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/base64-js/index.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/base64-js/package.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/CHANGES.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/LICENSE.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/README.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/dist/index.d.ts', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/dist/index.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/dist/libzopfli-wasm.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/dist/libzopfli.js', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/zopfli_vendor/zopfli/package.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/PROGRESS.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'AG_REPORT_v0.0.7.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'build_release_0.0.7.ps1', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'build_scripts/README.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'build_scripts/archive/build_release_0.0.2.ps1', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'build_scripts/archive/build_release_0.0.3.ps1', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'build_scripts/archive/build_release_0.0.5.ps1', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'build_scripts/archive/build_release_0.0.6.ps1', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'docs/RELEASE_NOTES_0.0.7.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'output/0.0.7/Yomi-AppliedAstrology-0.0.7-windows-appx-install.bat', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'reports/README.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'reports/antigravity/AG_REPORT_v0.0.6.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'reports/work_progress/WORK_PROGRESS_v0.0.4.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'reports/work_progress/WORK_PROGRESS_v0.0.5.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'reports/work_progress/WORK_PROGRESS_v0.0.6.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'reports/work_progress/WORK_PROGRESS_v0.0.7.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.7/android/device_SM-N960N/selftest/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.7/windows/appxbundle/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.7/windows/msi_x64/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.7/windows/portable_compat_win7/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.7/windows/portable_native/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.7/windows/prev_portable_0.0.6/app.log', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.7/windows/prev_portable_0.0.6/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'test_reports/0.0.7/windows/setup_exe_installed/steps.jsonl', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/changelog_v7.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'tools/make_icons_v7.py', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/am/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/as/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/bn/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ceb/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/de/12_part1b.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/de/12_part2.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/en/12_part1.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/en/13.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/en/13_part1.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/en/13_part2.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/es/12_part1b.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/es/12_part1b_1.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/es/12_part1b_2.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/es/12_part2.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/fil/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/fr/12.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/fr/12_part1.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/fr/12_part2.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/hi/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/id/12_part1b.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ja/12_part1.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ja/12_sub1.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ja/12_sub2.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ja/12_sub3.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ja/12_sub4.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/jv/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/km/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/kn/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/12_part1a.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/12_part1b.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/parts/0.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/parts/1.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/parts/10.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/parts/2.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/parts/3.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/parts/4.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/parts/5.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/parts/6.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/parts/7.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/parts/8.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ko/parts/9.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ml/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/mr/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ms/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/my/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ne/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ru/12_part1.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/sa/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ta/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/te/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/th/temp_1b/art_11.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/th/temp_1b/art_12.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/th/temp_1b/art_13.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/th/temp_1b/art_14.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/th/temp_1b/art_15.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/th/temp_1b/art_16.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/th/temp_1b/art_17.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/th/temp_1b/art_18.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/th/temp_1b/art_19.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/th/temp_1b/art_20.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/zh-CN/12_part1a.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/zh-CN/12_part1b.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/zh-TW/12_part1a.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/zh-TW/12_part1b.json', LF will be replaced by CRLF the next time Git touches it
+11:37:09 [INFO] > git.exe add -u .
+11:37:12 [INFO] > git.exe commit -m release: Yomi-Applied Astrology v0.0.7 - renamed Yomi- (68 languages), Yomi logo + icons, repository moved to YomiHub-Project, Network & VPN card removed, Windows narrow-window layout fix, Setup.exe display name + old shortcut cleanup, 56-step selftest, README (Standard template), files reorganized (build_scripts, reports); Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/Setup.exe/portable
+    [main b7c566f] release: Yomi-Applied Astrology v0.0.7 - renamed Yomi- (68 languages), Yomi logo + icons, repository moved to YomiHub-Project, Network & VPN card removed, Windows narrow-window layout fix, Setup.exe display name + old shortcut cleanup, 56-step selftest, README (Standard template), files reorganized (build_scripts, reports); Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/Setup.exe/portable
+     930 files changed, 10339 insertions(+), 531 deletions(-)
+     create mode 100644 AG_REPORT_v0.0.7.md
+     create mode 100644 BUILD_ONLY_v0.0.7.bat
+     create mode 100644 BUILD_TEST_v0.0.7.bat
+     create mode 100644 BUILD_v0.0.7.bat
+     create mode 100644 PUBLISH_v0.0.7.bat
+     create mode 100644 assets/yomi_logo_source.png
+     create mode 100644 build_release_0.0.7.ps1
+     create mode 100644 build_scripts/README.md
+     create mode 100644 build_scripts/RETEST_WINDOWS_v0.0.7.bat
+     rename BUILD_ONLY_v0.0.4.bat => build_scripts/archive/BUILD_ONLY_v0.0.4.bat (100%)
+     rename BUILD_ONLY_v0.0.5.bat => build_scripts/archive/BUILD_ONLY_v0.0.5.bat (100%)
+     rename BUILD_ONLY_v0.0.6.bat => build_scripts/archive/BUILD_ONLY_v0.0.6.bat (100%)
+     create mode 100644 build_scripts/archive/BUILD_TEST_v0.0.2.bat
+     rename BUILD_TEST_v0.0.3.bat => build_scripts/archive/BUILD_TEST_v0.0.3.bat (100%)
+     rename BUILD_TEST_v0.0.4.bat => build_scripts/archive/BUILD_TEST_v0.0.4.bat (100%)
+     rename BUILD_TEST_v0.0.5.bat => build_scripts/archive/BUILD_TEST_v0.0.5.bat (100%)
+     rename BUILD_TEST_v0.0.6.bat => build_scripts/archive/BUILD_TEST_v0.0.6.bat (100%)
+     rename BUILD_v0.0.2.bat => build_scripts/archive/BUILD_v0.0.2.bat (100%)
+     rename BUILD_v0.0.3.bat => build_scripts/archive/BUILD_v0.0.3.bat (100%)
+     rename BUILD_v0.0.4.bat => build_scripts/archive/BUILD_v0.0.4.bat (100%)
+     rename BUILD_v0.0.5.bat => build_scripts/archive/BUILD_v0.0.5.bat (100%)
+     rename BUILD_v0.0.6.bat => build_scripts/archive/BUILD_v0.0.6.bat (100%)
+     create mode 100644 build_scripts/archive/PUBLISH_v0.0.2.bat
+     rename PUBLISH_v0.0.3.bat => build_scripts/archive/PUBLISH_v0.0.3.bat (100%)
+     rename PUBLISH_v0.0.4.bat => build_scripts/archive/PUBLISH_v0.0.4.bat (100%)
+     rename PUBLISH_v0.0.5.bat => build_scripts/archive/PUBLISH_v0.0.5.bat (100%)
+     rename PUBLISH_v0.0.6.bat => build_scripts/archive/PUBLISH_v0.0.6.bat (100%)
+     rename build_release_0.0.2.ps1 => build_scripts/archive/build_release_0.0.2.ps1 (100%)
+     rename build_release_0.0.3.ps1 => build_scripts/archive/build_release_0.0.3.ps1 (100%)
+     rename build_release_0.0.4.ps1 => build_scripts/archive/build_release_0.0.4.ps1 (100%)
+     rename build_release_0.0.5.ps1 => build_scripts/archive/build_release_0.0.5.ps1 (100%)
+     rename build_release_0.0.6.ps1 => build_scripts/archive/build_release_0.0.6.ps1 (100%)
+     create mode 100644 docs/RELEASE_NOTES_0.0.7.md
+     create mode 100644 output/0.0.7/SHA256SUMS-0.0.7.txt
+     create mode 100644 output/0.0.7/Yomi-AppliedAstrology-0.0.7-arm64-v8a.apk
+     create mode 100644 output/0.0.7/Yomi-AppliedAstrology-0.0.7-armeabi-v7a.apk
+     create mode 100644 output/0.0.7/Yomi-AppliedAstrology-0.0.7-signing-certificate.cer
+     create mode 100644 output/0.0.7/Yomi-AppliedAstrology-0.0.7-windows-Setup.exe
+     create mode 100644 output/0.0.7/Yomi-AppliedAstrology-0.0.7-windows-appx-install.bat
+     create mode 100644 output/0.0.7/Yomi-AppliedAstrology-0.0.7-windows-arm64.msi
+     create mode 100644 output/0.0.7/Yomi-AppliedAstrology-0.0.7-windows-portable.zip
+     create mode 100644 output/0.0.7/Yomi-AppliedAstrology-0.0.7-windows-x64.msi
+     create mode 100644 output/0.0.7/Yomi-AppliedAstrology-0.0.7-windows-x86.msi
+     create mode 100644 output/0.0.7/Yomi-AppliedAstrology-0.0.7-windows.appxbundle
+     create mode 100644 output/0.0.7/Yomi-AppliedAstrology-0.0.7-x86_64.apk
+     create mode 100644 reports/README.md
+     rename AG_REPORT_v0.0.6.md => reports/antigravity/AG_REPORT_v0.0.6.md (92%)
+     rename WORK_PROGRESS_v0.0.4.md => reports/work_progress/WORK_PROGRESS_v0.0.4.md (97%)
+     rename WORK_PROGRESS_v0.0.5.md => reports/work_progress/WORK_PROGRESS_v0.0.5.md (100%)
+     rename WORK_PROGRESS_v0.0.6.md => reports/work_progress/WORK_PROGRESS_v0.0.6.md (100%)
+     create mode 100644 reports/work_progress/WORK_PROGRESS_v0.0.7.md
+     create mode 100644 test_reports/0.0.7/TEST_REPORT.md
+     create mode 100644 test_reports/0.0.7/all_results.json
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/gfx_0.0.6.txt
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/gfx_0.0.7.txt
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_01.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_02.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_03.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_04.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_05.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_06.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_07.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_08.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_09.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_10.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_11.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_12.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_13.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_14.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_15.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_16.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_17.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_18.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_19.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_20.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_21.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_22.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_23.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_24.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_25.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_26.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_27.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_28.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_29.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_30.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/live_31.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/logcat.txt
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/perf_compare.json
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/perf_settings_scroll.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/rotate_landscape.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/01_chart_build.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/02_palace_detail.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/03_lunar_input.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/04_qr.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/04_qr_modal.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/05_png.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/05_png_modal.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/06_save_profile.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/07_library_home.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/08_library_chapter.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/09_reader.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/10_search.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/13_assistant_question.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/14_assistant_year.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/15_settings_theme.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/21_backup_export.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/22_backup_import.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/23_no_network_tools.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/24_calendar_view.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/28_paper_background.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/29_about_view.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/30_update_check.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/31_update_download.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/32_app_logs.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/33_error_report.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/34_safe_area.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/38_glass_frost.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/39_glass_off.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/42_glass_reset.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/47_perf_modal.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/49_perf_settings.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/50_glass_stability.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/51_perf_memory.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/53_results_paging.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/54_library_warm.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/55_safe_area.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/56_branding.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/99_done.png
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/results.json
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/selftest/steps.jsonl
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/upgrade_test.txt
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/webview_check.txt
+     create mode 100644 test_reports/0.0.7/android/device_SM-N960N/window_insets.txt
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/gfx_0.0.6.txt
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/gfx_0.0.7.txt
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_01.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_02.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_03.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_04.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_05.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_06.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_07.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_08.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_09.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_10.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_11.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_12.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_13.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_14.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_15.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_16.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_17.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_18.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_19.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_20.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_21.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_22.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_23.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_24.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_25.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_26.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/live_27.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/logcat.txt
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/perf_compare.json
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/perf_settings_scroll.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/rotate_landscape.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/01_chart_build.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/02_palace_detail.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/03_lunar_input.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/04_qr.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/04_qr_modal.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/05_png.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/05_png_modal.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/06_save_profile.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/07_library_home.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/08_library_chapter.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/09_reader.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/10_search.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/13_assistant_question.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/14_assistant_year.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/15_settings_theme.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/21_backup_export.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/22_backup_import.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/23_no_network_tools.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/24_calendar_view.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/28_paper_background.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/29_about_view.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/30_update_check.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/31_update_download.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/32_app_logs.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/33_error_report.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/34_safe_area.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/38_glass_frost.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/39_glass_off.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/42_glass_reset.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/47_perf_modal.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/49_perf_settings.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/50_glass_stability.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/51_perf_memory.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/53_results_paging.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/54_library_warm.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/55_safe_area.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/56_branding.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/99_done.png
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/results.json
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/selftest/steps.jsonl
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/upgrade_test.txt
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/webview_check.txt
+     create mode 100644 test_reports/0.0.7/android/emulator_Medium_Phone_API_37.0/window_insets.txt
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/gfx_0.0.6.txt
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/gfx_0.0.7.txt
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_01.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_02.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_03.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_04.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_05.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_06.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_07.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_08.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_09.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_10.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_11.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_12.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_13.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_14.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_15.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_16.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_17.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_18.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_19.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_20.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_21.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_22.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_23.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_24.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_25.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_26.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/live_27.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/logcat.txt
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/perf_compare.json
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/perf_settings_scroll.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/rotate_landscape.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/01_chart_build.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/02_palace_detail.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/03_lunar_input.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/04_qr.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/04_qr_modal.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/05_png.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/05_png_modal.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/06_save_profile.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/07_library_home.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/08_library_chapter.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/09_reader.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/10_search.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/13_assistant_question.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/14_assistant_year.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/15_settings_theme.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/21_backup_export.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/22_backup_import.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/23_no_network_tools.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/24_calendar_view.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/28_paper_background.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/29_about_view.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/30_update_check.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/31_update_download.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/32_app_logs.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/33_error_report.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/34_safe_area.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/38_glass_frost.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/39_glass_off.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/42_glass_reset.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/47_perf_modal.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/49_perf_settings.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/50_glass_stability.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/51_perf_memory.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/53_results_paging.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/54_library_warm.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/55_safe_area.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/56_branding.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/99_done.png
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/results.json
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/selftest/steps.jsonl
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/upgrade_test.txt
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/webview_check.txt
+     create mode 100644 test_reports/0.0.7/android/emulator_OOS_Android6_API23/window_insets.txt
+     create mode 100644 test_reports/0.0.7/native_crosscheck.txt
+     create mode 100644 test_reports/0.0.7/perf_compare_android.json
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/01_chart_build.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/02_palace_detail.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/03_lunar_input.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/04_qr.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/04_qr_modal.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/05_png.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/05_png_modal.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/06_save_profile.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/07_library_home.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/08_library_chapter.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/09_reader.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/10_search.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/13_assistant_question.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/14_assistant_year.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/15_settings_theme.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/21_backup_export.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/22_backup_import.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/23_no_network_tools.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/24_calendar_view.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/28_paper_background.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/29_about_view.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/30_update_check.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/31_update_download.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/32_app_logs.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/33_error_report.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/34_safe_area.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/38_glass_frost.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/39_glass_off.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/42_glass_reset.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/47_perf_modal.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/49_perf_settings.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/50_glass_stability.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/51_perf_memory.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/53_results_paging.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/54_library_warm.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/55_safe_area.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/56_branding.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/99_done.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/app.log
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/exports/AppliedAstrology-backup-2026-11-26.json
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/exports/LaSo-Nguyß╗àn_V─ân_An-2023.png
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/results.json
+     create mode 100644 test_reports/0.0.7/windows/appxbundle/steps.jsonl
+     create mode 100644 test_reports/0.0.7/windows/loaded_modules.txt
+     create mode 100644 test_reports/0.0.7/windows/msi_install.log
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/01_chart_build.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/02_palace_detail.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/03_lunar_input.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/04_qr.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/04_qr_modal.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/05_png.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/05_png_modal.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/06_save_profile.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/07_library_home.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/08_library_chapter.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/09_reader.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/10_search.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/13_assistant_question.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/14_assistant_year.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/15_settings_theme.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/21_backup_export.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/22_backup_import.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/23_no_network_tools.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/24_calendar_view.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/28_paper_background.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/29_about_view.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/30_update_check.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/31_update_download.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/32_app_logs.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/33_error_report.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/34_safe_area.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/38_glass_frost.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/39_glass_off.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/42_glass_reset.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/47_perf_modal.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/49_perf_settings.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/50_glass_stability.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/51_perf_memory.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/53_results_paging.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/54_library_warm.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/55_safe_area.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/56_branding.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/99_done.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/app.log
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/exports/AppliedAstrology-backup-2026-11-26.json
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/exports/LaSo-Nguyß╗àn_V─ân_An-2023.png
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/results.json
+     create mode 100644 test_reports/0.0.7/windows/msi_x64/steps.jsonl
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/01_chart_build.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/02_palace_detail.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/03_lunar_input.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/04_qr.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/04_qr_modal.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/05_png.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/05_png_modal.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/06_save_profile.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/07_library_home.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/08_library_chapter.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/09_reader.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/10_search.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/13_assistant_question.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/14_assistant_year.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/15_settings_theme.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/21_backup_export.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/22_backup_import.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/23_no_network_tools.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/24_calendar_view.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/28_paper_background.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/29_about_view.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/30_update_check.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/31_update_download.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/32_app_logs.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/33_error_report.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/34_safe_area.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/38_glass_frost.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/39_glass_off.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/42_glass_reset.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/47_perf_modal.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/49_perf_settings.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/50_glass_stability.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/51_perf_memory.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/53_results_paging.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/54_library_warm.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/55_safe_area.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/56_branding.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/99_done.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/app.log
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/exports/AppliedAstrology-backup-2026-11-26.json
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/exports/LaSo-Nguyß╗àn_V─ân_An-2023.png
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/results.json
+     create mode 100644 test_reports/0.0.7/windows/portable_compat_win7/steps.jsonl
+     create mode 100644 test_reports/0.0.7/windows/portable_native/01_chart_build.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/02_palace_detail.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/03_lunar_input.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/04_qr.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/04_qr_modal.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/05_png.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/05_png_modal.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/06_save_profile.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/07_library_home.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/08_library_chapter.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/09_reader.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/10_search.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/13_assistant_question.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/14_assistant_year.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/15_settings_theme.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/21_backup_export.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/22_backup_import.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/23_no_network_tools.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/24_calendar_view.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/28_paper_background.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/29_about_view.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/30_update_check.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/31_update_download.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/32_app_logs.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/33_error_report.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/34_safe_area.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/38_glass_frost.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/39_glass_off.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/42_glass_reset.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/47_perf_modal.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/49_perf_settings.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/50_glass_stability.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/51_perf_memory.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/53_results_paging.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/54_library_warm.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/55_safe_area.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/56_branding.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/99_done.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/app.log
+     create mode 100644 test_reports/0.0.7/windows/portable_native/exports/AppliedAstrology-backup-2026-11-26.json
+     create mode 100644 test_reports/0.0.7/windows/portable_native/exports/LaSo-Nguyß╗àn_V─ân_An-2023.png
+     create mode 100644 test_reports/0.0.7/windows/portable_native/results.json
+     create mode 100644 test_reports/0.0.7/windows/portable_native/steps.jsonl
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/01_chart_build.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/02_palace_detail.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/03_lunar_input.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/04_qr.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/04_qr_modal.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/05_png.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/05_png_modal.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/06_save_profile.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/07_library_home.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/08_library_chapter.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/09_reader.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/10_search.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/13_assistant_question.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/14_assistant_year.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/15_settings_theme.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/21_backup_export.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/22_backup_import.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/23_network_check.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/24_calendar_view.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/28_paper_background.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/29_about_view.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/30_update_check.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/31_update_download.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/32_app_logs.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/33_error_report.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/34_safe_area.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/38_glass_frost.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/39_glass_off.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/42_glass_reset.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/47_perf_modal.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/49_perf_settings.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/50_glass_stability.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/51_perf_memory.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/53_results_paging.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/54_library_warm.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/99_done.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/app.log
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/exports/AppliedAstrology-backup-2026-11-26.json
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/exports/LaSo-Nguyß╗àn_V─ân_An-2023.png
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/results.json
+     create mode 100644 test_reports/0.0.7/windows/prev_portable_0.0.6/steps.jsonl
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/01_chart_build.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/02_palace_detail.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/03_lunar_input.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/04_qr.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/04_qr_modal.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/05_png.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/05_png_modal.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/06_save_profile.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/07_library_home.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/08_library_chapter.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/09_reader.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/10_search.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/11_search_noaccent.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/12_assistant_overview.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/13_assistant_question.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/14_assistant_year.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/15_settings_theme.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/16_settings_language_en.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/17_settings_language_ja.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/18_settings_font_layout.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/19_chart_list_layout.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/20_desktop_dex.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/21_backup_export.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/22_backup_import.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/23_no_network_tools.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/24_calendar_view.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/25_calendar_tet_2026.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/26_calendar_convert.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/27_calendar_sixty.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/28_paper_background.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/29_about_view.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/30_update_check.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/31_update_download.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/32_app_logs.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/33_error_report.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/34_safe_area.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/35_language_fr_new.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/36_restore_defaults.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/37_glass_liquid.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/38_glass_frost.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/39_glass_off.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/40_glass_sliders.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/41_glass_bg_aurora.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/42_glass_reset.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/43_native_no_webview.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/44_lang_all_68.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/45_glass_toggle.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/46_perf_scroll.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/47_perf_modal.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/47_perf_modal_modal.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/48_perf_tabs.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/49_perf_settings.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/50_glass_stability.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/51_perf_memory.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/52_lunar_full_range.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/53_results_paging.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/54_library_warm.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/55_safe_area.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/56_branding.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/99_done.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/app.log
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/exports/AppliedAstrology-backup-2026-11-26.json
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/exports/LaSo-Nguyß╗àn_V─ân_An-2023.png
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/results.json
+     create mode 100644 test_reports/0.0.7/windows/setup_exe_installed/steps.jsonl
+     create mode 100644 test_reports/0.0.7/windows_prev_results.json
+     create mode 100644 tools/changelog_v7.json
+     create mode 100644 tools/i18n_v7/am.json
+     create mode 100644 tools/i18n_v7/ar.json
+     create mode 100644 tools/i18n_v7/as.json
+     create mode 100644 tools/i18n_v7/be.json
+     create mode 100644 tools/i18n_v7/bg.json
+     create mode 100644 tools/i18n_v7/bn.json
+     create mode 100644 tools/i18n_v7/ca.json
+     create mode 100644 tools/i18n_v7/ceb.json
+     create mode 100644 tools/i18n_v7/cs.json
+     create mode 100644 tools/i18n_v7/cv.json
+     create mode 100644 tools/i18n_v7/da.json
+     create mode 100644 tools/i18n_v7/de.json
+     create mode 100644 tools/i18n_v7/el.json
+     create mode 100644 tools/i18n_v7/en.json
+     create mode 100644 tools/i18n_v7/eo.json
+     create mode 100644 tools/i18n_v7/es-419.json
+     create mode 100644 tools/i18n_v7/es.json
+     create mode 100644 tools/i18n_v7/eu.json
+     create mode 100644 tools/i18n_v7/fa.json
+     create mode 100644 tools/i18n_v7/fi.json
+     create mode 100644 tools/i18n_v7/fil.json
+     create mode 100644 tools/i18n_v7/fr.json
+     create mode 100644 tools/i18n_v7/gl.json
+     create mode 100644 tools/i18n_v7/he.json
+     create mode 100644 tools/i18n_v7/hi.json
+     create mode 100644 tools/i18n_v7/hr.json
+     create mode 100644 tools/i18n_v7/hu.json
+     create mode 100644 tools/i18n_v7/id.json
+     create mode 100644 tools/i18n_v7/it.json
+     create mode 100644 tools/i18n_v7/ja.json
+     create mode 100644 tools/i18n_v7/jv.json
+     create mode 100644 tools/i18n_v7/ka.json
+     create mode 100644 tools/i18n_v7/kk.json
+     create mode 100644 tools/i18n_v7/km.json
+     create mode 100644 tools/i18n_v7/kn.json
+     create mode 100644 tools/i18n_v7/ko.json
+     create mode 100644 tools/i18n_v7/lt.json
+     create mode 100644 tools/i18n_v7/lv.json
+     create mode 100644 tools/i18n_v7/ml.json
+     create mode 100644 tools/i18n_v7/mr.json
+     create mode 100644 tools/i18n_v7/ms.json
+     create mode 100644 tools/i18n_v7/my.json
+     create mode 100644 tools/i18n_v7/nb.json
+     create mode 100644 tools/i18n_v7/ne.json
+     create mode 100644 tools/i18n_v7/nl.json
+     create mode 100644 tools/i18n_v7/nn.json
+     create mode 100644 tools/i18n_v7/pl.json
+     create mode 100644 tools/i18n_v7/pt-BR.json
+     create mode 100644 tools/i18n_v7/pt.json
+     create mode 100644 tools/i18n_v7/ro.json
+     create mode 100644 tools/i18n_v7/ru.json
+     create mode 100644 tools/i18n_v7/sa.json
+     create mode 100644 tools/i18n_v7/sah.json
+     create mode 100644 tools/i18n_v7/sc.json
+     create mode 100644 tools/i18n_v7/sdh.json
+     create mode 100644 tools/i18n_v7/sk.json
+     create mode 100644 tools/i18n_v7/sq.json
+     create mode 100644 tools/i18n_v7/sr.json
+     create mode 100644 tools/i18n_v7/sv.json
+     create mode 100644 tools/i18n_v7/ta.json
+     create mode 100644 tools/i18n_v7/te.json
+     create mode 100644 tools/i18n_v7/th.json
+     create mode 100644 tools/i18n_v7/tr.json
+     create mode 100644 tools/i18n_v7/uk.json
+     create mode 100644 tools/i18n_v7/uz.json
+     create mode 100644 tools/i18n_v7/vi.json
+     create mode 100644 tools/i18n_v7/zh-CN.json
+     create mode 100644 tools/i18n_v7/zh-TW.json
+     create mode 100644 tools/make_icons_v7.py
+     create mode 100644 translations/lib/am/07.json
+     create mode 100644 translations/lib/as/07.json
+     create mode 100644 translations/lib/bn/07.json
+     create mode 100644 translations/lib/ceb/07.json
+     create mode 100644 translations/lib/de/12_part1b.json
+     create mode 100644 translations/lib/de/12_part2.json
+     create mode 100644 translations/lib/en/12_part1.json
+     create mode 100644 translations/lib/en/13.json
+     create mode 100644 translations/lib/en/13_part1.json
+     create mode 100644 translations/lib/en/13_part2.json
+     create mode 100644 translations/lib/es/12_part1b.json
+     create mode 100644 translations/lib/es/12_part1b_1.json
+     create mode 100644 translations/lib/es/12_part1b_2.json
+     create mode 100644 translations/lib/es/12_part2.json
+     create mode 100644 translations/lib/fil/07.json
+     create mode 100644 translations/lib/fr/12.json
+     create mode 100644 translations/lib/fr/12_part1.json
+     create mode 100644 translations/lib/fr/12_part2.json
+     create mode 100644 translations/lib/hi/07.json
+     create mode 100644 translations/lib/id/12_part1b.json
+     create mode 100644 translations/lib/ja/12_part1.json
+     create mode 100644 translations/lib/ja/12_sub1.json
+     create mode 100644 translations/lib/ja/12_sub2.json
+     create mode 100644 translations/lib/ja/12_sub3.json
+     create mode 100644 translations/lib/ja/12_sub4.json
+     create mode 100644 translations/lib/jv/07.json
+     create mode 100644 translations/lib/km/07.json
+     create mode 100644 translations/lib/kn/07.json
+     create mode 100644 translations/lib/ko/12_part1a.json
+     create mode 100644 translations/lib/ko/12_part1b.json
+     create mode 100644 translations/lib/ko/parts/0.json
+     create mode 100644 translations/lib/ko/parts/1.json
+     create mode 100644 translations/lib/ko/parts/10.json
+     create mode 100644 translations/lib/ko/parts/2.json
+     create mode 100644 translations/lib/ko/parts/3.json
+     create mode 100644 translations/lib/ko/parts/4.json
+     create mode 100644 translations/lib/ko/parts/5.json
+     create mode 100644 translations/lib/ko/parts/6.json
+     create mode 100644 translations/lib/ko/parts/7.json
+     create mode 100644 translations/lib/ko/parts/8.json
+     create mode 100644 translations/lib/ko/parts/9.json
+     create mode 100644 translations/lib/ml/07.json
+     create mode 100644 translations/lib/mr/07.json
+     create mode 100644 translations/lib/ms/07.json
+     create mode 100644 translations/lib/my/07.json
+     create mode 100644 translations/lib/ne/07.json
+     create mode 100644 translations/lib/ru/12_part1.json
+     create mode 100644 translations/lib/sa/07.json
+     create mode 100644 translations/lib/ta/07.json
+     create mode 100644 translations/lib/te/07.json
+     create mode 100644 translations/lib/th/temp_1b/art_11.json
+     create mode 100644 translations/lib/th/temp_1b/art_12.json
+     create mode 100644 translations/lib/th/temp_1b/art_13.json
+     create mode 100644 translations/lib/th/temp_1b/art_14.json
+     create mode 100644 translations/lib/th/temp_1b/art_15.json
+     create mode 100644 translations/lib/th/temp_1b/art_16.json
+     create mode 100644 translations/lib/th/temp_1b/art_17.json
+     create mode 100644 translations/lib/th/temp_1b/art_18.json
+     create mode 100644 translations/lib/th/temp_1b/art_19.json
+     create mode 100644 translations/lib/th/temp_1b/art_20.json
+     create mode 100644 translations/lib/zh-CN/12_part1a.json
+     create mode 100644 translations/lib/zh-CN/12_part1b.json
+     create mode 100644 translations/lib/zh-TW/12_part1a.json
+     create mode 100644 translations/lib/zh-TW/12_part1b.json
+11:37:47 [INFO] > git.exe config http.postBuffer 524288000
+11:37:47 [INFO] > git.exe config http.lowSpeedLimit 0
+11:37:47 [INFO] > git.exe fetch origin main
+    From https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-
+     * branch            main       -> FETCH_HEAD
+11:37:49 [INFO] > git.exe rev-list --count HEAD..origin/main
+    0
+11:37:49 [INFO] > git.exe push origin HEAD:main
+    To https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-.git
+       c36ec82..b7c566f  HEAD -> main
+11:38:31 [INFO] > git.exe tag -f v0.0.7
+11:38:31 [INFO] > git.exe push -f origin v0.0.7
+    To https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-.git
+     * [new tag]         v0.0.7 -> v0.0.7
+11:38:34 [OK] 30_git_commit_push: OK 
+11:38:34 [STEP] 31_github_release: RUN 
+11:38:38 [INFO]   release id 458960409 https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/releases/tag/v0.0.7
+11:38:39 [INFO]   uploading SHA256SUMS-0.0.7.txt (0.00 MB)
+11:38:40 [INFO]   uploading Yomi-AppliedAstrology-0.0.7-arm64-v8a.apk (2.71 MB)
+11:38:41 [INFO]   uploading Yomi-AppliedAstrology-0.0.7-armeabi-v7a.apk (2.71 MB)
+11:38:42 [INFO]   uploading Yomi-AppliedAstrology-0.0.7-signing-certificate.cer (0.00 MB)
+11:38:43 [INFO]   uploading Yomi-AppliedAstrology-0.0.7-windows-appx-install.bat (0.00 MB)
+11:38:44 [INFO]   uploading Yomi-AppliedAstrology-0.0.7-windows-arm64.msi (2.13 MB)
+11:38:45 [INFO]   uploading Yomi-AppliedAstrology-0.0.7-windows-portable.zip (2.61 MB)
+11:38:46 [INFO]   uploading Yomi-AppliedAstrology-0.0.7-windows-Setup.exe (2.68 MB)
+11:38:47 [INFO]   uploading Yomi-AppliedAstrology-0.0.7-windows-x64.msi (2.16 MB)
+11:38:48 [INFO]   uploading Yomi-AppliedAstrology-0.0.7-windows-x86.msi (2.16 MB)
+11:38:49 [INFO]   uploading Yomi-AppliedAstrology-0.0.7-windows.appxbundle (9.18 MB)
+11:38:51 [INFO]   uploading Yomi-AppliedAstrology-0.0.7-x86_64.apk (2.71 MB)
+11:38:52 [INFO]   uploading test-video-device_SM-N960N-android_test_video.mp4 (18.54 MB)
+11:38:54 [INFO]   uploading test-video-device_SM-N960N-android_test_video_part2.mp4 (1.56 MB)
+11:38:55 [INFO]   uploading test-video-emulator_Medium_Phone_API_37.0-android_test_video.mp4 (9.57 MB)
+11:38:57 [INFO]   uploading test-video-emulator_OOS_Android6_API23-android_test_video.mp4 (11.47 MB)
+11:38:59 [INFO]   uploading test-video-windows-windows_test_video.mp4 (6.54 MB)
+11:39:01 [OK]   verified SHA256SUMS-0.0.7.txt 1243 bytes state=uploaded sha256:218e2df5a5b9ea243c7e990dbd781ca982f9f9f9226042aaacc1a52a977ca0f2
+11:39:01 [OK]   verified Yomi-AppliedAstrology-0.0.7-arm64-v8a.apk 2846433 bytes state=uploaded sha256:a711f1f1ecb3959318e4f30bbab193d337920c17231d4a45e15709d5443b0915
+11:39:01 [OK]   verified Yomi-AppliedAstrology-0.0.7-armeabi-v7a.apk 2846435 bytes state=uploaded sha256:045a53047cabaee16a5a2e5eff887cba805e6a2568480f5ef6ddb85e9caf2f59
+11:39:01 [OK]   verified Yomi-AppliedAstrology-0.0.7-signing-certificate.cer 794 bytes state=uploaded sha256:2d208698cad1bf9672284d91571c0f74d5dafd93ad7fecef3b0d86f75a52fe73
+11:39:01 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows-appx-install.bat 1693 bytes state=uploaded sha256:fa5766e204c963515546f1ec93c847b162511f7cdf188245501420c73c264a26
+11:39:01 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows-arm64.msi 2236416 bytes state=uploaded sha256:6f03f2bd8276925e1ab5e2d7e483e63b0460c34178d9a0c07dbb607547527489
+11:39:01 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows-portable.zip 2740965 bytes state=uploaded sha256:104f64f07e31a045ea0776dcaf900fe07876fb10aec0a8b233a8d519e6df1a86
+11:39:01 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows-Setup.exe 2815376 bytes state=uploaded sha256:3bf9dea07ccec4ae05c3c793960ba8105c0a83ca2c657e3fd5f03d8da5331242
+11:39:01 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows-x64.msi 2260992 bytes state=uploaded sha256:7da5ad2d172699b5ab03f6ed8d8dafd75705e6041b7414ffd526187e58f99241
+11:39:01 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows-x86.msi 2265088 bytes state=uploaded sha256:d9ce2e408a6ce3ddf8d080164291ad013686cfc47bd9992d23297f2475128fce
+11:39:01 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows.appxbundle 9623273 bytes state=uploaded sha256:a6801275e9fa4be7bfd8061329bc4a4e079cbab72ca9af9a6344cc534e1b500a
+11:39:01 [OK]   verified Yomi-AppliedAstrology-0.0.7-x86_64.apk 2846430 bytes state=uploaded sha256:c98ded5d21b9065d2c9dd152ab631c522cf9845c7aedb4a35883a89e50f74acb
+11:39:01 [OK]   verified test-video-device_SM-N960N-android_test_video.mp4 19437301 bytes state=uploaded sha256:c5a84e731eeada568f6085bcb0143a782baabbf945f3f8a76b53818bc7f4e38d
+11:39:01 [OK]   verified test-video-device_SM-N960N-android_test_video_part2.mp4 1633804 bytes state=uploaded sha256:043e741aeff0769ff12f57919ceb34ca7718969b4df53a1badaf6583ebccd9e6
+11:39:01 [OK]   verified test-video-emulator_Medium_Phone_API_37.0-android_test_video.mp4 10035462 bytes state=uploaded sha256:284184fe949c30b166e6461be5d86600c0568b23d0dd589621575137ed759c1d
+11:39:01 [OK]   verified test-video-emulator_OOS_Android6_API23-android_test_video.mp4 12028341 bytes state=uploaded sha256:590a5de2d071e5a440003782b886151ce6a819bf3bc20671a4d7b0b63fc2691a
+11:39:01 [OK]   verified test-video-windows-windows_test_video.mp4 6860441 bytes state=uploaded sha256:b46565156c6856ad73749fe3255982a8c11ff5926c5039587661e42eed1e7ab8
+11:39:01 [OK]   Release: https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/releases/tag/v0.0.7
+11:39:01 [OK] 31_github_release: OK 
+11:39:01 [STEP] 32_github_pages_about: RUN 
+11:39:02 [OK]   GitHub Pages already on main /docs: https://yomihub-project.github.io/Applied-Astrology-T-Vi-/
+11:39:03 [OK]   About website: https://YomiHub-Project.github.io/Applied-Astrology-T-Vi-/
+11:39:04 [INFO]   Pages build: building
+11:39:19 [INFO]   Pages build: building
+11:39:35 [INFO]   Pages build: building
+11:39:50 [INFO]   Pages build: built
+11:39:53 [OK]   https://YomiHub-Project.github.io/Applied-Astrology-T-Vi-/ -> HTTP 200, 38445 bytes
+11:39:53 [OK]   https://YomiHub-Project.github.io/Applied-Astrology-T-Vi-/privacy.html -> HTTP 200, 17601 bytes
+11:39:54 [OK] 32_github_pages_about: OK 
+11:39:54 [OK] === ALL DONE ===

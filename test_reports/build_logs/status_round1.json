@@ -1,0 +1,202 @@
+{
+    "version":  "0.0.3",
+    "started":  "2026-11-03T16:10:50",
+    "steps":  [
+                  {
+                      "step":  "00_probe_tools",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:10:50"
+                  },
+                  {
+                      "step":  "00_probe_tools",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:12:09"
+                  },
+                  {
+                      "step":  "01_stage_and_unit_tests",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:12:09"
+                  },
+                  {
+                      "step":  "01_stage_and_unit_tests",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:12:17"
+                  },
+                  {
+                      "step":  "02_android_keystore",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:12:17"
+                  },
+                  {
+                      "step":  "02_android_keystore",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:12:17"
+                  },
+                  {
+                      "step":  "03_android_build",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:12:17"
+                  },
+                  {
+                      "step":  "03_android_build",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:02"
+                  },
+                  {
+                      "step":  "04_windows_webview2_sdk",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:02"
+                  },
+                  {
+                      "step":  "04_windows_webview2_sdk",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:10"
+                  },
+                  {
+                      "step":  "05_windows_compile",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:10"
+                  },
+                  {
+                      "step":  "05_windows_compile",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:13"
+                  },
+                  {
+                      "step":  "06_windows_layouts",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:13"
+                  },
+                  {
+                      "step":  "06_windows_layouts",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:18"
+                  },
+                  {
+                      "step":  "07_windows_portable_zip",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:18"
+                  },
+                  {
+                      "step":  "07_windows_portable_zip",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:22"
+                  },
+                  {
+                      "step":  "08_windows_setup_exe",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:22"
+                  },
+                  {
+                      "step":  "08_windows_setup_exe",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:26"
+                  },
+                  {
+                      "step":  "09_windows_codesign_cert",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:26"
+                  },
+                  {
+                      "step":  "09_windows_codesign_cert",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:27"
+                  },
+                  {
+                      "step":  "10_windows_appxbundle",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:27"
+                  },
+                  {
+                      "step":  "10_windows_appxbundle",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:44"
+                  },
+                  {
+                      "step":  "11_windows_msi",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:13:44"
+                  },
+                  {
+                      "step":  "11_windows_msi",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:14:21"
+                  },
+                  {
+                      "step":  "12_checksums",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:14:21"
+                  },
+                  {
+                      "step":  "12_checksums",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:14:21"
+                  },
+                  {
+                      "step":  "20_android_emulator_and_devices",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:14:21"
+                  },
+                  {
+                      "step":  "20_android_emulator_and_devices",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:24:51"
+                  },
+                  {
+                      "step":  "21_windows_tests",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:24:51"
+                  },
+                  {
+                      "step":  "21_windows_tests",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:35:13"
+                  },
+                  {
+                      "step":  "22_test_report",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:35:13"
+                  },
+                  {
+                      "step":  "22_test_report",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-03T16:35:13"
+                  }
+              ],
+    "finished":  "2026-11-03T16:35:13",
+    "failed":  [
+
+               ]
+}

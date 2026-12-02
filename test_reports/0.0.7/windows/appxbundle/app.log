@@ -44,7 +44,7 @@
 11:08:00 update check https://api.github.com/repos/YomiHub-Project/Applied-Astrology-T-Vi-/releases/latest
 11:08:01 update latest=0.0.6 current=0.0.7 newer=False asset=AppliedAstrology-0.0.6-windows-Setup.exe
 11:08:01 SELFTEST PASS 30_update_check latest=0.0.6 current=0.0.7 newer=False assets=18 asset=AppliedAstrology-0.0.6-windows-Setup.exe
-11:08:04 update downloaded C:\Users\nguye\AppData\Local\Temp\AppliedAstrology-update\AppliedAstrology-0.0.6-windows-Setup.exe 2702736
+11:08:04 update downloaded C:\Users\<user>\AppData\Local\Temp\AppliedAstrology-update\AppliedAstrology-0.0.6-windows-Setup.exe 2702736
 11:08:04 SELFTEST PASS 31_update_download AppliedAstrology-0.0.6-windows-Setup.exe done 2702736/2702736 1419ms 
 11:08:06 SELFTEST-LOG-639312880864486496
 11:08:06 SELFTEST PASS 32_app_logs native=160000 chars

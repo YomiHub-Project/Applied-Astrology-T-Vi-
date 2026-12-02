@@ -1,0 +1,82 @@
+{
+    "version":  "0.0.7",
+    "started":  "2026-11-26T12:05:05",
+    "steps":  [
+                  {
+                      "step":  "00_probe_tools",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-26T12:05:05"
+                  },
+                  {
+                      "step":  "00_probe_tools",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-26T12:05:13"
+                  },
+                  {
+                      "step":  "01_stage_and_unit_tests",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-26T12:05:13"
+                  },
+                  {
+                      "step":  "01_stage_and_unit_tests",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-26T12:05:18"
+                  },
+                  {
+                      "step":  "01b_native_crosscheck",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-26T12:05:18"
+                  },
+                  {
+                      "step":  "01b_native_crosscheck",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-26T12:05:38"
+                  },
+                  {
+                      "step":  "30_git_commit_push",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-26T12:05:38"
+                  },
+                  {
+                      "step":  "30_git_commit_push",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-26T12:05:53"
+                  },
+                  {
+                      "step":  "31_github_release",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-26T12:05:53"
+                  },
+                  {
+                      "step":  "31_github_release",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-26T12:05:57"
+                  },
+                  {
+                      "step":  "32_github_pages_about",
+                      "state":  "RUN",
+                      "detail":  "",
+                      "time":  "2026-11-26T12:05:57"
+                  },
+                  {
+                      "step":  "32_github_pages_about",
+                      "state":  "OK",
+                      "detail":  "",
+                      "time":  "2026-11-26T12:07:21"
+                  }
+              ],
+    "finished":  "2026-11-26T12:07:21",
+    "failed":  [
+
+               ]
+}

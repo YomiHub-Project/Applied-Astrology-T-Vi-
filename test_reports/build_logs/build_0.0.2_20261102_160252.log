@@ -1,0 +1,113 @@
+﻿16:02:52 [INFO] === Applied Astrology 0.0.2 build started. Repo: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi) ===
+16:02:52 [STEP] 00_probe_tools: RUN 
+16:02:58 [INFO]   adb         = D:\yh\tools\android-sdk\platform-tools\adb.exe
+16:02:58 [INFO]   androidJar  = D:\yh\tools\android-sdk\platforms\android-35\android.jar
+16:02:58 [INFO]   avdmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\avdmanager.bat
+16:02:58 [INFO]   bt          = D:\yh\tools\android-sdk\build-tools\36.0.0
+16:02:58 [INFO]   clang       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe
+16:02:58 [INFO]   csc         = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+16:02:58 [INFO]   csc4        = C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+16:02:58 [INFO]   emulator    = C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe
+16:02:58 [INFO]   ffmpeg      = D:\yh\tools\ffmpeg-9.0.2-essentials_build\bin\ffmpeg.exe
+16:02:58 [INFO]   git         = C:\Program Files\Git\cmd\git.exe
+16:02:58 [INFO]   java        = D:\yh\tools\jdk\bin\java.exe
+16:02:58 [INFO]   jdk         = D:\yh\tools\jdk
+16:02:58 [INFO]   makeappx    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makeappx.exe
+16:02:58 [INFO]   ndk         = D:\yh\tools\android-sdk\ndk\28.2.13676358
+16:02:58 [INFO]   netref      = C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+16:02:58 [INFO]   node        = C:\Program Files\nodejs\node.exe
+16:02:58 [INFO]   nuget       = D:\yh\tools\nuget\nuget.exe
+16:02:58 [INFO]   roslyn      = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+16:02:58 [INFO]   sdk         = D:\yh\tools\android-sdk
+16:02:58 [INFO]   sdkEmu      = C:\Users\<user>\AppData\Local\Android\Sdk
+16:02:58 [INFO]   sdkmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\sdkmanager.bat
+16:02:58 [INFO]   signtool    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+16:02:58 [INFO]   strip       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\llvm-strip.exe
+16:02:58 [OK] 00_probe_tools: OK 
+16:02:58 [STEP] 01_stage_and_unit_tests: RUN 
+16:02:59 [INFO] > node.exe D:\yh\aa002\stage\tools\tests\engine_test.js
+    Templates tested: 120 checks pass: 3893 fail: 72
+     FAIL Quß╗æc ß║ñn 4 Gi├íp T├¡ Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nam: exp Tß╗ï got Th├¼n ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn
+     FAIL Thi├¬n Viß╗çt 2 Mß║¡u Th├¼n Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Lß╗▒c S─⌐ 2 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL K├¼nh D╞░╞íng 4 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Qu├╜ Tß╗ï Nam: exp Dß║ºn got Sß╗¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Thanh Long 2 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nam: exp Dß║¡u got Tuß║Ñt
+     FAIL T╞░ß╗¢ng Qu├ón 4 Canh Ngß╗ì Nam: exp  got T├¡ ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp  got T├¡
+     FAIL Tß║Ñu Th╞░ 3 Canh Ngß╗ì Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL L╞░u H├á 2 Canh Ngß╗ì Nam: exp Th├¼n got M├úo ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL ─É├áo Hoa 1 Canh Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Long Tr├¼ 3 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Kiß║┐p S├ít 4 Canh Ngß╗ì Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Phi Li├¬m 4 Canh Ngß╗ì Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp M├úo got Dß║ºn ; Canh Ngß╗ì Nß╗»: exp M├úo got Dß║ºn
+     FAIL Tiß╗âu Hao 1 Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éiß║┐u Kh├ích 7 Canh Dß║ºn Nam: exp  got T├¡ ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u ; ─Éinh M├úo Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quß║ú T├║ 12 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u
+     FAIL Hß╗ông Loan 2 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├ón got Dß║¡u
+     FAIL Ph├í To├íi 6 Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Mß║¡u Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u ; Canh Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quan Phß╗º 1 Qu├╜ Tß╗ï Nam: exp Dß║ºn,Dß║¡u got Sß╗¡u
+     FAIL Phß╗Ñc Binh 2 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Hß╗ë Thß║ºn 2 Canh Ngß╗ì Nß╗»: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Hoa C├íi 1 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Thi├¬n Khß╗æc 1 Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éß║íi Hao 1 Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Th├íi Tuß║┐ 1 Canh Dß║ºn Nß╗»: exp M├úo got Dß║ºn
+    Ex Gi├íp T├¡ T3 giß╗¥ M├úo: Mß╗çnh Sß╗¡u Th├ón M├╣i Hß╗Åa Tß╗ï Linh M├╣i
+    Ex2 d╞░╞íng nß╗»: Hß╗Åa Hß╗úi Linh Sß╗¡u
+    Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n)
+    Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+16:02:59 [INFO]   Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n) Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+16:02:59 [INFO] > node.exe D:\yh\aa002\stage\tools\tests\i18n_test.js
+    languages complete: 51/68 (fallback to English: am as be ceb cv eo fil jv kn ml mr my ne sa sah sc sdh)
+16:02:59 [INFO]   languages complete: 51/68 (fallback to English: am as be ceb cv eo fil jv kn ml mr my ne sa sah sc sdh)
+16:02:59 [OK] 01_stage_and_unit_tests: OK 
+16:02:59 [STEP] 30_git_commit_push: RUN 
+16:02:59 [INFO] > git.exe config core.quotepath false
+16:02:59 [INFO] > git.exe add -A src tools assets docs output/0.0.2 test_reports/0.0.2 README.md TECHNICAL_UPDATE_NOTES.md CHANGELOG.md build_release_0.0.2.ps1 BUILD_v0.0.2.bat .gitignore .gitattributes LICENSE
+    warning: in the working copy of 'build_release_0.0.2.ps1', LF will be replaced by CRLF the next time Git touches it
+16:03:00 [INFO] > git.exe -c user.name=kiritokmn1403 -c user.email=kiritokmn1403@users.noreply.github.com commit -m release: Applied Astrology v0.0.2 (Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/exe/portable)
+    [main 8be7517] release: Applied Astrology v0.0.2 (Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/exe/portable)
+     1 file changed, 14 insertions(+), 2 deletions(-)
+16:03:00 [INFO] > git.exe push origin HEAD:main
+    To https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-.git
+       214ce48..8be7517  HEAD -> main
+16:03:03 [INFO] > git.exe tag -f v0.0.2
+    Updated tag 'v0.0.2' (was 214ce48)
+16:03:04 [INFO] > git.exe push -f origin v0.0.2
+    To https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-.git
+     + 214ce48...8be7517 v0.0.2 -> v0.0.2 (forced update)
+16:03:07 [OK] 30_git_commit_push: OK 
+16:03:07 [STEP] 31_github_release: RUN 
+16:03:10 [INFO]   release id 431247453 https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-/releases/tag/v0.0.2
+16:03:10 [INFO]   uploading AppliedAstrology-0.0.2-arm64-v8a.apk (2.62 MB)
+16:03:12 [INFO]   uploading AppliedAstrology-0.0.2-armeabi-v7a.apk (2.62 MB)
+16:03:13 [INFO]   uploading AppliedAstrology-0.0.2-signing-certificate.cer (0.00 MB)
+16:03:14 [INFO]   uploading AppliedAstrology-0.0.2-windows-arm64.msi (2.07 MB)
+16:03:15 [INFO]   uploading AppliedAstrology-0.0.2-windows-portable.zip (2.86 MB)
+16:03:17 [INFO]   uploading AppliedAstrology-0.0.2-windows-Setup.exe (2.88 MB)
+16:03:18 [INFO]   uploading AppliedAstrology-0.0.2-windows-x64.msi (2.09 MB)
+16:03:19 [INFO]   uploading AppliedAstrology-0.0.2-windows-x86.msi (2.06 MB)
+16:03:20 [INFO]   uploading AppliedAstrology-0.0.2-windows.appxbundle (9.06 MB)
+16:03:22 [INFO]   uploading AppliedAstrology-0.0.2-x86_64.apk (2.62 MB)
+16:03:23 [INFO]   uploading SHA256SUMS-0.0.2.txt (0.00 MB)
+16:03:24 [INFO]   uploading test-video-device_SM-N960N.mp4 (1.50 MB)
+16:03:25 [INFO]   uploading test-video-emulator_Medium_Phone_API_37.0.mp4 (2.49 MB)
+16:03:26 [INFO]   uploading test-video-emulator_OOS_Android6_API23.mp4 (2.87 MB)
+16:03:27 [INFO]   uploading test-video-windows.mp4 (3.41 MB)
+16:03:30 [OK]   verified AppliedAstrology-0.0.2-arm64-v8a.apk 2750568 bytes state=uploaded
+16:03:30 [OK]   verified AppliedAstrology-0.0.2-armeabi-v7a.apk 2750570 bytes state=uploaded
+16:03:30 [OK]   verified AppliedAstrology-0.0.2-signing-certificate.cer 794 bytes state=uploaded
+16:03:30 [OK]   verified AppliedAstrology-0.0.2-windows-arm64.msi 2166784 bytes state=uploaded
+16:03:30 [OK]   verified AppliedAstrology-0.0.2-windows-portable.zip 3003885 bytes state=uploaded
+16:03:31 [OK]   verified AppliedAstrology-0.0.2-windows-Setup.exe 3024784 bytes state=uploaded
+16:03:31 [OK]   verified AppliedAstrology-0.0.2-windows-x64.msi 2187264 bytes state=uploaded
+16:03:31 [OK]   verified AppliedAstrology-0.0.2-windows-x86.msi 2158592 bytes state=uploaded
+16:03:31 [OK]   verified AppliedAstrology-0.0.2-windows.appxbundle 9497486 bytes state=uploaded
+16:03:31 [OK]   verified AppliedAstrology-0.0.2-x86_64.apk 2750565 bytes state=uploaded
+16:03:31 [OK]   verified SHA256SUMS-0.0.2.txt 1073 bytes state=uploaded
+16:03:31 [OK]   verified test-video-device_SM-N960N.mp4 1572292 bytes state=uploaded
+16:03:31 [OK]   verified test-video-emulator_Medium_Phone_API_37.0.mp4 2607023 bytes state=uploaded
+16:03:31 [OK]   verified test-video-emulator_OOS_Android6_API23.mp4 3013495 bytes state=uploaded
+16:03:31 [OK]   verified test-video-windows.mp4 3576926 bytes state=uploaded
+16:03:31 [OK]   Release: https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-/releases/tag/v0.0.2
+16:03:31 [OK] 31_github_release: OK 
+16:03:31 [OK] === ALL DONE ===

@@ -27,3 +27,4 @@ Ghi khoảng 5 phút/lần (theo A.I Brain/02). Tác nhân: Claude (phiên chín
 - Phát hành: https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/releases/tag/v0.0.7 – 17/17 tệp xác minh SHA-256; commit `b7c566f`; Pages HTTP 200; 12/12 link tải 206; API repo cũ chuyển hướng → v0.0.7.
 - Kiểm thử (lượt 2 = bản phát hành): Note 9 / Android 17 / Android 6.0 56/56; Windows portable/Win7/Setup/MSI/appx 55/56 – chỉ `46_perf_scroll` khi máy chậm (0.0.6 cùng lúc cũng không đạt). Chạy lại Windows: Win7 56/56.
 - Còn tiếp: Antigravity dịch thư viện dần (tín hiệu `D:/yh/aa007/AG_RESUME.txt` đã tạo); dư địa hiệu năng cuộn Windows cho bản sau.
+| 26/11/2026 12:08 | Kiệt yêu cầu cập nhật link Trang chủ ở About: sửa bước 32 dùng host chữ thường; PUBLISH 12:05–12:07 (push 66fda04..ca66777) → About Website + mô tả = https://yomihub-project.github.io/Applied-Astrology-T-Vi-/ (đã xem trên github.com) · _build: 32_github_pages_about OK (xong 12:07)_ | Xong |

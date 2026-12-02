@@ -1,0 +1,8 @@
+﻿2026-11-03 17:04:35 engine Internet Explorer 11 (MSHTML) arch x64
+2026-11-03 17:04:35 JS init v0.0.3 windows-ie
+2026-11-03 17:04:35 JS build solar,15,8,1995,6
+2026-11-03 17:04:37 JS build solar,15,8,1995,6
+2026-11-03 17:04:37 JS SELFTEST PASS 01_chart_build palaces=12 lunar=20/7/1995 cuc=Thổ Ngũ Cục
+2026-11-03 17:04:39 JS SELFTEST PASS 02_palace_detail related=4
+2026-11-03 17:04:42 JS build lunar,1,2,2023,3
+2026-11-03 17:04:42 JS SELFTEST PASS 03_lunar_input solar=22/3/2023

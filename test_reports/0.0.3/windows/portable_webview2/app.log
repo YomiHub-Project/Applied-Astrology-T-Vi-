@@ -39,7 +39,7 @@
 18:41:09 JS update check https://api.github.com/repos/kiritokmn1403/Applied-Astrology-T-Vi-/releases/latest
 18:41:13 JS update latest=0.0.3 current=0.0.3 newer=false asset=AppliedAstrology-0.0.3-windows-portable.zip
 18:41:13 JS SELFTEST PASS 30_update_check latest=0.0.3 current=0.0.3 newer=false assets=16 asset=AppliedAstrology-0.0.3-windows-portable.zip
-18:41:31 update downloaded C:\Users\nguye\AppData\Local\Temp\AppliedAstrology-update\AppliedAstrology-0.0.3-windows-portable.zip 3169174
+18:41:31 update downloaded C:\Users\<user>\AppData\Local\Temp\AppliedAstrology-update\AppliedAstrology-0.0.3-windows-portable.zip 3169174
 18:41:31 JS SELFTEST PASS 31_update_download AppliedAstrology-0.0.3-windows-portable.zip done 3169174/3169174 14965ms 
 18:41:34 JS SELFTEST-LOG-1793706094605
 18:41:35 JS SELFTEST PASS 32_app_logs native=3789 chars

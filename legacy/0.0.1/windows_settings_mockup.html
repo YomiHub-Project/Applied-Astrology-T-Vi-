@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Applied Astrology - Windows Settings</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: transparent;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      overflow: hidden;
+      width: 1280px;
+      height: 850px;
+    }
+    .win-frame {
+      width: 1280px;
+      height: 850px;
+      background: #0a0518;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid #3d2268;
+    }
+    .win-titlebar {
+      height: 38px;
+      background: linear-gradient(90deg, #180930 0%, #29104d 100%);
+      border-bottom: 1px solid #4a277d;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 12px;
+      user-select: none;
+      flex-shrink: 0;
+    }
+    .win-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .win-icon {
+      width: 20px;
+      height: 20px;
+    }
+    .win-title {
+      color: #f1f5f9;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+    .win-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      color: #94a3b8;
+      font-size: 13px;
+      padding-right: 6px;
+    }
+    .win-body {
+      flex: 1;
+      width: 100%;
+      height: 812px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="win-frame">
+    <div class="win-titlebar">
+      <div class="win-brand">
+        <img class="win-icon" src="assets/logo_48.png" alt="Icon">
+        <span class="win-title">Applied Astrology - Cài Đặt Hệ Thống v0.0.1</span>
+      </div>
+      <div class="win-actions">
+        <span>&#x2014;</span>
+        <span>&#x25A2;</span>
+        <span style="font-size: 16px;">&#x2715;</span>
+      </div>
+    </div>
+    <iframe class="win-body" src="index.html?tab=settings"></iframe>
+  </div>
+</body>
+</html>
+

@@ -743,7 +743,7 @@ if ($Phase -in @("all", "publish") -and -not $NoPublish) {
                 if (Test-Path $old) { Run $T.git @("rm", "-q", "--ignore-unmatch", $old) "git rm" -IgnoreExit | Out-Null }
             }
             Run $T.git @("add", "-A", "src", "tools", "assets", "docs", "output/$Ver", "test_reports/$Ver", "screenshots", "A.I Brain - Second Brain", "WORK_PROGRESS_v$Ver.md", "README.md", "TECHNICAL_UPDATE_NOTES.md", "CHANGELOG.md", "build_release_$Ver.ps1", "BUILD_v$Ver.bat", "BUILD_TEST_v$Ver.bat", "BUILD_ONLY_v$Ver.bat", "PUBLISH_v$Ver.bat", ".gitignore", ".gitattributes", "LICENSE") "git add" -IgnoreExit | Out-Null
-            Run $T.git @("-c", "user.name=kiritokmn1403", "-c", "user.email=kietnguyenworking1403@gmail.com", "commit", "-m", "release: Applied Astrology v$Ver - performance fix (no more lag/stutter/freeze): Liquid Glass rewritten (band-only refraction on a background thread, cached frames, unscaled GDI+), Liquid Glass On/Off switch, 68 languages, 51-step selftest + gfxinfo comparison (Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/exe/portable)") "git commit" -IgnoreExit | Out-Null
+            Run $T.git @("-c", "user.name=kiritokmn1403", "-c", "user.email=kiritokmn1403@users.noreply.github.com", "commit", "-m", "release: Applied Astrology v$Ver - performance fix (no more lag/stutter/freeze): Liquid Glass rewritten (band-only refraction on a background thread, cached frames, unscaled GDI+), Liquid Glass On/Off switch, 68 languages, 51-step selftest + gfxinfo comparison (Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/exe/portable)") "git commit" -IgnoreExit | Out-Null
             # v0.0.3: large push (test screenshots) over an unstable connection -> bigger buffer + retries
             Run $T.git @("config", "http.postBuffer", "524288000") "git" | Out-Null
             Run $T.git @("config", "http.lowSpeedLimit", "0") "git" | Out-Null
@@ -753,7 +753,7 @@ if ($Phase -in @("all", "publish") -and -not $NoPublish) {
             $behind = ((Run $T.git @("rev-list", "--count", "HEAD..origin/main") "git rev-list" -IgnoreExit) -join "").Trim()
             if ($behind -match '^[0-9]+$' -and [int]$behind -gt 0) {
                 Say "  local branch is $behind commit(s) behind origin/main - rebasing"
-                try { Run $T.git @("-c", "user.name=kiritokmn1403", "-c", "user.email=kietnguyenworking1403@gmail.com", "rebase", "origin/main") "git rebase" | Out-Null }
+                try { Run $T.git @("-c", "user.name=kiritokmn1403", "-c", "user.email=kiritokmn1403@users.noreply.github.com", "rebase", "origin/main") "git rebase" | Out-Null }
                 catch { Run $T.git @("rebase", "--abort") "git rebase --abort" -IgnoreExit | Out-Null; throw }
             }
             $pushed = $false

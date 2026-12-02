@@ -1,0 +1,574 @@
+﻿10:54:50 [INFO] === Applied Astrology 0.0.5 build started. Repo: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi) ===
+10:54:50 [STEP] 00_probe_tools: RUN 
+10:54:54 [INFO]   adb         = D:\yh\tools\android-sdk\platform-tools\adb.exe
+10:54:54 [INFO]   androidJar  = D:\yh\tools\android-sdk\platforms\android-35\android.jar
+10:54:54 [INFO]   avdmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\avdmanager.bat
+10:54:54 [INFO]   bt          = D:\yh\tools\android-sdk\build-tools\36.0.0
+10:54:54 [INFO]   clang       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe
+10:54:54 [INFO]   csc         = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+10:54:54 [INFO]   csc4        = C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+10:54:54 [INFO]   emulator    = C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe
+10:54:54 [INFO]   ffmpeg      = D:\yh\tools\ffmpeg-9.0.2-essentials_build\bin\ffmpeg.exe
+10:54:54 [INFO]   git         = C:\Program Files\Git\cmd\git.exe
+10:54:54 [INFO]   java        = D:\yh\tools\jdk\bin\java.exe
+10:54:54 [INFO]   jdk         = D:\yh\tools\jdk
+10:54:54 [INFO]   makeappx    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makeappx.exe
+10:54:54 [INFO]   ndk         = D:\yh\tools\android-sdk\ndk\28.2.13676358
+10:54:54 [INFO]   netref      = C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+10:54:54 [INFO]   node        = C:\Program Files\nodejs\node.exe
+10:54:54 [INFO]   nuget       = D:\yh\tools\nuget\nuget.exe
+10:54:54 [INFO]   roslyn      = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+10:54:54 [INFO]   sdk         = D:\yh\tools\android-sdk
+10:54:54 [INFO]   sdkEmu      = C:\Users\<user>\AppData\Local\Android\Sdk
+10:54:54 [INFO]   sdkmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\sdkmanager.bat
+10:54:54 [INFO]   signtool    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+10:54:54 [INFO]   strip       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\llvm-strip.exe
+10:54:54 [OK] 00_probe_tools: OK 
+10:54:54 [STEP] 01_stage_and_unit_tests: RUN 
+10:54:55 [INFO] > node.exe D:\yh\aa005\stage\tools\build_native_data.js
+    library: 13 chapters, 611 articles; langs: 68 (272 keys, 0 filled from en/vi); changelog: 5
+10:54:56 [INFO]   library: 13 chapters, 611 articles; langs: 68 (272 keys, 0 filled from en/vi); changelog: 5
+10:54:56 [INFO] > node.exe D:\yh\aa005\stage\tools\tests\engine_test.js
+    Templates tested: 120 checks pass: 3893 fail: 72
+     FAIL Quốc Ấn 4 Giáp Tí Nam: exp Dậu got Tuất ; Canh Ngọ Nam: exp Tị got Thìn ; Đinh Sửu Nam: exp Mão got Dần
+     FAIL Thiên Việt 2 Mậu Thìn Nam: exp  got Sửu ; Canh Dần Nữ: exp  got Sửu
+     FAIL Lực Sĩ 2 Canh Ngọ Nam: exp Thân got Dậu ; Giáp Ngọ Nam: exp Thìn got Mão
+     FAIL Kình Dương 4 Canh Ngọ Nam: exp Thân got Dậu ; Quý Tị Nam: exp Dần got Sửu ; Giáp Ngọ Nam: exp Thìn got Mão
+     FAIL Thanh Long 2 Canh Ngọ Nam: exp Dậu got Tuất ; Canh Dần Nam: exp Dậu got Tuất
+     FAIL Tướng Quân 4 Canh Ngọ Nam: exp  got Tí ; Đinh Sửu Nam: exp Mão got Dần ; Canh Dần Nam: exp  got Tí
+     FAIL Tấu Thư 3 Canh Ngọ Nam: exp  got Sửu ; Canh Dần Nam: exp  got Sửu ; Canh Ngọ Nữ: exp Thìn got Mão
+     FAIL Lưu Hà 2 Canh Ngọ Nam: exp Thìn got Mão ; Canh Ngọ Nữ: exp Thìn got Mão
+     FAIL Đào Hoa 1 Canh Ngọ Nam: exp Thìn got Mão
+     FAIL Long Trì 3 Canh Ngọ Nam: exp Dậu got Tuất ; Canh Ngọ Nữ: exp Dậu got Tuất ; Quý Mùi Nữ: exp Tuất got Hợi
+     FAIL Kiếp Sát 4 Canh Ngọ Nam: exp Tuất got Hợi ; Canh Dần Nam: exp Tuất got Hợi ; Canh Dần Nữ: exp Tuất got Hợi
+     FAIL Phi Liêm 4 Canh Ngọ Nam: exp Mão got Dần ; Canh Dần Nam: exp Mão got Dần ; Canh Ngọ Nữ: exp Mão got Dần
+     FAIL Tiểu Hao 1 Canh Dần Nam: exp Tuất got Hợi
+     FAIL Điếu Khách 7 Canh Dần Nam: exp  got Tí ; Quý Mão Nam: exp Dần got Sửu ; Đinh Mão Nữ: exp Dần got Sửu
+     FAIL Quả Tú 12 Canh Dần Nam: exp  got Sửu ; Nhâm Thìn Nam: exp Dần got Sửu ; Quý Mão Nam: exp Dần got Sửu
+     FAIL Hồng Loan 2 Canh Dần Nam: exp  got Sửu ; Canh Ngọ Nữ: exp Thân got Dậu
+     FAIL Phá Toái 6 Nhâm Thìn Nam: exp Dần got Sửu ; Mậu Thìn Nữ: exp Dần got Sửu ; Canh Thìn Nữ: exp Dần got Sửu
+     FAIL Quan Phủ 1 Quý Tị Nam: exp Dần,Dậu got Sửu
+     FAIL Phục Binh 2 Canh Ngọ Nữ: exp Dậu got Tuất ; Canh Dần Nữ: exp Dậu got Tuất
+     FAIL Hỉ Thần 2 Canh Ngọ Nữ: exp  got Sửu ; Canh Dần Nữ: exp  got Sửu
+     FAIL Hoa Cái 1 Canh Ngọ Nữ: exp Dậu got Tuất
+     FAIL Thiên Khốc 1 Quý Mùi Nữ: exp Tuất got Hợi
+     FAIL Đại Hao 1 Canh Dần Nữ: exp Tuất got Hợi
+     FAIL Thái Tuế 1 Canh Dần Nữ: exp Mão got Dần
+    Ex Giáp Tí T3 giờ Mão: Mệnh Sửu Thân Mùi Hỏa Tị Linh Mùi
+    Ex2 dương nữ: Hỏa Hợi Linh Sửu
+    Thiên Hình T4: Tí Diêu: Thìn (sách: Tý, Thìn)
+    Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+10:54:56 [INFO]   Thiên Hình T4: Tí Diêu: Thìn (sách: Tý, Thìn) Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+10:54:56 [INFO] > node.exe D:\yh\aa005\stage\tools\tests\calendar_test.js
+    calendar_test: 18/18 passed
+10:54:56 [INFO]   calendar_test: 18/18 passed
+10:54:56 [INFO] > node.exe D:\yh\aa005\stage\tools\tests\i18n_test.js
+    languages complete: 68/68
+10:54:56 [INFO]   languages complete: 68/68
+10:54:56 [OK] 01_stage_and_unit_tests: OK 
+10:54:56 [STEP] 01b_native_crosscheck: RUN 
+10:54:56 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa005\crosscheck\cls D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa005\stage\tools\tests\native\Dump.java
+10:54:58 [INFO] > java.exe -cp D:\yh\aa005\crosscheck\cls Dump D:\yh\aa005\crosscheck\j_charts.json D:\yh\aa005\crosscheck\j_cal.json D:\yh\aa005\crosscheck\j_l2s.json
+10:54:59 [INFO] > node.exe D:\yh\aa005\stage\tools\tests\native\js_dump.js D:\yh\aa005\crosscheck\j_charts.json D:\yh\aa005\crosscheck\j_cal.json D:\yh\aa005\crosscheck\j_l2s.json
+    charts: 3000 compared, 3000 identical, 0 different
+    calendar days: 4000 compared, 4000 identical
+    lunar2solar: 1608 compared, 1608 identical
+10:55:00 [OK]   JS vs Java: charts: 3000 compared, 3000 identical, 0 different
+10:55:00 [OK]   JS vs Java: calendar days: 4000 compared, 4000 identical
+10:55:00 [OK]   JS vs Java: lunar2solar: 1608 compared, 1608 identical
+10:55:00 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa005\crosscheck\DumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa005\stage\src\windows\Core.cs D:\yh\aa005\stage\src\windows\Core2.cs D:\yh\aa005\stage\src\windows\Qr.cs D:\yh\aa005\stage\tools\tests\native\DumpCs.cs
+10:55:00 [INFO] > DumpCs.exe D:\yh\aa005\crosscheck\c_charts.json D:\yh\aa005\crosscheck\c_cal.json D:\yh\aa005\crosscheck\c_l2s.json D:\yh\aa005\crosscheck\c_qr.txt
+10:55:01 [OK]   C# vs Java (byte-identical): charts=identical, cal=identical, l2s=identical
+10:55:02 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa005\crosscheck\cls D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa005\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa005\stage\tools\tests\native\GlassDumpJ.java
+10:55:03 [INFO] > java.exe -cp D:\yh\aa005\crosscheck\cls GlassDumpJ D:\yh\aa005\crosscheck\g_j.bin
+10:55:03 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa005\crosscheck\GlassDumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa005\stage\src\windows\Core.cs D:\yh\aa005\stage\src\windows\Core2.cs D:\yh\aa005\stage\tools\tests\native\GlassDumpCs.cs
+10:55:04 [INFO] > GlassDumpCs.exe D:\yh\aa005\crosscheck\g_c.bin
+10:55:05 [OK]   Liquid Glass C# vs Java: identical (8828016 bytes, sha256 83543d2c1720420a)
+10:55:05 [OK] 01b_native_crosscheck: OK 
+10:55:05 [STEP] 20_android_emulator_and_devices: RUN 
+10:55:05 [INFO] > adb.exe start-server
+    adb devices | List of devices attached
+    adb devices | <device-serial>	device
+    adb devices | 
+10:55:06 [INFO]   device <device-serial> (SM-N960N, API 29, abis arm64-v8a,armeabi-v7a,armeabi) -> arm64-v8a
+    adb -s <device-serial> uninstall com.appliedastrology.tuvi | Success
+    adb -s <device-serial> install -g D:\yh\aa005\prev\AppliedAstrology-0.0.4-arm64-v8a.apk | Performing Streamed Install
+    adb -s <device-serial> install -g D:\yh\aa005\prev\AppliedAstrology-0.0.4-arm64-v8a.apk | Success
+10:55:55 [INFO]   gfx 0.0.4: frames=672 janky=7 (1.04%) p50=7ms p90=11ms p99=17ms
+    adb -s <device-serial> install -r -g D:\yh\aa005\android\AppliedAstrology-0.0.5-arm64-v8a.apk | Performing Streamed Install
+    adb -s <device-serial> install -r -g D:\yh\aa005\android\AppliedAstrology-0.0.5-arm64-v8a.apk | Success
+10:56:04 [OK]   upgrade test device_SM-N960N : prev=1 versionName=0.0.4 -> versionName=0.0.5 result=Success
+    adb -s <device-serial> shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Stopping: com.appliedastrology.tuvi
+    adb -s <device-serial> shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Starting: Intent { cmp=com.appliedastrology.tuvi/.MainActivity (has extras) }
+    adb -s <device-serial> shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Status: ok
+    adb -s <device-serial> shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | LaunchState: COLD
+    adb -s <device-serial> shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Activity: com.appliedastrology.tuvi/.MainActivity
+    adb -s <device-serial> shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | TotalTime: 556
+    adb -s <device-serial> shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | WaitTime: 563
+    adb -s <device-serial> shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Complete
+10:59:16 [INFO]   webview check device_SM-N960N : not checked (run-as unavailable on release build)
+    adb -s <device-serial> pull /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest D:\yh\aa005\reports\android\device_SM-N960N | /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest/: 58 files pulled, 0 skipped. 25.4 MB/s (40560100 bytes in 1.523s)
+    adb -s <device-serial> pull /sdcard/aa_test.mp4 D:\yh\aa005\reports\android\device_SM-N960N\android_test_video.mp4 | /sdcard/aa_test.mp4: 1 file pulled, 0 skipped. 33.7 MB/s (18720782 bytes in 0.529s)
+    adb -s <device-serial> pull /sdcard/aa_test_2.mp4 D:\yh\aa005\reports\android\device_SM-N960N\android_test_video_part2.mp4 | /sdcard/aa_test_2.mp4: 1 file pulled, 0 skipped. 33.2 MB/s (1985189 bytes in 0.057s)
+10:59:53 [INFO]   gfx 0.0.5: frames=673 janky=11 (1.63%) p50=7ms p90=12ms p99=17ms
+10:59:55 [OK]   SELFTEST device_SM-N960N: 52/52 passed
+10:59:55 [INFO]     PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+10:59:55 [INFO]     PASS 02_palace_detail related=4
+10:59:55 [INFO]     PASS 03_lunar_input solar=22/3/2023
+10:59:55 [INFO]     PASS 04_qr size=29
+10:59:55 [INFO]     PASS 05_png bytes=399630
+10:59:55 [INFO]     PASS 06_save_profile saved=1
+10:59:55 [INFO]     PASS 07_library_home chapters=13 articles=611
+10:59:55 [INFO]     PASS 08_library_chapter items=10
+10:59:55 [INFO]     PASS 09_reader chars=21432
+10:59:55 [INFO]     PASS 10_search results=300 native=true 511ms
+10:59:55 [INFO]     PASS 11_search_noaccent results=300
+10:59:55 [INFO]     PASS 12_assistant_overview chars=1379
+10:59:55 [INFO]     PASS 13_assistant_question chars=1322
+10:59:55 [INFO]     PASS 14_assistant_year chars=2330
+10:59:55 [INFO]     PASS 15_settings_theme ivory-light
+10:59:55 [INFO]     PASS 16_settings_language_en Settings
+10:59:55 [INFO]     PASS 17_settings_language_ja ライブラリ
+10:59:55 [INFO]     PASS 18_settings_font_layout 
+10:59:55 [INFO]     PASS 19_chart_list_layout 
+10:59:55 [INFO]     PASS 20_desktop_dex wide=true dex=false
+10:59:55 [INFO]     PASS 21_backup_export 
+10:59:55 [INFO]     PASS 22_backup_import royal-gold
+10:59:55 [INFO]     PASS 23_network_check 接続済み · 遅延: 374 ms
+IP: 14.163.142.75 · 場所: VN · PoP HKG · WARP は検出されません
+10:59:55 [INFO]     PASS 24_calendar_view days=30 today=17/11
+10:59:55 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+10:59:55 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+10:59:55 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+10:59:55 [INFO]     PASS 28_paper_background paper=vangchanh
+10:59:55 [INFO]     PASS 29_about_view current=about
+10:59:55 [INFO]     PASS 30_update_check latest=0.0.4 current=0.0.5 newer=false assets=16 asset=AppliedAstrology-0.0.4-arm64-v8a.apk
+10:59:55 [INFO]     PASS 31_update_download AppliedAstrology-0.0.4-arm64-v8a.apk done 3010273/3010273 7711ms 
+10:59:55 [INFO]     PASS 32_app_logs native=3843 chars
+10:59:55 [INFO]     PASS 33_error_report crash files=1 url=1742 chars
+10:59:55 [INFO]     PASS 34_safe_area nav 2475-2680 / root 2708 insets t=0 b=0 header.top=21 sdk=29
+10:59:55 [INFO]     PASS 35_language_fr_new Calendrier
+10:59:55 [INFO]     PASS 36_restore_defaults 
+10:59:55 [INFO]     PASS 37_glass_liquid blur=360x677 band=1384x211 a=255 ready=141ms render=8ms
+10:59:55 [INFO]     PASS 38_glass_frost frost
+10:59:55 [INFO]     PASS 39_glass_off off
+10:59:55 [INFO]     PASS 40_glass_sliders blur=30.0 refr=0.9 spec=0.8
+10:59:55 [INFO]     PASS 41_glass_bg_aurora aurora
+10:59:55 [INFO]     PASS 42_glass_reset bg=nebula blur=18
+10:59:55 [INFO]     PASS 43_native_no_webview webviews=0 engine=Native Android Views (no WebView)
+10:59:55 [INFO]     PASS 44_lang_all_68 68/68 
+10:59:55 [INFO]     PASS 45_glass_toggle off=true saved=true on=true i18n68=true mode=liquid
+10:59:55 [INFO]     PASS 46_perf_scroll frames=179 avg=16.9ms p90=16.7ms max=50.9ms jank(>33ms)=0% cards=124 redraws=1291/ticks=175
+10:59:55 [INFO]     PASS 47_perf_modal open=1ms (UI) bandReady=122ms render=88ms size=1342x2385
+10:59:55 [INFO]     PASS 48_perf_tabs max=77ms chart=56ms calendar=77ms library=74ms assistant=10ms saved=3ms settings=23ms about=12ms 
+10:59:55 [INFO]     PASS 49_perf_settings applySettings=48ms / 31ms bgBuild=170ms (luồng nền)
+10:59:55 [INFO]     PASS 50_glass_stability errors=0 bgReady=true band=true crashes=0 settle=389ms
+10:59:55 [INFO]     PASS 51_perf_memory heap=91/256 MB bands=58 frames=15
+10:59:55 [INFO]     PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 429ms
+10:59:55 [INFO]   AVDs: Medium_Phone_API_37.0, OOS_Android6_API23, YH_Android10_API29, YomiHub056_Phone_API34, YomiHub_TV_API34
+11:00:01 [INFO]   starting emulator Medium_Phone_API_37.0 on emulator-5580
+11:01:28 [INFO]   device emulator-5580 (sdk_gphone64_x86_64, API 37, abis x86_64,arm64-v8a) -> x86_64
+    adb -s emulator-5580 uninstall com.appliedastrology.tuvi | Success
+    adb -s emulator-5580 install -g D:\yh\aa005\prev\AppliedAstrology-0.0.4-x86_64.apk | Performing Streamed Install
+    adb -s emulator-5580 install -g D:\yh\aa005\prev\AppliedAstrology-0.0.4-x86_64.apk | Success
+11:01:54 [INFO]   gfx 0.0.4: frames=149 janky=148 (99.33%) p50=125ms p90=150ms p99=200ms
+    adb -s emulator-5580 install -r -g D:\yh\aa005\android\AppliedAstrology-0.0.5-x86_64.apk | Performing Streamed Install
+    adb -s emulator-5580 install -r -g D:\yh\aa005\android\AppliedAstrology-0.0.5-x86_64.apk | Success
+11:01:58 [OK]   upgrade test emulator_Medium_Phone_API_37.0 : prev=1 versionName=0.0.4 -> versionName=0.0.5 result=Success
+    adb -s emulator-5580 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Stopping: com.appliedastrology.tuvi
+    adb -s emulator-5580 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Starting: Intent { cmp=com.appliedastrology.tuvi/.MainActivity (has extras) }
+    adb -s emulator-5580 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Status: ok
+    adb -s emulator-5580 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | LaunchState: COLD
+    adb -s emulator-5580 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Activity: com.appliedastrology.tuvi/.MainActivity
+    adb -s emulator-5580 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | TotalTime: 2337
+    adb -s emulator-5580 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | WaitTime: 2356
+    adb -s emulator-5580 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Complete
+11:05:00 [INFO]   webview check emulator_Medium_Phone_API_37.0 : not checked (run-as unavailable on release build)
+    adb -s emulator-5580 pull /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest D:\yh\aa005\reports\android\emulator_Medium_Phone_API_37.0 | /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest/: 58 files pulled, 0 skipped. 38.2 MB/s (32580722 bytes in 0.813s)
+    adb -s emulator-5580 pull /sdcard/aa_test.mp4 D:\yh\aa005\reports\android\emulator_Medium_Phone_API_37.0\android_test_video.mp4 | /sdcard/aa_test.mp4: 1 file pulled, 0 skipped. 42.8 MB/s (8165996 bytes in 0.182s)
+11:05:36 [INFO]   gfx 0.0.5: frames=214 janky=211 (98.6%) p50=81ms p90=125ms p99=200ms
+11:05:38 [ERR]   SELFTEST emulator_Medium_Phone_API_37.0: 51/52 passed
+11:05:38 [INFO]     PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+11:05:38 [INFO]     PASS 02_palace_detail related=4
+11:05:38 [INFO]     PASS 03_lunar_input solar=22/3/2023
+11:05:38 [INFO]     PASS 04_qr size=29
+11:05:38 [INFO]     PASS 05_png bytes=401134
+11:05:38 [INFO]     PASS 06_save_profile saved=1
+11:05:38 [INFO]     PASS 07_library_home chapters=13 articles=611
+11:05:38 [INFO]     PASS 08_library_chapter items=10
+11:05:38 [INFO]     PASS 09_reader chars=21432
+11:05:38 [INFO]     PASS 10_search results=300 native=true 579ms
+11:05:38 [INFO]     PASS 11_search_noaccent results=300
+11:05:38 [INFO]     PASS 12_assistant_overview chars=1379
+11:05:38 [INFO]     PASS 13_assistant_question chars=1322
+11:05:38 [INFO]     PASS 14_assistant_year chars=2330
+11:05:38 [INFO]     PASS 15_settings_theme ivory-light
+11:05:38 [INFO]     PASS 16_settings_language_en Settings
+11:05:38 [INFO]     PASS 17_settings_language_ja ライブラリ
+11:05:38 [INFO]     PASS 18_settings_font_layout 
+11:05:38 [INFO]     PASS 19_chart_list_layout 
+11:05:38 [INFO]     PASS 20_desktop_dex wide=true dex=false
+11:05:38 [INFO]     PASS 21_backup_export 
+11:05:38 [INFO]     PASS 22_backup_import royal-gold
+11:05:38 [INFO]     PASS 23_network_check 接続済み · 遅延: 217 ms
+IP: 14.163.142.75 · 場所: VN · PoP HKG · WARP は検出されません
+11:05:38 [INFO]     PASS 24_calendar_view days=30 today=17/11
+11:05:38 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+11:05:38 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+11:05:38 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+11:05:38 [INFO]     PASS 28_paper_background paper=vangchanh
+11:05:38 [INFO]     PASS 29_about_view current=about
+11:05:38 [INFO]     PASS 30_update_check latest=0.0.4 current=0.0.5 newer=false assets=16 asset=AppliedAstrology-0.0.4-x86_64.apk
+11:05:38 [INFO]     PASS 31_update_download AppliedAstrology-0.0.4-x86_64.apk done 3010270/3010270 1405ms 
+11:05:38 [INFO]     PASS 32_app_logs native=3994 chars
+11:05:38 [INFO]     PASS 33_error_report crash files=1 url=1889 chars
+11:05:38 [INFO]     PASS 34_safe_area nav 2162-2316 / root 2400 insets t=63 b=63 header.top=79 sdk=37
+11:05:38 [INFO]     PASS 35_language_fr_new Calendrier
+11:05:38 [INFO]     PASS 36_restore_defaults 
+11:05:38 [INFO]     PASS 37_glass_liquid blur=270x600 band=1038x148 a=255 ready=187ms render=4ms
+11:05:38 [INFO]     PASS 38_glass_frost frost
+11:05:38 [INFO]     PASS 39_glass_off off
+11:05:38 [INFO]     PASS 40_glass_sliders blur=30.0 refr=0.9 spec=0.8
+11:05:38 [INFO]     PASS 41_glass_bg_aurora aurora
+11:05:38 [INFO]     PASS 42_glass_reset bg=nebula blur=18
+11:05:38 [INFO]     PASS 43_native_no_webview webviews=0 engine=Native Android Views (no WebView)
+11:05:38 [INFO]     PASS 44_lang_all_68 68/68 
+11:05:38 [INFO]     PASS 45_glass_toggle off=true saved=true on=true i18n68=true mode=liquid
+11:05:38 [INFO]     FAIL 46_perf_scroll frames=179 avg=72.3ms p90=116.7ms max=166.7ms jank(>33ms)=84% cards=124 redraws=1555/ticks=175
+11:05:38 [INFO]     PASS 47_perf_modal open=0ms (UI) bandReady=211ms render=45ms size=1006x2005
+11:05:38 [INFO]     PASS 48_perf_tabs max=25ms chart=12ms calendar=24ms library=25ms assistant=3ms saved=1ms settings=17ms about=7ms 
+11:05:38 [INFO]     PASS 49_perf_settings applySettings=23ms / 14ms bgBuild=178ms (luồng nền)
+11:05:38 [INFO]     PASS 50_glass_stability errors=0 bgReady=true band=true crashes=0 settle=807ms
+11:05:38 [INFO]     PASS 51_perf_memory heap=38/192 MB bands=61 frames=15
+11:05:38 [INFO]     PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 379ms
+11:05:46 [INFO]   starting emulator OOS_Android6_API23 on emulator-5582
+11:06:58 [INFO]   device emulator-5582 (Android SDK built for x86_64, API 23, abis x86_64,x86,) -> x86_64
+    adb -s emulator-5582 uninstall com.appliedastrology.tuvi | Success
+    adb -s emulator-5582 uninstall com.appliedastrology.tuvi | 
+    adb -s emulator-5582 install -g D:\yh\aa005\prev\AppliedAstrology-0.0.4-x86_64.apk | D:\yh\aa005\prev\AppliedAstrology-0.0.4-x86_64.apk: 1 file pushed, 0 skipped. 51.0 MB/s (3010270 bytes in 0.056s)
+    adb -s emulator-5582 install -g D:\yh\aa005\prev\AppliedAstrology-0.0.4-x86_64.apk | Performing Push Install
+    adb -s emulator-5582 install -g D:\yh\aa005\prev\AppliedAstrology-0.0.4-x86_64.apk | 	pkg: /data/local/tmp/AppliedAstrology-0.0.4-x86_64.apk
+    adb -s emulator-5582 install -g D:\yh\aa005\prev\AppliedAstrology-0.0.4-x86_64.apk | 
+    adb -s emulator-5582 install -g D:\yh\aa005\prev\AppliedAstrology-0.0.4-x86_64.apk | Success
+    adb -s emulator-5582 install -g D:\yh\aa005\prev\AppliedAstrology-0.0.4-x86_64.apk | 
+11:07:27 [INFO]   gfx 0.0.4: frames=337 janky=319 (94.66%) p50=ms p90=125ms p99=133ms
+    adb -s emulator-5582 install -r -g D:\yh\aa005\android\AppliedAstrology-0.0.5-x86_64.apk | D:\yh\aa005\android\AppliedAstrology-0.0.5-x86_64.apk: 1 file pushed, 0 skipped. 16.6 MB/s (2838238 bytes in 0.163s)
+    adb -s emulator-5582 install -r -g D:\yh\aa005\android\AppliedAstrology-0.0.5-x86_64.apk | Performing Push Install
+    adb -s emulator-5582 install -r -g D:\yh\aa005\android\AppliedAstrology-0.0.5-x86_64.apk | 	pkg: /data/local/tmp/AppliedAstrology-0.0.5-x86_64.apk
+    adb -s emulator-5582 install -r -g D:\yh\aa005\android\AppliedAstrology-0.0.5-x86_64.apk | 
+    adb -s emulator-5582 install -r -g D:\yh\aa005\android\AppliedAstrology-0.0.5-x86_64.apk | Success
+    adb -s emulator-5582 install -r -g D:\yh\aa005\android\AppliedAstrology-0.0.5-x86_64.apk | 
+11:07:28 [OK]   upgrade test emulator_OOS_Android6_API23 : prev=1 versionName=0.0.4 -> versionName=0.0.5 result=
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Stopping: com.appliedastrology.tuvi
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | 
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Starting: Intent { cmp=com.appliedastrology.tuvi/.MainActivity (has extras) }
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | 
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Status: ok
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | 
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Activity: com.appliedastrology.tuvi/.MainActivity
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | 
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | ThisTime: 1383
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | 
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | TotalTime: 1383
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | 
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | WaitTime: 1397
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | 
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | Complete
+    adb -s emulator-5582 shell am start -S -W -n com.appliedastrology.tuvi/.MainActivity --ez selftest true | 
+11:11:00 [INFO]   webview check emulator_OOS_Android6_API23 : not checked (run-as unavailable on release build)
+    adb -s emulator-5582 pull /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest D:\yh\aa005\reports\android\emulator_OOS_Android6_API23 | /sdcard/Android/data/com.appliedastrology.tuvi/files/selftest/: 58 files pulled, 0 skipped. 44.6 MB/s (18612232 bytes in 0.398s)
+    adb -s emulator-5582 pull /sdcard/aa_test.mp4 D:\yh\aa005\reports\android\emulator_OOS_Android6_API23\android_test_video.mp4 | /sdcard/aa_test.mp4: 1 file pulled, 0 skipped. 58.7 MB/s (6190657 bytes in 0.101s)
+    adb -s emulator-5582 pull /sdcard/aa_test_2.mp4 D:\yh\aa005\reports\android\emulator_OOS_Android6_API23\android_test_video_part2.mp4 | /sdcard/aa_test_2.mp4: 1 file pulled, 0 skipped. 21.1 MB/s (79327 bytes in 0.004s)
+11:11:37 [INFO]   gfx 0.0.5: frames=0 janky= (%) p50=ms p90=133ms p99=133ms
+11:11:39 [ERR]   SELFTEST emulator_OOS_Android6_API23: 49/52 passed
+11:11:39 [INFO]     PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+11:11:39 [INFO]     PASS 02_palace_detail related=4
+11:11:39 [INFO]     PASS 03_lunar_input solar=22/3/2023
+11:11:39 [INFO]     PASS 04_qr size=29
+11:11:39 [INFO]     PASS 05_png bytes=399377
+11:11:39 [INFO]     PASS 06_save_profile saved=1
+11:11:39 [INFO]     PASS 07_library_home chapters=13 articles=611
+11:11:39 [INFO]     PASS 08_library_chapter items=10
+11:11:39 [INFO]     PASS 09_reader chars=21432
+11:11:39 [INFO]     PASS 10_search results=300 native=true 567ms
+11:11:39 [INFO]     PASS 11_search_noaccent results=300
+11:11:39 [INFO]     PASS 12_assistant_overview chars=1379
+11:11:39 [INFO]     PASS 13_assistant_question chars=1322
+11:11:39 [INFO]     PASS 14_assistant_year chars=2330
+11:11:39 [INFO]     PASS 15_settings_theme ivory-light
+11:11:39 [INFO]     PASS 16_settings_language_en Settings
+11:11:39 [INFO]     PASS 17_settings_language_ja ライブラリ
+11:11:39 [INFO]     PASS 18_settings_font_layout 
+11:11:39 [INFO]     PASS 19_chart_list_layout 
+11:11:39 [INFO]     PASS 20_desktop_dex wide=true dex=false
+11:11:39 [INFO]     PASS 21_backup_export 
+11:11:39 [INFO]     PASS 22_backup_import royal-gold
+11:11:39 [INFO]     PASS 23_network_check 接続済み · 遅延: 193 ms
+IP: 14.163.142.75 · 場所: VN · PoP HKG · WARP は検出されません
+11:11:39 [INFO]     PASS 24_calendar_view days=30 today=17/11
+11:11:39 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+11:11:39 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+11:11:39 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+11:11:39 [INFO]     PASS 28_paper_background paper=vangchanh
+11:11:39 [INFO]     PASS 29_about_view current=about
+11:11:39 [INFO]     PASS 30_update_check latest=0.0.4 current=0.0.5 newer=false assets=16 asset=AppliedAstrology-0.0.4-x86_64.apk
+11:11:39 [INFO]     PASS 31_update_download AppliedAstrology-0.0.4-x86_64.apk done 3010270/3010270 2116ms 
+11:11:39 [INFO]     PASS 32_app_logs native=4003 chars
+11:11:39 [INFO]     PASS 33_error_report crash files=1 url=1775 chars
+11:11:39 [INFO]     PASS 34_safe_area nav 0-0 / root 1857 insets t=0 b=0 header.top=0 sdk=23
+11:11:39 [INFO]     PASS 35_language_fr_new Calendrier
+11:11:39 [INFO]     PASS 36_restore_defaults 
+11:11:39 [INFO]     FAIL 37_glass_liquid blur=270x464 band=pending ready=15008ms render=-1ms
+11:11:39 [INFO]     PASS 38_glass_frost frost
+11:11:39 [INFO]     PASS 39_glass_off off
+11:11:39 [INFO]     PASS 40_glass_sliders blur=30.0 refr=0.9 spec=0.8
+11:11:39 [INFO]     PASS 41_glass_bg_aurora aurora
+11:11:39 [INFO]     PASS 42_glass_reset bg=nebula blur=18
+11:11:39 [INFO]     PASS 43_native_no_webview webviews=0 engine=Native Android Views (no WebView)
+11:11:39 [INFO]     PASS 44_lang_all_68 68/68 
+11:11:39 [INFO]     PASS 45_glass_toggle off=true saved=true on=true i18n68=true mode=liquid
+11:11:39 [INFO]     PASS 46_perf_scroll frames=179 avg=18.4ms p90=19.3ms max=29.4ms jank(>33ms)=0% cards=124 redraws=0/ticks=0
+11:11:39 [INFO]     FAIL 47_perf_modal open=0ms (UI) bandReady=15067ms render=-1ms size=0x0
+11:11:39 [INFO]     PASS 48_perf_tabs max=16ms chart=7ms calendar=9ms library=15ms assistant=3ms saved=1ms settings=16ms about=11ms 
+11:11:39 [INFO]     PASS 49_perf_settings applySettings=42ms / 37ms bgBuild=79ms (luồng nền)
+11:11:39 [INFO]     FAIL 50_glass_stability errors=0 bgReady=true band=false crashes=0 settle=15050ms
+11:11:39 [INFO]     PASS 51_perf_memory heap=42/512 MB bands=0 frames=15
+11:11:39 [INFO]     PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 823ms
+11:11:47 [OK] 20_android_emulator_and_devices: OK 
+11:11:47 [STEP] 21_windows_tests: RUN 
+11:14:19 [ERR]   SELFTEST portable_native: 51/52 passed (Native WinForms + GDI+ (no WebView2/IE))
+11:14:19 [INFO]     PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+11:14:19 [INFO]     PASS 02_palace_detail related=4
+11:14:19 [INFO]     PASS 03_lunar_input solar=22/3/2023
+11:14:19 [INFO]     PASS 04_qr size=29
+11:14:19 [INFO]     PASS 05_png bytes=203687
+11:14:19 [INFO]     PASS 06_save_profile saved=1
+11:14:19 [INFO]     PASS 07_library_home chapters=13 articles=611
+11:14:19 [INFO]     PASS 08_library_chapter items=10
+11:14:19 [INFO]     PASS 09_reader chars=21432
+11:14:19 [INFO]     PASS 10_search results=599 2309ms
+11:14:19 [INFO]     PASS 11_search_noaccent results=604
+11:14:19 [INFO]     PASS 12_assistant_overview chars=1379
+11:14:19 [INFO]     PASS 13_assistant_question chars=1322
+11:14:19 [INFO]     PASS 14_assistant_year chars=2330
+11:14:19 [INFO]     PASS 15_settings_theme ivory-light
+11:14:19 [INFO]     PASS 16_settings_language_en Settings
+11:14:19 [INFO]     PASS 17_settings_language_ja ライブラリ
+11:14:19 [INFO]     PASS 18_settings_font_layout 
+11:14:19 [INFO]     PASS 19_chart_list_layout 
+11:14:19 [INFO]     PASS 20_desktop_dex desktop=True
+11:14:19 [INFO]     PASS 21_backup_export 
+11:14:19 [INFO]     PASS 22_backup_import royal-gold
+11:14:19 [INFO]     PASS 23_network_check 接続済み · 遅延: 278 ms
+IP: 14.163.142.75 · 場所: VN · PoP HKG · WARP は検出されません
+11:14:19 [INFO]     PASS 24_calendar_view days=30 today=17/11
+11:14:19 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+11:14:19 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+11:14:19 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+11:14:19 [INFO]     PASS 28_paper_background paper=vangchanh
+11:14:19 [INFO]     PASS 29_about_view current=about
+11:14:19 [INFO]     PASS 30_update_check latest=0.0.4 current=0.0.5 newer=False assets=16 asset=AppliedAstrology-0.0.4-windows-portable.zip
+11:14:19 [INFO]     PASS 31_update_download AppliedAstrology-0.0.4-windows-portable.zip done 2850092/2850092 1402ms 
+11:14:19 [INFO]     PASS 32_app_logs native=4016 chars
+11:14:19 [INFO]     PASS 33_error_report crash files=1 url=1187 chars
+11:14:19 [INFO]     PASS 34_safe_area client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}
+11:14:19 [INFO]     PASS 35_language_fr_new Calendrier
+11:14:19 [INFO]     PASS 36_restore_defaults 
+11:14:19 [INFO]     PASS 37_glass_liquid blur=480x272 header={Width=1248, Height=78}
+11:14:19 [INFO]     PASS 38_glass_frost frost
+11:14:19 [INFO]     PASS 39_glass_off off
+11:14:19 [INFO]     PASS 40_glass_sliders blur=30 refr=0,9 spec=0,8
+11:14:19 [INFO]     PASS 41_glass_bg_aurora aurora
+11:14:19 [INFO]     PASS 42_glass_reset bg=nebula blur=18
+11:14:19 [INFO]     PASS 43_native_no_webview webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) process=AppliedAstrology
+11:14:19 [INFO]     PASS 44_lang_all_68 68/68 
+11:14:19 [INFO]     PASS 45_glass_toggle off=True saved=True on=True i18n68=True mode=liquid
+11:14:19 [INFO]     FAIL 46_perf_scroll frames=60 avg=144.7ms p90=168.1ms max=196.0ms bgBuilds=469 range=11698px
+11:14:19 [INFO]     PASS 47_perf_modal open+paint=177ms size=620x712 liquid=True
+11:14:19 [INFO]     PASS 48_perf_tabs max=1855ms chart=244ms calendar=627ms library=1855ms assistant=198ms saved=73ms settings=291ms about=259ms 
+11:14:19 [INFO]     PASS 49_perf_settings applySettings=321ms/303ms resize=513ms nebula=30ms builds=10
+11:14:19 [INFO]     PASS 50_glass_stability errors=0 mode=liquid crashes=0 liquidBuilds=51
+11:14:19 [INFO]     PASS 51_perf_memory managed=36MB workingSet=150MB private=119MB bgBuilds=1471
+11:14:19 [INFO]     PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 676ms
+11:16:44 [ERR]   SELFTEST portable_compat_win7: 51/52 passed (Native WinForms + GDI+ (no WebView2/IE) [compat win7])
+11:16:44 [INFO]     PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+11:16:44 [INFO]     PASS 02_palace_detail related=4
+11:16:44 [INFO]     PASS 03_lunar_input solar=22/3/2023
+11:16:44 [INFO]     PASS 04_qr size=29
+11:16:44 [INFO]     PASS 05_png bytes=203687
+11:16:44 [INFO]     PASS 06_save_profile saved=2
+11:16:44 [INFO]     PASS 07_library_home chapters=13 articles=611
+11:16:44 [INFO]     PASS 08_library_chapter items=10
+11:16:44 [INFO]     PASS 09_reader chars=21432
+11:16:44 [INFO]     PASS 10_search results=599 2232ms
+11:16:44 [INFO]     PASS 11_search_noaccent results=604
+11:16:44 [INFO]     PASS 12_assistant_overview chars=1379
+11:16:44 [INFO]     PASS 13_assistant_question chars=1322
+11:16:44 [INFO]     PASS 14_assistant_year chars=2330
+11:16:44 [INFO]     PASS 15_settings_theme ivory-light
+11:16:44 [INFO]     PASS 16_settings_language_en Settings
+11:16:44 [INFO]     PASS 17_settings_language_ja ライブラリ
+11:16:44 [INFO]     PASS 18_settings_font_layout 
+11:16:44 [INFO]     PASS 19_chart_list_layout 
+11:16:44 [INFO]     PASS 20_desktop_dex desktop=True
+11:16:44 [INFO]     PASS 21_backup_export 
+11:16:44 [INFO]     PASS 22_backup_import royal-gold
+11:16:44 [INFO]     PASS 23_network_check 接続済み · 遅延: 503 ms
+IP: 14.163.142.75 · 場所: VN · PoP HKG · WARP は検出されません
+11:16:44 [INFO]     PASS 24_calendar_view days=30 today=17/11
+11:16:44 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+11:16:44 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+11:16:44 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+11:16:44 [INFO]     PASS 28_paper_background paper=vangchanh
+11:16:44 [INFO]     PASS 29_about_view current=about
+11:16:44 [INFO]     PASS 30_update_check latest=0.0.4 current=0.0.5 newer=False assets=16 asset=AppliedAstrology-0.0.4-windows-portable.zip
+11:16:44 [INFO]     PASS 31_update_download AppliedAstrology-0.0.4-windows-portable.zip done 2850092/2850092 1405ms 
+11:16:44 [INFO]     PASS 32_app_logs native=10496 chars
+11:16:44 [INFO]     PASS 33_error_report crash files=1 url=1209 chars
+11:16:44 [INFO]     PASS 34_safe_area client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}
+11:16:44 [INFO]     PASS 35_language_fr_new Calendrier
+11:16:44 [INFO]     PASS 36_restore_defaults 
+11:16:44 [INFO]     PASS 37_glass_liquid blur=480x272 header={Width=1248, Height=78}
+11:16:44 [INFO]     PASS 38_glass_frost frost
+11:16:44 [INFO]     PASS 39_glass_off off
+11:16:44 [INFO]     PASS 40_glass_sliders blur=30 refr=0,9 spec=0,8
+11:16:44 [INFO]     PASS 41_glass_bg_aurora aurora
+11:16:44 [INFO]     PASS 42_glass_reset bg=nebula blur=18
+11:16:44 [INFO]     PASS 43_native_no_webview webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) [compat win7] process=AppliedAstrology
+11:16:44 [INFO]     PASS 44_lang_all_68 68/68 
+11:16:44 [INFO]     PASS 45_glass_toggle off=True saved=True on=True i18n68=True mode=liquid
+11:16:44 [INFO]     FAIL 46_perf_scroll frames=60 avg=144.6ms p90=171.7ms max=203.5ms bgBuilds=469 range=11698px
+11:16:44 [INFO]     PASS 47_perf_modal open+paint=181ms size=620x712 liquid=True
+11:16:44 [INFO]     PASS 48_perf_tabs max=1770ms chart=249ms calendar=608ms library=1770ms assistant=227ms saved=74ms settings=291ms about=251ms 
+11:16:44 [INFO]     PASS 49_perf_settings applySettings=305ms/305ms resize=500ms nebula=26ms builds=10
+11:16:44 [INFO]     PASS 50_glass_stability errors=0 mode=liquid crashes=0 liquidBuilds=51
+11:16:44 [INFO]     PASS 51_perf_memory managed=36MB workingSet=151MB private=120MB bgBuilds=1474
+11:16:44 [INFO]     PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 731ms
+11:16:50 [OK]   loaded modules: 79, browser modules: none
+11:16:51 [INFO]   previous Setup.exe 0.0.4 installed: file version 0.0.4.0
+11:16:52 [OK]   Setup.exe /S exit 0; installed: True; file version after upgrade: 0.0.5.0
+11:19:20 [ERR]   SELFTEST setup_exe_installed: 51/52 passed (Native WinForms + GDI+ (no WebView2/IE))
+11:19:20 [INFO]     PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+11:19:20 [INFO]     PASS 02_palace_detail related=4
+11:19:20 [INFO]     PASS 03_lunar_input solar=22/3/2023
+11:19:20 [INFO]     PASS 04_qr size=29
+11:19:20 [INFO]     PASS 05_png bytes=203687
+11:19:20 [INFO]     PASS 06_save_profile saved=27
+11:19:20 [INFO]     PASS 07_library_home chapters=13 articles=611
+11:19:20 [INFO]     PASS 08_library_chapter items=10
+11:19:20 [INFO]     PASS 09_reader chars=21432
+11:19:20 [INFO]     PASS 10_search results=599 2408ms
+11:19:20 [INFO]     PASS 11_search_noaccent results=604
+11:19:20 [INFO]     PASS 12_assistant_overview chars=1379
+11:19:20 [INFO]     PASS 13_assistant_question chars=1322
+11:19:20 [INFO]     PASS 14_assistant_year chars=2330
+11:19:20 [INFO]     PASS 15_settings_theme ivory-light
+11:19:20 [INFO]     PASS 16_settings_language_en Settings
+11:19:20 [INFO]     PASS 17_settings_language_ja ライブラリ
+11:19:20 [INFO]     PASS 18_settings_font_layout 
+11:19:20 [INFO]     PASS 19_chart_list_layout 
+11:19:20 [INFO]     PASS 20_desktop_dex desktop=True
+11:19:20 [INFO]     PASS 21_backup_export 
+11:19:20 [INFO]     PASS 22_backup_import royal-gold
+11:19:20 [INFO]     PASS 23_network_check 接続済み · 遅延: 273 ms
+IP: 14.163.142.75 · 場所: VN · PoP HKG · WARP は検出されません
+11:19:20 [INFO]     PASS 24_calendar_view days=30 today=17/11
+11:19:20 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+11:19:20 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+11:19:20 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+11:19:20 [INFO]     PASS 28_paper_background paper=vangchanh
+11:19:20 [INFO]     PASS 29_about_view current=about
+11:19:20 [INFO]     PASS 30_update_check latest=0.0.4 current=0.0.5 newer=False assets=16 asset=AppliedAstrology-0.0.4-windows-Setup.exe
+11:19:20 [INFO]     PASS 31_update_download AppliedAstrology-0.0.4-windows-Setup.exe done 2871184/2871184 1410ms 
+11:19:20 [INFO]     PASS 32_app_logs native=160000 chars
+11:19:20 [INFO]     PASS 33_error_report crash files=1 url=1181 chars
+11:19:20 [INFO]     PASS 34_safe_area client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}
+11:19:20 [INFO]     PASS 35_language_fr_new Calendrier
+11:19:20 [INFO]     PASS 36_restore_defaults 
+11:19:20 [INFO]     PASS 37_glass_liquid blur=480x272 header={Width=1248, Height=78}
+11:19:20 [INFO]     PASS 38_glass_frost frost
+11:19:20 [INFO]     PASS 39_glass_off off
+11:19:20 [INFO]     PASS 40_glass_sliders blur=30 refr=0,9 spec=0,8
+11:19:20 [INFO]     PASS 41_glass_bg_aurora aurora
+11:19:20 [INFO]     PASS 42_glass_reset bg=nebula blur=18
+11:19:20 [INFO]     PASS 43_native_no_webview webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) process=AppliedAstrology
+11:19:20 [INFO]     PASS 44_lang_all_68 68/68 
+11:19:20 [INFO]     PASS 45_glass_toggle off=True saved=True on=True i18n68=True mode=liquid
+11:19:20 [INFO]     FAIL 46_perf_scroll frames=60 avg=143.6ms p90=174.8ms max=195.7ms bgBuilds=469 range=11698px
+11:19:20 [INFO]     PASS 47_perf_modal open+paint=173ms size=620x712 liquid=True
+11:19:20 [INFO]     PASS 48_perf_tabs max=1820ms chart=232ms calendar=579ms library=1820ms assistant=196ms saved=387ms settings=236ms about=252ms 
+11:19:20 [INFO]     PASS 49_perf_settings applySettings=386ms/327ms resize=417ms nebula=29ms builds=10
+11:19:20 [INFO]     PASS 50_glass_stability errors=0 mode=liquid crashes=0 liquidBuilds=51
+11:19:20 [INFO]     PASS 51_perf_memory managed=36MB workingSet=151MB private=120MB bgBuilds=1499
+11:19:20 [INFO]     PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 651ms
+11:19:20 [INFO]   legacy 0.0.3 files removed after upgrade: web=True runtimes=True WebView2 dll=True
+11:19:28 [INFO]   uninstall: folder removed = True; ARP key removed = True
+11:19:31 [INFO]   msiexec /i exit 0
+11:21:59 [ERR]   SELFTEST msi_x64: 51/52 passed (Native WinForms + GDI+ (no WebView2/IE))
+11:21:59 [INFO]     PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+11:21:59 [INFO]     PASS 02_palace_detail related=4
+11:21:59 [INFO]     PASS 03_lunar_input solar=22/3/2023
+11:21:59 [INFO]     PASS 04_qr size=29
+11:21:59 [INFO]     PASS 05_png bytes=203687
+11:21:59 [INFO]     PASS 06_save_profile saved=28
+11:21:59 [INFO]     PASS 07_library_home chapters=13 articles=611
+11:21:59 [INFO]     PASS 08_library_chapter items=10
+11:21:59 [INFO]     PASS 09_reader chars=21432
+11:21:59 [INFO]     PASS 10_search results=599 2296ms
+11:21:59 [INFO]     PASS 11_search_noaccent results=604
+11:21:59 [INFO]     PASS 12_assistant_overview chars=1379
+11:21:59 [INFO]     PASS 13_assistant_question chars=1322
+11:21:59 [INFO]     PASS 14_assistant_year chars=2330
+11:21:59 [INFO]     PASS 15_settings_theme ivory-light
+11:21:59 [INFO]     PASS 16_settings_language_en Settings
+11:21:59 [INFO]     PASS 17_settings_language_ja ライブラリ
+11:21:59 [INFO]     PASS 18_settings_font_layout 
+11:21:59 [INFO]     PASS 19_chart_list_layout 
+11:21:59 [INFO]     PASS 20_desktop_dex desktop=True
+11:21:59 [INFO]     PASS 21_backup_export 
+11:21:59 [INFO]     PASS 22_backup_import royal-gold
+11:21:59 [INFO]     PASS 23_network_check 接続済み · 遅延: 184 ms
+IP: 14.163.142.75 · 場所: VN · PoP HKG · WARP は検出されません
+11:21:59 [INFO]     PASS 24_calendar_view days=30 today=17/11
+11:21:59 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+11:21:59 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+11:21:59 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+11:21:59 [INFO]     PASS 28_paper_background paper=vangchanh
+11:21:59 [INFO]     PASS 29_about_view current=about
+11:21:59 [INFO]     PASS 30_update_check latest=0.0.4 current=0.0.5 newer=False assets=16 asset=AppliedAstrology-0.0.4-windows-x64.msi
+11:21:59 [INFO]     PASS 31_update_download AppliedAstrology-0.0.4-windows-x64.msi done 2138112/2138112 1416ms 
+11:21:59 [INFO]     PASS 32_app_logs native=160000 chars
+11:21:59 [INFO]     PASS 33_error_report crash files=1 url=1177 chars
+11:21:59 [INFO]     PASS 34_safe_area client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}
+11:21:59 [INFO]     PASS 35_language_fr_new Calendrier
+11:21:59 [INFO]     PASS 36_restore_defaults 
+11:21:59 [INFO]     PASS 37_glass_liquid blur=480x272 header={Width=1248, Height=78}
+11:21:59 [INFO]     PASS 38_glass_frost frost
+11:21:59 [INFO]     PASS 39_glass_off off
+11:21:59 [INFO]     PASS 40_glass_sliders blur=30 refr=0,9 spec=0,8
+11:21:59 [INFO]     PASS 41_glass_bg_aurora aurora
+11:21:59 [INFO]     PASS 42_glass_reset bg=nebula blur=18
+11:21:59 [INFO]     PASS 43_native_no_webview webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) process=AppliedAstrology
+11:21:59 [INFO]     PASS 44_lang_all_68 68/68 
+11:21:59 [INFO]     PASS 45_glass_toggle off=True saved=True on=True i18n68=True mode=liquid
+11:21:59 [INFO]     FAIL 46_perf_scroll frames=60 avg=143.0ms p90=173.5ms max=205.9ms bgBuilds=469 range=11698px
+11:21:59 [INFO]     PASS 47_perf_modal open+paint=197ms size=620x712 liquid=True
+11:21:59 [INFO]     PASS 48_perf_tabs max=1823ms chart=272ms calendar=609ms library=1823ms assistant=200ms saved=397ms settings=269ms about=214ms 
+11:21:59 [INFO]     PASS 49_perf_settings applySettings=245ms/309ms resize=468ms nebula=33ms builds=10
+11:21:59 [INFO]     PASS 50_glass_stability errors=0 mode=liquid crashes=0 liquidBuilds=51
+11:21:59 [INFO]     PASS 51_perf_memory managed=36MB workingSet=147MB private=116MB bgBuilds=1501
+11:21:59 [INFO]     PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 686ms
+11:22:01 [INFO]   msiexec /x exit 0
+11:22:02 [INFO]   (LocalMachine\TrustedPeople needs admin - trying user install)
+11:22:07 [ERR]   signed bundle install failed (Deployment failed with HRESULT: 0x80073CF0, Package could not be opened.
+
+error 0x800B0109: The root certificate of the signature in the app package or bundle must be trusted.
+
+NOTE: For additional information, look for [ActivityId] 85e0cfc2-7638-0004-409c-24863876dd01 in the Event Log or use the command line Get-AppPackageLog -ActivityID 85e0cfc2-7638-0004-409c-24863876dd01
+); trying developer-mode registration of the x64 layout
+11:22:10 [INFO]   appx installed: AppliedAstrology.TuViUngDung_0.0.5.0_x64__5ttbhtpmk0d5g
+11:24:32 [ERR]   SELFTEST appxbundle: 51/52
+11:24:37 [OK] 21_windows_tests: OK 
+11:24:37 [STEP] 22_test_report: RUN 
+11:24:37 [OK] 22_test_report: OK 
+11:24:37 [OK] === ALL DONE ===

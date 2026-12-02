@@ -1,0 +1,395 @@
+﻿11:12:27 [INFO] === Yomi-Applied Astrology 0.0.7 build started. Repo: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi) ===
+11:12:28 [STEP] 00_probe_tools: RUN 
+11:13:41 [INFO]   adb         = D:\yh\tools\android-sdk\platform-tools\adb.exe
+11:13:41 [INFO]   androidJar  = D:\yh\tools\android-sdk\platforms\android-35\android.jar
+11:13:41 [INFO]   avdmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\avdmanager.bat
+11:13:41 [INFO]   bt          = D:\yh\tools\android-sdk\build-tools\36.0.0
+11:13:41 [INFO]   clang       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe
+11:13:41 [INFO]   csc         = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+11:13:41 [INFO]   csc4        = C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+11:13:41 [INFO]   emulator    = C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe
+11:13:41 [INFO]   ffmpeg      = D:\yh\tools\ffmpeg-9.0.2-essentials_build\bin\ffmpeg.exe
+11:13:41 [INFO]   git         = C:\Program Files\Git\cmd\git.exe
+11:13:41 [INFO]   java        = D:\yh\tools\jdk\bin\java.exe
+11:13:41 [INFO]   jdk         = D:\yh\tools\jdk
+11:13:41 [INFO]   makeappx    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makeappx.exe
+11:13:41 [INFO]   ndk         = D:\yh\tools\android-sdk\ndk\28.2.13676358
+11:13:41 [INFO]   netref      = C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+11:13:41 [INFO]   node        = C:\Program Files\nodejs\node.exe
+11:13:41 [INFO]   nuget       = D:\yh\tools\nuget\nuget.exe
+11:13:41 [INFO]   roslyn      = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+11:13:41 [INFO]   sdk         = D:\yh\tools\android-sdk
+11:13:41 [INFO]   sdkEmu      = C:\Users\<user>\AppData\Local\Android\Sdk
+11:13:41 [INFO]   sdkmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\sdkmanager.bat
+11:13:41 [INFO]   signtool    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+11:13:41 [INFO]   strip       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\llvm-strip.exe
+11:13:41 [OK] 00_probe_tools: OK 
+11:13:41 [STEP] 01_stage_and_unit_tests: RUN 
+11:13:53 [INFO] > node.exe D:\yh\aa007\stage\tools\build_native_data.js
+    library: 13 chapters, 611 articles; langs: 68 (273 keys, 0 filled from en/vi); changelog: 7
+11:13:54 [INFO]   library: 13 chapters, 611 articles; langs: 68 (273 keys, 0 filled from en/vi); changelog: 7
+11:13:54 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\engine_test.js
+    Templates tested: 120 checks pass: 3893 fail: 72
+     FAIL Quß╗æc ß║ñn 4 Gi├íp T├¡ Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nam: exp Tß╗ï got Th├¼n ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn
+     FAIL Thi├¬n Viß╗çt 2 Mß║¡u Th├¼n Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Lß╗▒c S─⌐ 2 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL K├¼nh D╞░╞íng 4 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Qu├╜ Tß╗ï Nam: exp Dß║ºn got Sß╗¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Thanh Long 2 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nam: exp Dß║¡u got Tuß║Ñt
+     FAIL T╞░ß╗¢ng Qu├ón 4 Canh Ngß╗ì Nam: exp  got T├¡ ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp  got T├¡
+     FAIL Tß║Ñu Th╞░ 3 Canh Ngß╗ì Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL L╞░u H├á 2 Canh Ngß╗ì Nam: exp Th├¼n got M├úo ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL ─É├áo Hoa 1 Canh Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Long Tr├¼ 3 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Kiß║┐p S├ít 4 Canh Ngß╗ì Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Phi Li├¬m 4 Canh Ngß╗ì Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp M├úo got Dß║ºn ; Canh Ngß╗ì Nß╗»: exp M├úo got Dß║ºn
+     FAIL Tiß╗âu Hao 1 Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éiß║┐u Kh├ích 7 Canh Dß║ºn Nam: exp  got T├¡ ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u ; ─Éinh M├úo Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quß║ú T├║ 12 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u
+     FAIL Hß╗ông Loan 2 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├ón got Dß║¡u
+     FAIL Ph├í To├íi 6 Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Mß║¡u Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u ; Canh Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quan Phß╗º 1 Qu├╜ Tß╗ï Nam: exp Dß║ºn,Dß║¡u got Sß╗¡u
+     FAIL Phß╗Ñc Binh 2 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Hß╗ë Thß║ºn 2 Canh Ngß╗ì Nß╗»: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Hoa C├íi 1 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Thi├¬n Khß╗æc 1 Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éß║íi Hao 1 Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Th├íi Tuß║┐ 1 Canh Dß║ºn Nß╗»: exp M├úo got Dß║ºn
+    Ex Gi├íp T├¡ T3 giß╗¥ M├úo: Mß╗çnh Sß╗¡u Th├ón M├╣i Hß╗Åa Tß╗ï Linh M├╣i
+    Ex2 d╞░╞íng nß╗»: Hß╗Åa Hß╗úi Linh Sß╗¡u
+    Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n)
+    Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+11:13:54 [INFO]   Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n) Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+11:13:54 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\calendar_test.js
+    calendar_test: 18/18 passed
+11:13:54 [INFO]   calendar_test: 18/18 passed
+11:13:54 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\i18n_test.js
+    languages complete: 68/68
+11:13:55 [INFO]   languages complete: 68/68
+11:13:55 [OK] 01_stage_and_unit_tests: OK 
+11:13:55 [STEP] 01b_native_crosscheck: RUN 
+11:13:55 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa007\crosscheck\cls D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa007\stage\tools\tests\native\Dump.java
+11:14:01 [INFO] > java.exe -cp D:\yh\aa007\crosscheck\cls Dump D:\yh\aa007\crosscheck\j_charts.json D:\yh\aa007\crosscheck\j_cal.json D:\yh\aa007\crosscheck\j_l2s.json
+11:14:02 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\native\js_dump.js D:\yh\aa007\crosscheck\j_charts.json D:\yh\aa007\crosscheck\j_cal.json D:\yh\aa007\crosscheck\j_l2s.json
+    charts: 3000 compared, 3000 identical, 0 different
+    calendar days: 4000 compared, 4000 identical
+    lunar2solar: 1608 compared, 1608 identical
+11:14:03 [OK]   JS vs Java: charts: 3000 compared, 3000 identical, 0 different
+11:14:03 [OK]   JS vs Java: calendar days: 4000 compared, 4000 identical
+11:14:03 [OK]   JS vs Java: lunar2solar: 1608 compared, 1608 identical
+11:14:03 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa007\crosscheck\DumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa007\stage\src\windows\Core.cs D:\yh\aa007\stage\src\windows\Core2.cs D:\yh\aa007\stage\src\windows\Qr.cs D:\yh\aa007\stage\tools\tests\native\DumpCs.cs
+11:14:09 [INFO] > DumpCs.exe D:\yh\aa007\crosscheck\c_charts.json D:\yh\aa007\crosscheck\c_cal.json D:\yh\aa007\crosscheck\c_l2s.json D:\yh\aa007\crosscheck\c_qr.txt
+11:14:11 [OK]   C# vs Java (byte-identical): charts=identical, cal=identical, l2s=identical
+11:14:11 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa007\crosscheck\cls D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa007\stage\tools\tests\native\GlassDumpJ.java
+11:14:12 [INFO] > java.exe -cp D:\yh\aa007\crosscheck\cls GlassDumpJ D:\yh\aa007\crosscheck\g_j.bin
+11:14:13 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa007\crosscheck\GlassDumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa007\stage\src\windows\Core.cs D:\yh\aa007\stage\src\windows\Core2.cs D:\yh\aa007\stage\tools\tests\native\GlassDumpCs.cs
+11:14:20 [INFO] > GlassDumpCs.exe D:\yh\aa007\crosscheck\g_c.bin
+11:14:20 [OK]   Liquid Glass C# vs Java: identical (8828016 bytes, sha256 83543d2c1720420a)
+11:14:20 [OK] 01b_native_crosscheck: OK 
+11:14:20 [STEP] 21_windows_tests: RUN 
+11:14:20 [INFO]   waiting 30 s for the machine to settle before Windows timing
+11:17:14 [ERR]   SELFTEST portable_native: 55/56 passed (Native WinForms + GDI+ (no WebView2/IE))
+11:17:14 [INFO]     PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+11:17:14 [INFO]     PASS 02_palace_detail related=4
+11:17:14 [INFO]     PASS 03_lunar_input solar=22/3/2023
+11:17:14 [INFO]     PASS 04_qr size=29
+11:17:14 [INFO]     PASS 05_png bytes=203670
+11:17:14 [INFO]     PASS 06_save_profile saved=1
+11:17:14 [INFO]     PASS 07_library_home chapters=13 articles=611
+11:17:14 [INFO]     PASS 08_library_chapter items=10
+11:17:14 [INFO]     PASS 09_reader chars=21432
+11:17:14 [INFO]     PASS 10_search results=599 568ms
+11:17:14 [INFO]     PASS 11_search_noaccent results=604
+11:17:14 [INFO]     PASS 12_assistant_overview chars=1379
+11:17:14 [INFO]     PASS 13_assistant_question chars=1322
+11:17:14 [INFO]     PASS 14_assistant_year chars=2330
+11:17:14 [INFO]     PASS 15_settings_theme ivory-light
+11:17:14 [INFO]     PASS 16_settings_language_en Settings
+11:17:14 [INFO]     PASS 17_settings_language_ja ライブラリ
+11:17:14 [INFO]     PASS 18_settings_font_layout 
+11:17:14 [INFO]     PASS 19_chart_list_layout 
+11:17:14 [INFO]     PASS 20_desktop_dex desktop=True
+11:17:14 [INFO]     PASS 21_backup_export 
+11:17:14 [INFO]     PASS 22_backup_import royal-gold
+11:17:14 [INFO]     PASS 23_no_network_tools networkCard=removed
+11:17:14 [INFO]     PASS 24_calendar_view days=30 today=26/11 detail=439 groups=0-179@0,197-376@0
+11:17:14 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+11:17:14 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+11:17:14 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+11:17:14 [INFO]     PASS 28_paper_background paper=vangchanh
+11:17:14 [INFO]     PASS 29_about_view current=about
+11:17:14 [INFO]     PASS 30_update_check latest=0.0.6 current=0.0.7 newer=False assets=18 asset=AppliedAstrology-0.0.6-windows-portable.zip
+11:17:14 [INFO]     PASS 31_update_download AppliedAstrology-0.0.6-windows-portable.zip done 2681917/2681917 2104ms 
+11:17:14 [INFO]     PASS 32_app_logs native=4033 chars
+11:17:14 [INFO]     PASS 33_error_report crash files=1 url=1199 chars
+11:17:14 [INFO]     PASS 34_safe_area client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}
+11:17:14 [INFO]     PASS 35_language_fr_new Calendrier
+11:17:14 [INFO]     PASS 36_restore_defaults 
+11:17:14 [INFO]     PASS 37_glass_liquid blur=480x272 header={Width=1248, Height=78}
+11:17:14 [INFO]     PASS 38_glass_frost frost
+11:17:14 [INFO]     PASS 39_glass_off off
+11:17:14 [INFO]     PASS 40_glass_sliders blur=30 refr=0,9 spec=0,8
+11:17:14 [INFO]     PASS 41_glass_bg_aurora aurora
+11:17:14 [INFO]     PASS 42_glass_reset bg=nebula blur=18
+11:17:14 [INFO]     PASS 43_native_no_webview webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) process=AppliedAstrology
+11:17:14 [INFO]     PASS 44_lang_all_68 68/68 
+11:17:14 [INFO]     PASS 45_glass_toggle off=True saved=True on=True i18n68=True mode=liquid
+11:17:14 [INFO]     FAIL 46_perf_scroll frames=60 avg=60.4ms p90=67.9ms max=76.3ms settle=118.8ms bgBuilds=194 held=1044 range=11740px cards=120
+11:17:14 [INFO]     PASS 47_perf_modal open+paint=144ms size=620x712 liquid=True
+11:17:14 [INFO]     PASS 48_perf_tabs max=885ms chart=409ms calendar=885ms library=396ms assistant=174ms saved=84ms settings=371ms about=419ms 
+11:17:14 [INFO]     PASS 49_perf_settings applySettings=416ms/442ms resize=555ms nebula=22ms builds=10
+11:17:14 [INFO]     PASS 50_glass_stability errors=0 mode=liquid crashes=0 liquidBuilds=51
+11:17:14 [INFO]     PASS 51_perf_memory managed=36MB workingSet=132MB private=106MB bgBuilds=578
+11:17:14 [INFO]     PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 656ms
+11:17:14 [INFO]     PASS 53_results_paging results=599 firstPage=40 showMore=True afterMore=80
+11:17:14 [INFO]     PASS 54_library_warm warm=True search=23ms results=382
+11:17:14 [INFO]     PASS 55_safe_area normal: OK 1264x821 header=6..84/1256 nav=88..140/1256 scroll=144..821 wide | narrow: OK 444x821 header=6..84/436 nav=755..813/436 scroll=88..751 narrow | modalFits=True
+11:17:14 [INFO]     PASS 56_branding app_name Yomi-=68/68 repo=True title=Yomi-Applied Astrology 0.0.7 – Yomi-Tử Vi Ứng Dụng
+11:19:28 [OK]   SELFTEST portable_compat_win7: 56/56 passed (Native WinForms + GDI+ (no WebView2/IE) [compat win7])
+11:19:28 [INFO]     PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+11:19:28 [INFO]     PASS 02_palace_detail related=4
+11:19:28 [INFO]     PASS 03_lunar_input solar=22/3/2023
+11:19:28 [INFO]     PASS 04_qr size=29
+11:19:28 [INFO]     PASS 05_png bytes=203670
+11:19:28 [INFO]     PASS 06_save_profile saved=2
+11:19:28 [INFO]     PASS 07_library_home chapters=13 articles=611
+11:19:28 [INFO]     PASS 08_library_chapter items=10
+11:19:28 [INFO]     PASS 09_reader chars=21432
+11:19:28 [INFO]     PASS 10_search results=599 573ms
+11:19:28 [INFO]     PASS 11_search_noaccent results=604
+11:19:28 [INFO]     PASS 12_assistant_overview chars=1379
+11:19:28 [INFO]     PASS 13_assistant_question chars=1322
+11:19:28 [INFO]     PASS 14_assistant_year chars=2330
+11:19:28 [INFO]     PASS 15_settings_theme ivory-light
+11:19:28 [INFO]     PASS 16_settings_language_en Settings
+11:19:28 [INFO]     PASS 17_settings_language_ja ライブラリ
+11:19:28 [INFO]     PASS 18_settings_font_layout 
+11:19:28 [INFO]     PASS 19_chart_list_layout 
+11:19:28 [INFO]     PASS 20_desktop_dex desktop=True
+11:19:28 [INFO]     PASS 21_backup_export 
+11:19:28 [INFO]     PASS 22_backup_import royal-gold
+11:19:28 [INFO]     PASS 23_no_network_tools networkCard=removed
+11:19:28 [INFO]     PASS 24_calendar_view days=30 today=26/11 detail=439 groups=0-179@0,197-376@0
+11:19:28 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+11:19:28 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+11:19:28 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+11:19:28 [INFO]     PASS 28_paper_background paper=vangchanh
+11:19:28 [INFO]     PASS 29_about_view current=about
+11:19:28 [INFO]     PASS 30_update_check latest=0.0.6 current=0.0.7 newer=False assets=18 asset=AppliedAstrology-0.0.6-windows-portable.zip
+11:19:28 [INFO]     PASS 31_update_download AppliedAstrology-0.0.6-windows-portable.zip done 2681917/2681917 1400ms 
+11:19:28 [INFO]     PASS 32_app_logs native=11137 chars
+11:19:28 [INFO]     PASS 33_error_report crash files=1 url=1221 chars
+11:19:28 [INFO]     PASS 34_safe_area client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}
+11:19:28 [INFO]     PASS 35_language_fr_new Calendrier
+11:19:28 [INFO]     PASS 36_restore_defaults 
+11:19:28 [INFO]     PASS 37_glass_liquid blur=480x272 header={Width=1248, Height=78}
+11:19:28 [INFO]     PASS 38_glass_frost frost
+11:19:28 [INFO]     PASS 39_glass_off off
+11:19:28 [INFO]     PASS 40_glass_sliders blur=30 refr=0,9 spec=0,8
+11:19:28 [INFO]     PASS 41_glass_bg_aurora aurora
+11:19:28 [INFO]     PASS 42_glass_reset bg=nebula blur=18
+11:19:28 [INFO]     PASS 43_native_no_webview webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) [compat win7] process=AppliedAstrology
+11:19:28 [INFO]     PASS 44_lang_all_68 68/68 
+11:19:28 [INFO]     PASS 45_glass_toggle off=True saved=True on=True i18n68=True mode=liquid
+11:19:28 [INFO]     PASS 46_perf_scroll frames=60 avg=59.0ms p90=66.5ms max=74.8ms settle=109.0ms bgBuilds=194 held=1044 range=11740px cards=120
+11:19:28 [INFO]     PASS 47_perf_modal open+paint=155ms size=620x712 liquid=True
+11:19:28 [INFO]     PASS 48_perf_tabs max=862ms chart=376ms calendar=862ms library=382ms assistant=226ms saved=108ms settings=379ms about=406ms 
+11:19:28 [INFO]     PASS 49_perf_settings applySettings=430ms/424ms resize=553ms nebula=24ms builds=10
+11:19:28 [INFO]     PASS 50_glass_stability errors=0 mode=liquid crashes=0 liquidBuilds=51
+11:19:28 [INFO]     PASS 51_perf_memory managed=36MB workingSet=134MB private=108MB bgBuilds=557
+11:19:28 [INFO]     PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 629ms
+11:19:28 [INFO]     PASS 53_results_paging results=599 firstPage=40 showMore=True afterMore=80
+11:19:28 [INFO]     PASS 54_library_warm warm=True search=16ms results=382
+11:19:28 [INFO]     PASS 55_safe_area normal: OK 1264x821 header=6..84/1256 nav=88..140/1256 scroll=144..821 wide | narrow: OK 444x821 header=6..84/436 nav=755..813/436 scroll=88..751 narrow | modalFits=True
+11:19:28 [INFO]     PASS 56_branding app_name Yomi-=68/68 repo=True title=Yomi-Applied Astrology 0.0.7 – Yomi-Tử Vi Ứng Dụng
+11:21:45 [ERR]   SELFTEST prev_portable_0.0.6: 53/54 passed (Native WinForms + GDI+ (no WebView2/IE))
+11:21:45 [INFO]     PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+11:21:45 [INFO]     PASS 02_palace_detail related=4
+11:21:45 [INFO]     PASS 03_lunar_input solar=22/3/2023
+11:21:45 [INFO]     PASS 04_qr size=29
+11:21:45 [INFO]     PASS 05_png bytes=203714
+11:21:45 [INFO]     PASS 06_save_profile saved=1
+11:21:45 [INFO]     PASS 07_library_home chapters=13 articles=611
+11:21:45 [INFO]     PASS 08_library_chapter items=10
+11:21:45 [INFO]     PASS 09_reader chars=21432
+11:21:45 [INFO]     PASS 10_search results=599 612ms
+11:21:45 [INFO]     PASS 11_search_noaccent results=604
+11:21:45 [INFO]     PASS 12_assistant_overview chars=1379
+11:21:45 [INFO]     PASS 13_assistant_question chars=1322
+11:21:45 [INFO]     PASS 14_assistant_year chars=2330
+11:21:45 [INFO]     PASS 15_settings_theme ivory-light
+11:21:45 [INFO]     PASS 16_settings_language_en Settings
+11:21:45 [INFO]     PASS 17_settings_language_ja ライブラリ
+11:21:45 [INFO]     PASS 18_settings_font_layout 
+11:21:45 [INFO]     PASS 19_chart_list_layout 
+11:21:45 [INFO]     PASS 20_desktop_dex desktop=True
+11:21:45 [INFO]     PASS 21_backup_export 
+11:21:45 [INFO]     PASS 22_backup_import royal-gold
+11:21:45 [INFO]     PASS 23_network_check 接続済み · 遅延: 286 ms
+IP: 2001:ee0:4965:4170:b0b2:3095:a6b3:b173 · 場所: VN · PoP HKG · WARP は検出されません
+11:21:45 [INFO]     PASS 24_calendar_view days=30 today=26/11
+11:21:45 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+11:21:45 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+11:21:45 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+11:21:45 [INFO]     PASS 28_paper_background paper=vangchanh
+11:21:45 [INFO]     PASS 29_about_view current=about
+11:21:45 [INFO]     PASS 30_update_check latest=0.0.6 current=0.0.6 newer=False assets=18 asset=AppliedAstrology-0.0.6-windows-portable.zip
+11:21:45 [INFO]     PASS 31_update_download AppliedAstrology-0.0.6-windows-portable.zip done 2681917/2681917 1414ms 
+11:21:45 [INFO]     PASS 32_app_logs native=4162 chars
+11:21:45 [INFO]     PASS 33_error_report crash files=1 url=1187 chars
+11:21:45 [INFO]     PASS 34_safe_area client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}
+11:21:45 [INFO]     PASS 35_language_fr_new Calendrier
+11:21:45 [INFO]     PASS 36_restore_defaults 
+11:21:45 [INFO]     PASS 37_glass_liquid blur=480x272 header={Width=1248, Height=78}
+11:21:45 [INFO]     PASS 38_glass_frost frost
+11:21:45 [INFO]     PASS 39_glass_off off
+11:21:45 [INFO]     PASS 40_glass_sliders blur=30 refr=0,9 spec=0,8
+11:21:45 [INFO]     PASS 41_glass_bg_aurora aurora
+11:21:45 [INFO]     PASS 42_glass_reset bg=nebula blur=18
+11:21:45 [INFO]     PASS 43_native_no_webview webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) process=AppliedAstrology
+11:21:45 [INFO]     PASS 44_lang_all_68 68/68 
+11:21:45 [INFO]     PASS 45_glass_toggle off=True saved=True on=True i18n68=True mode=liquid
+11:21:45 [INFO]     FAIL 46_perf_scroll frames=60 avg=64.4ms p90=68.9ms max=74.7ms settle=122.6ms bgBuilds=194 held=1044 range=11740px cards=120
+11:21:45 [INFO]     PASS 47_perf_modal open+paint=148ms size=620x712 liquid=True
+11:21:45 [INFO]     PASS 48_perf_tabs max=952ms chart=303ms calendar=952ms library=508ms assistant=208ms saved=93ms settings=376ms about=359ms 
+11:21:45 [INFO]     PASS 49_perf_settings applySettings=354ms/360ms resize=452ms nebula=23ms builds=10
+11:21:45 [INFO]     PASS 50_glass_stability errors=0 mode=liquid crashes=0 liquidBuilds=51
+11:21:45 [INFO]     PASS 51_perf_memory managed=36MB workingSet=132MB private=106MB bgBuilds=554
+11:21:45 [INFO]     PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 599ms
+11:21:45 [INFO]     PASS 53_results_paging results=599 firstPage=40 showMore=True afterMore=80
+11:21:46 [INFO]     PASS 54_library_warm warm=True search=27ms results=382
+11:21:52 [OK]   loaded modules: 59, browser modules: none
+11:21:54 [INFO]   previous Setup.exe 0.0.6 installed: file version 0.0.6.0
+11:21:55 [OK]   Setup.exe /S exit 0; installed: True; file version after upgrade: 0.0.7.0
+11:24:20 [ERR]   SELFTEST setup_exe_installed: 55/56 passed (Native WinForms + GDI+ (no WebView2/IE))
+11:24:20 [INFO]     PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+11:24:20 [INFO]     PASS 02_palace_detail related=4
+11:24:20 [INFO]     PASS 03_lunar_input solar=22/3/2023
+11:24:20 [INFO]     PASS 04_qr size=29
+11:24:20 [INFO]     PASS 05_png bytes=203670
+11:24:20 [INFO]     PASS 06_save_profile saved=42
+11:24:20 [INFO]     PASS 07_library_home chapters=13 articles=611
+11:24:20 [INFO]     PASS 08_library_chapter items=10
+11:24:20 [INFO]     PASS 09_reader chars=21432
+11:24:20 [INFO]     PASS 10_search results=599 627ms
+11:24:20 [INFO]     PASS 11_search_noaccent results=604
+11:24:20 [INFO]     PASS 12_assistant_overview chars=1379
+11:24:20 [INFO]     PASS 13_assistant_question chars=1322
+11:24:20 [INFO]     PASS 14_assistant_year chars=2330
+11:24:20 [INFO]     PASS 15_settings_theme ivory-light
+11:24:20 [INFO]     PASS 16_settings_language_en Settings
+11:24:20 [INFO]     PASS 17_settings_language_ja ライブラリ
+11:24:20 [INFO]     PASS 18_settings_font_layout 
+11:24:20 [INFO]     PASS 19_chart_list_layout 
+11:24:20 [INFO]     PASS 20_desktop_dex desktop=True
+11:24:20 [INFO]     PASS 21_backup_export 
+11:24:20 [INFO]     PASS 22_backup_import royal-gold
+11:24:20 [INFO]     PASS 23_no_network_tools networkCard=removed
+11:24:20 [INFO]     PASS 24_calendar_view days=30 today=26/11 detail=439 groups=0-179@0,197-376@0
+11:24:20 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+11:24:20 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+11:24:20 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+11:24:20 [INFO]     PASS 28_paper_background paper=vangchanh
+11:24:20 [INFO]     PASS 29_about_view current=about
+11:24:20 [INFO]     PASS 30_update_check latest=0.0.6 current=0.0.7 newer=False assets=18 asset=AppliedAstrology-0.0.6-windows-Setup.exe
+11:24:20 [INFO]     PASS 31_update_download AppliedAstrology-0.0.6-windows-Setup.exe done 2702736/2702736 2122ms 
+11:24:20 [INFO]     PASS 32_app_logs native=160000 chars
+11:24:20 [INFO]     PASS 33_error_report crash files=1 url=1193 chars
+11:24:20 [INFO]     PASS 34_safe_area client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}
+11:24:20 [INFO]     PASS 35_language_fr_new Calendrier
+11:24:20 [INFO]     PASS 36_restore_defaults 
+11:24:20 [INFO]     PASS 37_glass_liquid blur=480x272 header={Width=1248, Height=78}
+11:24:20 [INFO]     PASS 38_glass_frost frost
+11:24:20 [INFO]     PASS 39_glass_off off
+11:24:20 [INFO]     PASS 40_glass_sliders blur=30 refr=0,9 spec=0,8
+11:24:20 [INFO]     PASS 41_glass_bg_aurora aurora
+11:24:20 [INFO]     PASS 42_glass_reset bg=nebula blur=18
+11:24:20 [INFO]     PASS 43_native_no_webview webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) process=AppliedAstrology
+11:24:20 [INFO]     PASS 44_lang_all_68 68/68 
+11:24:20 [INFO]     PASS 45_glass_toggle off=True saved=True on=True i18n68=True mode=liquid
+11:24:21 [INFO]     FAIL 46_perf_scroll frames=60 avg=66.6ms p90=80.0ms max=90.1ms settle=110.6ms bgBuilds=194 held=1044 range=11740px cards=120
+11:24:21 [INFO]     PASS 47_perf_modal open+paint=278ms size=620x712 liquid=True
+11:24:21 [INFO]     PASS 48_perf_tabs max=1209ms chart=514ms calendar=1209ms library=508ms assistant=205ms saved=1009ms settings=439ms about=400ms 
+11:24:21 [INFO]     PASS 49_perf_settings applySettings=548ms/499ms resize=628ms nebula=34ms builds=10
+11:24:21 [INFO]     PASS 50_glass_stability errors=0 mode=liquid crashes=0 liquidBuilds=51
+11:24:21 [INFO]     PASS 51_perf_memory managed=36MB workingSet=126MB private=100MB bgBuilds=568
+11:24:21 [INFO]     PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 770ms
+11:24:21 [INFO]     PASS 53_results_paging results=599 firstPage=40 showMore=True afterMore=80
+11:24:21 [INFO]     PASS 54_library_warm warm=True search=25ms results=382
+11:24:21 [INFO]     PASS 55_safe_area normal: OK 1264x821 header=6..84/1256 nav=88..140/1256 scroll=144..821 wide | narrow: OK 444x821 header=6..84/436 nav=755..813/436 scroll=88..751 narrow | modalFits=True
+11:24:21 [INFO]     PASS 56_branding app_name Yomi-=68/68 repo=True title=Yomi-Applied Astrology 0.0.7 – Yomi-Tử Vi Ứng Dụng
+11:24:21 [OK]   shortcuts: Yomi-Applied Astrology present = True; old Applied Astrology shortcuts removed = True; Apps & features = Yomi-Applied Astrology (Yomi-Tử Vi Ứng Dụng)
+11:24:21 [INFO]   legacy 0.0.3 files removed after upgrade: web=True runtimes=True WebView2 dll=True
+11:24:29 [INFO]   uninstall: shortcuts removed = True
+11:24:29 [INFO]   uninstall: folder removed = True; ARP key removed = True
+11:24:32 [INFO]   msiexec /i exit 0
+11:26:49 [ERR]   SELFTEST msi_x64: 55/56 passed (Native WinForms + GDI+ (no WebView2/IE))
+11:26:49 [INFO]     PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+11:26:49 [INFO]     PASS 02_palace_detail related=4
+11:26:49 [INFO]     PASS 03_lunar_input solar=22/3/2023
+11:26:49 [INFO]     PASS 04_qr size=29
+11:26:49 [INFO]     PASS 05_png bytes=203670
+11:26:49 [INFO]     PASS 06_save_profile saved=43
+11:26:49 [INFO]     PASS 07_library_home chapters=13 articles=611
+11:26:49 [INFO]     PASS 08_library_chapter items=10
+11:26:49 [INFO]     PASS 09_reader chars=21432
+11:26:49 [INFO]     PASS 10_search results=599 630ms
+11:26:49 [INFO]     PASS 11_search_noaccent results=604
+11:26:49 [INFO]     PASS 12_assistant_overview chars=1379
+11:26:49 [INFO]     PASS 13_assistant_question chars=1322
+11:26:49 [INFO]     PASS 14_assistant_year chars=2330
+11:26:49 [INFO]     PASS 15_settings_theme ivory-light
+11:26:49 [INFO]     PASS 16_settings_language_en Settings
+11:26:49 [INFO]     PASS 17_settings_language_ja ライブラリ
+11:26:49 [INFO]     PASS 18_settings_font_layout 
+11:26:49 [INFO]     PASS 19_chart_list_layout 
+11:26:49 [INFO]     PASS 20_desktop_dex desktop=True
+11:26:49 [INFO]     PASS 21_backup_export 
+11:26:49 [INFO]     PASS 22_backup_import royal-gold
+11:26:49 [INFO]     PASS 23_no_network_tools networkCard=removed
+11:26:49 [INFO]     PASS 24_calendar_view days=30 today=26/11 detail=439 groups=0-179@0,197-376@0
+11:26:49 [INFO]     PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+11:26:49 [INFO]     PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+11:26:49 [INFO]     PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+11:26:49 [INFO]     PASS 28_paper_background paper=vangchanh
+11:26:49 [INFO]     PASS 29_about_view current=about
+11:26:49 [INFO]     PASS 30_update_check latest=0.0.6 current=0.0.7 newer=False assets=18 asset=AppliedAstrology-0.0.6-windows-x64.msi
+11:26:49 [INFO]     PASS 31_update_download AppliedAstrology-0.0.6-windows-x64.msi done 2142208/2142208 2107ms 
+11:26:49 [INFO]     PASS 32_app_logs native=160000 chars
+11:26:49 [INFO]     PASS 33_error_report crash files=1 url=1189 chars
+11:26:49 [INFO]     PASS 34_safe_area client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}
+11:26:49 [INFO]     PASS 35_language_fr_new Calendrier
+11:26:49 [INFO]     PASS 36_restore_defaults 
+11:26:49 [INFO]     PASS 37_glass_liquid blur=480x272 header={Width=1248, Height=78}
+11:26:49 [INFO]     PASS 38_glass_frost frost
+11:26:49 [INFO]     PASS 39_glass_off off
+11:26:49 [INFO]     PASS 40_glass_sliders blur=30 refr=0,9 spec=0,8
+11:26:49 [INFO]     PASS 41_glass_bg_aurora aurora
+11:26:49 [INFO]     PASS 42_glass_reset bg=nebula blur=18
+11:26:49 [INFO]     PASS 43_native_no_webview webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) process=AppliedAstrology
+11:26:49 [INFO]     PASS 44_lang_all_68 68/68 
+11:26:49 [INFO]     PASS 45_glass_toggle off=True saved=True on=True i18n68=True mode=liquid
+11:26:49 [INFO]     FAIL 46_perf_scroll frames=60 avg=60.4ms p90=69.0ms max=70.4ms settle=122.6ms bgBuilds=194 held=1036 range=11740px cards=120
+11:26:49 [INFO]     PASS 47_perf_modal open+paint=148ms size=620x712 liquid=True
+11:26:49 [INFO]     PASS 48_perf_tabs max=1010ms chart=322ms calendar=779ms library=400ms assistant=177ms saved=1010ms settings=400ms about=354ms 
+11:26:49 [INFO]     PASS 49_perf_settings applySettings=418ms/392ms resize=495ms nebula=24ms builds=10
+11:26:49 [INFO]     PASS 50_glass_stability errors=0 mode=liquid crashes=0 liquidBuilds=51
+11:26:49 [INFO]     PASS 51_perf_memory managed=36MB workingSet=136MB private=110MB bgBuilds=545
+11:26:49 [INFO]     PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 619ms
+11:26:49 [INFO]     PASS 53_results_paging results=599 firstPage=40 showMore=True afterMore=80
+11:26:49 [INFO]     PASS 54_library_warm warm=True search=19ms results=382
+11:26:49 [INFO]     PASS 55_safe_area normal: OK 1264x821 header=6..84/1256 nav=88..140/1256 scroll=144..821 wide | narrow: OK 444x821 header=6..84/436 nav=755..813/436 scroll=88..751 narrow | modalFits=True
+11:26:49 [INFO]     PASS 56_branding app_name Yomi-=68/68 repo=True title=Yomi-Applied Astrology 0.0.7 – Yomi-Tử Vi Ứng Dụng
+11:26:52 [INFO]   msiexec /x exit 0
+11:26:53 [INFO]   (LocalMachine\TrustedPeople needs admin - trying user install)
+11:26:58 [ERR]   signed bundle install failed (Deployment failed with HRESULT: 0x80073CF0, Package could not be opened.
+
+error 0x800B0109: The root certificate of the signature in the app package or bundle must be trusted.
+
+NOTE: For additional information, look for [ActivityId] 43895797-7c6d-0003-93d6-c9456d7cdd01 in the Event Log or use the command line Get-AppPackageLog -ActivityID 43895797-7c6d-0003-93d6-c9456d7cdd01
+); trying developer-mode registration of the x64 layout
+11:27:00 [INFO]   appx installed: AppliedAstrology.TuViUngDung_0.0.7.0_x64__5ttbhtpmk0d5g
+11:29:28 [ERR]   SELFTEST appxbundle: 55/56
+11:29:33 [OK] 21_windows_tests: OK 
+11:29:33 [STEP] 22_test_report: RUN 
+11:29:33 [OK] 22_test_report: OK 
+11:29:33 [OK] === ALL DONE ===

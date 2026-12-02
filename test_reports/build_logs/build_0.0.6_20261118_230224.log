@@ -1,0 +1,245 @@
+﻿23:02:24 [INFO] === Applied Astrology 0.0.6 build started. Repo: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi) ===
+23:02:24 [STEP] 00_probe_tools: RUN 
+23:02:30 [INFO]   adb         = D:\yh\tools\android-sdk\platform-tools\adb.exe
+23:02:30 [INFO]   androidJar  = D:\yh\tools\android-sdk\platforms\android-35\android.jar
+23:02:30 [INFO]   avdmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\avdmanager.bat
+23:02:30 [INFO]   bt          = D:\yh\tools\android-sdk\build-tools\36.0.0
+23:02:30 [INFO]   clang       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe
+23:02:30 [INFO]   csc         = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+23:02:30 [INFO]   csc4        = C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+23:02:30 [INFO]   emulator    = C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe
+23:02:30 [INFO]   ffmpeg      = D:\yh\tools\ffmpeg-9.0.2-essentials_build\bin\ffmpeg.exe
+23:02:30 [INFO]   git         = C:\Program Files\Git\cmd\git.exe
+23:02:30 [INFO]   java        = D:\yh\tools\jdk\bin\java.exe
+23:02:30 [INFO]   jdk         = D:\yh\tools\jdk
+23:02:30 [INFO]   makeappx    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makeappx.exe
+23:02:30 [INFO]   ndk         = D:\yh\tools\android-sdk\ndk\28.2.13676358
+23:02:30 [INFO]   netref      = C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+23:02:30 [INFO]   node        = C:\Program Files\nodejs\node.exe
+23:02:30 [INFO]   nuget       = D:\yh\tools\nuget\nuget.exe
+23:02:30 [INFO]   roslyn      = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+23:02:30 [INFO]   sdk         = D:\yh\tools\android-sdk
+23:02:30 [INFO]   sdkEmu      = C:\Users\<user>\AppData\Local\Android\Sdk
+23:02:30 [INFO]   sdkmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\sdkmanager.bat
+23:02:30 [INFO]   signtool    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+23:02:30 [INFO]   strip       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\llvm-strip.exe
+23:02:30 [OK] 00_probe_tools: OK 
+23:02:30 [STEP] 01_stage_and_unit_tests: RUN 
+23:02:32 [INFO] > node.exe D:\yh\aa006\stage\tools\build_native_data.js
+    library: 13 chapters, 611 articles; langs: 68 (273 keys, 0 filled from en/vi); changelog: 6
+23:02:33 [INFO]   library: 13 chapters, 611 articles; langs: 68 (273 keys, 0 filled from en/vi); changelog: 6
+23:02:33 [INFO] > node.exe D:\yh\aa006\stage\tools\tests\engine_test.js
+    Templates tested: 120 checks pass: 3893 fail: 72
+     FAIL Quß╗æc ß║ñn 4 Gi├íp T├¡ Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nam: exp Tß╗ï got Th├¼n ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn
+     FAIL Thi├¬n Viß╗çt 2 Mß║¡u Th├¼n Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Lß╗▒c S─⌐ 2 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL K├¼nh D╞░╞íng 4 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Qu├╜ Tß╗ï Nam: exp Dß║ºn got Sß╗¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Thanh Long 2 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nam: exp Dß║¡u got Tuß║Ñt
+     FAIL T╞░ß╗¢ng Qu├ón 4 Canh Ngß╗ì Nam: exp  got T├¡ ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp  got T├¡
+     FAIL Tß║Ñu Th╞░ 3 Canh Ngß╗ì Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL L╞░u H├á 2 Canh Ngß╗ì Nam: exp Th├¼n got M├úo ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL ─É├áo Hoa 1 Canh Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Long Tr├¼ 3 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Kiß║┐p S├ít 4 Canh Ngß╗ì Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Phi Li├¬m 4 Canh Ngß╗ì Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp M├úo got Dß║ºn ; Canh Ngß╗ì Nß╗»: exp M├úo got Dß║ºn
+     FAIL Tiß╗âu Hao 1 Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éiß║┐u Kh├ích 7 Canh Dß║ºn Nam: exp  got T├¡ ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u ; ─Éinh M├úo Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quß║ú T├║ 12 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u
+     FAIL Hß╗ông Loan 2 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├ón got Dß║¡u
+     FAIL Ph├í To├íi 6 Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Mß║¡u Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u ; Canh Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quan Phß╗º 1 Qu├╜ Tß╗ï Nam: exp Dß║ºn,Dß║¡u got Sß╗¡u
+     FAIL Phß╗Ñc Binh 2 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Hß╗ë Thß║ºn 2 Canh Ngß╗ì Nß╗»: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Hoa C├íi 1 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Thi├¬n Khß╗æc 1 Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éß║íi Hao 1 Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Th├íi Tuß║┐ 1 Canh Dß║ºn Nß╗»: exp M├úo got Dß║ºn
+    Ex Gi├íp T├¡ T3 giß╗¥ M├úo: Mß╗çnh Sß╗¡u Th├ón M├╣i Hß╗Åa Tß╗ï Linh M├╣i
+    Ex2 d╞░╞íng nß╗»: Hß╗Åa Hß╗úi Linh Sß╗¡u
+    Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n)
+    Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+23:02:33 [INFO]   Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n) Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+23:02:33 [INFO] > node.exe D:\yh\aa006\stage\tools\tests\calendar_test.js
+    calendar_test: 18/18 passed
+23:02:34 [INFO]   calendar_test: 18/18 passed
+23:02:34 [INFO] > node.exe D:\yh\aa006\stage\tools\tests\i18n_test.js
+    languages complete: 68/68
+23:02:34 [INFO]   languages complete: 68/68
+23:02:34 [OK] 01_stage_and_unit_tests: OK 
+23:02:34 [STEP] 01b_native_crosscheck: RUN 
+23:02:34 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa006\crosscheck\cls D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa006\stage\tools\tests\native\Dump.java
+23:02:37 [INFO] > java.exe -cp D:\yh\aa006\crosscheck\cls Dump D:\yh\aa006\crosscheck\j_charts.json D:\yh\aa006\crosscheck\j_cal.json D:\yh\aa006\crosscheck\j_l2s.json
+23:02:39 [INFO] > node.exe D:\yh\aa006\stage\tools\tests\native\js_dump.js D:\yh\aa006\crosscheck\j_charts.json D:\yh\aa006\crosscheck\j_cal.json D:\yh\aa006\crosscheck\j_l2s.json
+    charts: 3000 compared, 3000 identical, 0 different
+    calendar days: 4000 compared, 4000 identical
+    lunar2solar: 1608 compared, 1608 identical
+23:02:40 [OK]   JS vs Java: charts: 3000 compared, 3000 identical, 0 different
+23:02:40 [OK]   JS vs Java: calendar days: 4000 compared, 4000 identical
+23:02:40 [OK]   JS vs Java: lunar2solar: 1608 compared, 1608 identical
+23:02:40 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa006\crosscheck\DumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa006\stage\src\windows\Core.cs D:\yh\aa006\stage\src\windows\Core2.cs D:\yh\aa006\stage\src\windows\Qr.cs D:\yh\aa006\stage\tools\tests\native\DumpCs.cs
+23:02:41 [INFO] > DumpCs.exe D:\yh\aa006\crosscheck\c_charts.json D:\yh\aa006\crosscheck\c_cal.json D:\yh\aa006\crosscheck\c_l2s.json D:\yh\aa006\crosscheck\c_qr.txt
+23:02:43 [OK]   C# vs Java (byte-identical): charts=identical, cal=identical, l2s=identical
+23:02:43 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa006\crosscheck\cls D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa006\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa006\stage\tools\tests\native\GlassDumpJ.java
+23:02:45 [INFO] > java.exe -cp D:\yh\aa006\crosscheck\cls GlassDumpJ D:\yh\aa006\crosscheck\g_j.bin
+23:02:45 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa006\crosscheck\GlassDumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa006\stage\src\windows\Core.cs D:\yh\aa006\stage\src\windows\Core2.cs D:\yh\aa006\stage\tools\tests\native\GlassDumpCs.cs
+23:02:46 [INFO] > GlassDumpCs.exe D:\yh\aa006\crosscheck\g_c.bin
+23:02:47 [OK]   Liquid Glass C# vs Java: identical (8828016 bytes, sha256 83543d2c1720420a)
+23:02:47 [OK] 01b_native_crosscheck: OK 
+23:02:47 [STEP] 30_git_commit_push: RUN 
+23:02:47 [INFO] > git.exe config core.quotepath false
+23:02:48 [INFO] > git.exe add -A src tools assets docs output/0.0.6 test_reports/0.0.6 screenshots A.I Brain - Second Brain WORK_PROGRESS_v0.0.6.md AG_REPORT_v0.0.6.md translations README.md TECHNICAL_UPDATE_NOTES.md CHANGELOG.md build_release_0.0.6.ps1 BUILD_v0.0.6.bat BUILD_TEST_v0.0.6.bat BUILD_ONLY_v0.0.6.bat PUBLISH_v0.0.6.bat .gitignore .gitattributes LICENSE
+    warning: in the working copy of 'A.I Brain - Second Brain/12_session log_nhat_ky_phien_lam_viec.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'WORK_PROGRESS_v0.0.6.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/de/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/es/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/id/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/pt-BR/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ru/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/th/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ar/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/be/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/bg/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ca/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/cs/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/cv/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/da/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/el/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/eo/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/es-419/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/eu/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/fa/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/fi/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/gl/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/he/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/hr/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/hu/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/it/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ka/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/kk/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/lt/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/lv/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/nb/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/nl/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/nn/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/pl/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/pt/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/ro/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/sah/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/sc/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/sdh/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/sk/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/sq/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/sr/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/sv/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/tr/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/uk/07.json', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'translations/lib/uz/07.json', LF will be replaced by CRLF the next time Git touches it
+23:02:58 [INFO] > git.exe commit -m release: Applied Astrology v0.0.6 - Windows lag fix (unscaled scroll background, visible-only repaint, paged search results, library warm-up), Android 6 selftest kept awake, show-more key in 68 languages, 54-step selftest, home page + privacy policy (GitHub Pages); Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/Setup.exe/portable
+    [main c36ec82] release: Applied Astrology v0.0.6 - Windows lag fix (unscaled scroll background, visible-only repaint, paged search results, library warm-up), Android 6 selftest kept awake, show-more key in 68 languages, 54-step selftest, home page + privacy policy (GitHub Pages); Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/Setup.exe/portable
+     46 files changed, 1330 insertions(+), 37 deletions(-)
+     create mode 100644 translations/lib/ar/07.json
+     create mode 100644 translations/lib/be/07.json
+     create mode 100644 translations/lib/bg/07.json
+     create mode 100644 translations/lib/ca/07.json
+     create mode 100644 translations/lib/cs/07.json
+     create mode 100644 translations/lib/cv/07.json
+     create mode 100644 translations/lib/da/07.json
+     create mode 100644 translations/lib/el/07.json
+     create mode 100644 translations/lib/eo/07.json
+     create mode 100644 translations/lib/es-419/07.json
+     create mode 100644 translations/lib/eu/07.json
+     create mode 100644 translations/lib/fa/07.json
+     create mode 100644 translations/lib/fi/07.json
+     create mode 100644 translations/lib/gl/07.json
+     create mode 100644 translations/lib/he/07.json
+     create mode 100644 translations/lib/hr/07.json
+     create mode 100644 translations/lib/hu/07.json
+     create mode 100644 translations/lib/it/07.json
+     create mode 100644 translations/lib/ka/07.json
+     create mode 100644 translations/lib/kk/07.json
+     create mode 100644 translations/lib/lt/07.json
+     create mode 100644 translations/lib/lv/07.json
+     create mode 100644 translations/lib/nb/07.json
+     create mode 100644 translations/lib/nl/07.json
+     create mode 100644 translations/lib/nn/07.json
+     create mode 100644 translations/lib/pl/07.json
+     create mode 100644 translations/lib/pt/07.json
+     create mode 100644 translations/lib/ro/07.json
+     create mode 100644 translations/lib/sah/07.json
+     create mode 100644 translations/lib/sc/07.json
+     create mode 100644 translations/lib/sdh/07.json
+     create mode 100644 translations/lib/sk/07.json
+     create mode 100644 translations/lib/sq/07.json
+     create mode 100644 translations/lib/sr/07.json
+     create mode 100644 translations/lib/sv/07.json
+     create mode 100644 translations/lib/tr/07.json
+     create mode 100644 translations/lib/uk/07.json
+     create mode 100644 translations/lib/uz/07.json
+23:03:17 [INFO] > git.exe config http.postBuffer 524288000
+23:03:17 [INFO] > git.exe config http.lowSpeedLimit 0
+23:03:17 [INFO] > git.exe fetch origin main
+    From https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-
+     * branch            main       -> FETCH_HEAD
+23:03:18 [INFO] > git.exe rev-list --count HEAD..origin/main
+    0
+23:03:18 [INFO] > git.exe push origin HEAD:main
+    To https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-.git
+       bfc92cb..c36ec82  HEAD -> main
+23:03:24 [INFO] > git.exe tag -f v0.0.6
+    Updated tag 'v0.0.6' (was bfc92cb)
+23:03:24 [INFO] > git.exe push -f origin v0.0.6
+    To https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-.git
+     + bfc92cb...c36ec82 v0.0.6 -> v0.0.6 (forced update)
+23:03:27 [OK] 30_git_commit_push: OK 
+23:03:27 [STEP] 31_github_release: RUN 
+23:03:29 [INFO]   release id 449917267 https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-/releases/tag/v0.0.6
+23:03:30 [INFO]   already uploaded AppliedAstrology-0.0.6-arm64-v8a.apk (sha256 match) - skip
+23:03:30 [INFO]   already uploaded AppliedAstrology-0.0.6-armeabi-v7a.apk (sha256 match) - skip
+23:03:30 [INFO]   already uploaded AppliedAstrology-0.0.6-signing-certificate.cer (sha256 match) - skip
+23:03:30 [INFO]   already uploaded AppliedAstrology-0.0.6-windows-appx-install.bat (sha256 match) - skip
+23:03:30 [INFO]   already uploaded AppliedAstrology-0.0.6-windows-arm64.msi (sha256 match) - skip
+23:03:30 [INFO]   already uploaded AppliedAstrology-0.0.6-windows-portable.zip (sha256 match) - skip
+23:03:30 [INFO]   already uploaded AppliedAstrology-0.0.6-windows-Setup.exe (sha256 match) - skip
+23:03:30 [INFO]   already uploaded AppliedAstrology-0.0.6-windows-x64.msi (sha256 match) - skip
+23:03:30 [INFO]   already uploaded AppliedAstrology-0.0.6-windows-x86.msi (sha256 match) - skip
+23:03:30 [INFO]   already uploaded AppliedAstrology-0.0.6-windows.appxbundle (sha256 match) - skip
+23:03:30 [INFO]   already uploaded AppliedAstrology-0.0.6-x86_64.apk (sha256 match) - skip
+23:03:30 [INFO]   already uploaded SHA256SUMS-0.0.6.txt (sha256 match) - skip
+23:03:30 [INFO]   already uploaded test-video-device_SM-N960N-android_test_video.mp4 (sha256 match) - skip
+23:03:30 [INFO]   already uploaded test-video-device_SM-N960N-android_test_video_part2.mp4 (sha256 match) - skip
+23:03:30 [INFO]   already uploaded test-video-emulator_Medium_Phone_API_37.0-android_test_video.mp4 (sha256 match) - skip
+23:03:30 [INFO]   already uploaded test-video-emulator_Medium_Phone_API_37.0-android_test_video_part2.mp4 (sha256 match) - skip
+23:03:30 [INFO]   already uploaded test-video-emulator_OOS_Android6_API23-android_test_video.mp4 (sha256 match) - skip
+23:03:30 [INFO]   already uploaded test-video-windows-windows_test_video.mp4 (sha256 match) - skip
+23:03:31 [OK]   verified AppliedAstrology-0.0.6-arm64-v8a.apk 2842337 bytes state=uploaded sha256:34e668d45b6300f381c77c5e98f5bd5ca80225473778f578baa5ee869f29d8fd
+23:03:31 [OK]   verified AppliedAstrology-0.0.6-armeabi-v7a.apk 2842339 bytes state=uploaded sha256:527552dcaa75ceb61edf395ea14a8757e455b5947b8de1e1060929af60930bba
+23:03:31 [OK]   verified AppliedAstrology-0.0.6-signing-certificate.cer 794 bytes state=uploaded sha256:2d208698cad1bf9672284d91571c0f74d5dafd93ad7fecef3b0d86f75a52fe73
+23:03:31 [OK]   verified AppliedAstrology-0.0.6-windows-appx-install.bat 1693 bytes state=uploaded sha256:fa5766e204c963515546f1ec93c847b162511f7cdf188245501420c73c264a26
+23:03:31 [OK]   verified AppliedAstrology-0.0.6-windows-arm64.msi 2154496 bytes state=uploaded sha256:edebb0d905f6c2fd7b94b22eb3fdbda602337d497393d84d154d2f76792bf9e6
+23:03:31 [OK]   verified AppliedAstrology-0.0.6-windows-portable.zip 2681917 bytes state=uploaded sha256:a654b48b533af124913f26ed5df1c2b07fbc489670f30474e21d36d7a9e3702f
+23:03:31 [OK]   verified AppliedAstrology-0.0.6-windows-Setup.exe 2702736 bytes state=uploaded sha256:634aae09e622b3040f1eed321dd7bcfcdd01146faa530c9598422f03ef89714d
+23:03:31 [OK]   verified AppliedAstrology-0.0.6-windows-x64.msi 2142208 bytes state=uploaded sha256:dde7d8e34152af3d17eb0a880f8cce4d85efd69db18b8d6aaf0a43e507bde0f6
+23:03:31 [OK]   verified AppliedAstrology-0.0.6-windows-x86.msi 2142208 bytes state=uploaded sha256:93162c292114a9e85682a33c42a58b600d345dad34941ce30039d698118f25e9
+23:03:31 [OK]   verified AppliedAstrology-0.0.6-windows.appxbundle 9496118 bytes state=uploaded sha256:dfbcef6c390717727ceaed59c3c27238bc9fa9bd9b7339f8ff101379295646fa
+23:03:31 [OK]   verified AppliedAstrology-0.0.6-x86_64.apk 2842334 bytes state=uploaded sha256:43b1162a92be3f996b3b550904bc2eaaa3d71107c3ec513095dc20fb44562b9d
+23:03:31 [OK]   verified SHA256SUMS-0.0.6.txt 1188 bytes state=uploaded sha256:4651c284291c6c36efb306f5bac6efb1e0616d72ee0b9235384a0cda772aca2d
+23:03:31 [OK]   verified test-video-device_SM-N960N-android_test_video.mp4 18449056 bytes state=uploaded sha256:d3a7004d43f97f6d26b092b32e9a7801822df53118d739697894a46fc2a27d09
+23:03:31 [OK]   verified test-video-device_SM-N960N-android_test_video_part2.mp4 1856000 bytes state=uploaded sha256:fec5cc5704faecd793741016e751a05015efe68adaa7ace265c4366b3c343aae
+23:03:31 [OK]   verified test-video-emulator_Medium_Phone_API_37.0-android_test_video.mp4 10298909 bytes state=uploaded sha256:6d0638aea3fc5d11e9cf4498b48162aa01b58ef82bc48672e6efab5baec5a686
+23:03:31 [OK]   verified test-video-emulator_Medium_Phone_API_37.0-android_test_video_part2.mp4 1438645 bytes state=uploaded sha256:7e2d55fd27c639a01147964fb03c7e04186b64d162b2cde690a9fa5e83ba021a
+23:03:31 [OK]   verified test-video-emulator_OOS_Android6_API23-android_test_video.mp4 13507488 bytes state=uploaded sha256:2885b8af5910c91d68582d500652842ca7f13d78dba4d06ded9187911a9247a7
+23:03:31 [OK]   verified test-video-windows-windows_test_video.mp4 6236875 bytes state=uploaded sha256:7d9a101d5849c1c8d263973532704ac17539125b2252970ea5aaa5768e07ce91
+23:03:31 [OK]   Release: https://github.com/kiritokmn1403/Applied-Astrology-T-Vi-/releases/tag/v0.0.6
+23:03:31 [OK] 31_github_release: OK 
+23:03:31 [STEP] 32_github_pages_about: RUN 
+23:03:32 [OK]   GitHub Pages already on main /docs: https://kiritokmn1403.github.io/Applied-Astrology-T-Vi-/
+23:03:33 [OK]   About website: https://kiritokmn1403.github.io/Applied-Astrology-T-Vi-/
+23:03:34 [INFO]   Pages build: building
+23:03:50 [INFO]   Pages build: building
+23:04:05 [INFO]   Pages build: building
+23:04:20 [INFO]   Pages build: building
+23:04:36 [INFO]   Pages build: built
+23:04:36 [OK]   https://kiritokmn1403.github.io/Applied-Astrology-T-Vi-/ -> HTTP 200, 37968 bytes
+23:04:37 [OK]   https://kiritokmn1403.github.io/Applied-Astrology-T-Vi-/privacy.html -> HTTP 200, 17978 bytes
+23:04:37 [OK] 32_github_pages_about: OK 
+23:04:37 [OK] === ALL DONE ===

@@ -611,7 +611,7 @@ if ($Phase -in @("all", "publish") -and -not $NoPublish) {
                 if (Test-Path $old) { Run $T.git @("rm", "-q", "--ignore-unmatch", $old) "git rm" -IgnoreExit | Out-Null }
             }
             Run $T.git @("add", "-A", "src", "tools", "assets", "docs", "output/$Ver", "test_reports/$Ver", "README.md", "TECHNICAL_UPDATE_NOTES.md", "CHANGELOG.md", "build_release_$Ver.ps1", "BUILD_v$Ver.bat", ".gitignore", ".gitattributes", "LICENSE") "git add" -IgnoreExit | Out-Null
-            Run $T.git @("-c", "user.name=kiritokmn1403", "-c", "user.email=kietnguyenworking1403@gmail.com", "commit", "-m", "release: Applied Astrology v$Ver (Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/exe/portable)") "git commit" -IgnoreExit | Out-Null
+            Run $T.git @("-c", "user.name=kiritokmn1403", "-c", "user.email=kiritokmn1403@users.noreply.github.com", "commit", "-m", "release: Applied Astrology v$Ver (Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/exe/portable)") "git commit" -IgnoreExit | Out-Null
             Run $T.git @("push", "origin", "HEAD:main") "git push" | Out-Null
             Run $T.git @("tag", "-f", "v$Ver") "git tag" | Out-Null
             Run $T.git @("push", "-f", "origin", "v$Ver") "git push tag" | Out-Null

@@ -646,7 +646,7 @@ if ($Phase -in @("all", "publish") -and -not $NoPublish) {
                 if (Test-Path $old) { Run $T.git @("rm", "-q", "--ignore-unmatch", $old) "git rm" -IgnoreExit | Out-Null }
             }
             Run $T.git @("add", "-A", "src", "tools", "assets", "docs", "output/$Ver", "test_reports/$Ver", "screenshots", "README.md", "TECHNICAL_UPDATE_NOTES.md", "CHANGELOG.md", "build_release_$Ver.ps1", "BUILD_v$Ver.bat", "BUILD_TEST_v$Ver.bat", "PUBLISH_v$Ver.bat", ".gitignore", ".gitattributes", "LICENSE") "git add" -IgnoreExit | Out-Null
-            Run $T.git @("-c", "user.name=kiritokmn1403", "-c", "user.email=kietnguyenworking1403@gmail.com", "commit", "-m", "release: Applied Astrology v$Ver - Am Lich, Gioi thieu (cap nhat/nhat ky/bao loi), safe-area Android 15+, 68 ngon ngu (Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/exe/portable)") "git commit" -IgnoreExit | Out-Null
+            Run $T.git @("-c", "user.name=kiritokmn1403", "-c", "user.email=kiritokmn1403@users.noreply.github.com", "commit", "-m", "release: Applied Astrology v$Ver - Am Lich, Gioi thieu (cap nhat/nhat ky/bao loi), safe-area Android 15+, 68 ngon ngu (Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/exe/portable)") "git commit" -IgnoreExit | Out-Null
             # v0.0.3: large push (test screenshots) over an unstable connection -> bigger buffer + retries
             Run $T.git @("config", "http.postBuffer", "524288000") "git" | Out-Null
             Run $T.git @("config", "http.lowSpeedLimit", "0") "git" | Out-Null

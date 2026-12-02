@@ -1,0 +1,11 @@
+﻿17:04:58 start v0.0.3 os=Microsoft Windows NT 10.0.26300.0 arch=x64 install=portable
+17:04:58 engine Internet Explorer 11 (MSHTML) arch x64
+17:04:59 JS build solar,15,8,1995,6
+17:05:00 JS build solar,15,8,1995,6
+17:05:00 JS SELFTEST PASS 01_chart_build palaces=12 lunar=20/7/1995 cuc=Thổ Ngũ Cục
+17:05:04 JS SELFTEST PASS 02_palace_detail related=4
+17:05:07 JS build lunar,1,2,2023,3
+17:05:07 JS SELFTEST PASS 03_lunar_input solar=22/3/2023
+17:05:10 JS SELFTEST PASS 04_qr size=29
+17:05:16 saved D:\yh\aa003\iebisect1\out_v3_oldweb\export_LaSo-Trần_Thị_Bình-2023.png (158787 bytes)
+17:05:16 JS SELFTEST PASS 05_png bytes=211738

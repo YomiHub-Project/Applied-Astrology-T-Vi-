@@ -1,0 +1,165 @@
+﻿11:44:00 [INFO] === Yomi-Applied Astrology 0.0.7 build started. Repo: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi) ===
+11:44:00 [STEP] 00_probe_tools: RUN 
+11:44:10 [INFO]   adb         = D:\yh\tools\android-sdk\platform-tools\adb.exe
+11:44:10 [INFO]   androidJar  = D:\yh\tools\android-sdk\platforms\android-35\android.jar
+11:44:10 [INFO]   avdmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\avdmanager.bat
+11:44:10 [INFO]   bt          = D:\yh\tools\android-sdk\build-tools\36.0.0
+11:44:10 [INFO]   clang       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\clang.exe
+11:44:10 [INFO]   csc         = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+11:44:10 [INFO]   csc4        = C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe
+11:44:10 [INFO]   emulator    = C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe
+11:44:10 [INFO]   ffmpeg      = D:\yh\tools\ffmpeg-9.0.2-essentials_build\bin\ffmpeg.exe
+11:44:10 [INFO]   git         = C:\Program Files\Git\cmd\git.exe
+11:44:10 [INFO]   java        = D:\yh\tools\jdk\bin\java.exe
+11:44:10 [INFO]   jdk         = D:\yh\tools\jdk
+11:44:10 [INFO]   makeappx    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makeappx.exe
+11:44:10 [INFO]   ndk         = D:\yh\tools\android-sdk\ndk\28.2.13676358
+11:44:10 [INFO]   netref      = C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+11:44:10 [INFO]   node        = C:\Program Files\nodejs\node.exe
+11:44:10 [INFO]   nuget       = D:\yh\tools\nuget\nuget.exe
+11:44:10 [INFO]   roslyn      = C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe
+11:44:10 [INFO]   sdk         = D:\yh\tools\android-sdk
+11:44:10 [INFO]   sdkEmu      = C:\Users\<user>\AppData\Local\Android\Sdk
+11:44:10 [INFO]   sdkmanager  = D:\yh\tools\android-sdk\cmdline-tools\latest\bin\sdkmanager.bat
+11:44:10 [INFO]   signtool    = C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+11:44:10 [INFO]   strip       = D:\yh\tools\android-sdk\ndk\28.2.13676358\toolchains\llvm\prebuilt\windows-x86_64\bin\llvm-strip.exe
+11:44:10 [OK] 00_probe_tools: OK 
+11:44:10 [STEP] 01_stage_and_unit_tests: RUN 
+11:44:11 [INFO] > node.exe D:\yh\aa007\stage\tools\build_native_data.js
+    library: 13 chapters, 611 articles; langs: 68 (273 keys, 0 filled from en/vi); changelog: 7
+11:44:12 [INFO]   library: 13 chapters, 611 articles; langs: 68 (273 keys, 0 filled from en/vi); changelog: 7
+11:44:12 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\engine_test.js
+    Templates tested: 120 checks pass: 3893 fail: 72
+     FAIL Quß╗æc ß║ñn 4 Gi├íp T├¡ Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nam: exp Tß╗ï got Th├¼n ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn
+     FAIL Thi├¬n Viß╗çt 2 Mß║¡u Th├¼n Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Lß╗▒c S─⌐ 2 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL K├¼nh D╞░╞íng 4 Canh Ngß╗ì Nam: exp Th├ón got Dß║¡u ; Qu├╜ Tß╗ï Nam: exp Dß║ºn got Sß╗¡u ; Gi├íp Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Thanh Long 2 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nam: exp Dß║¡u got Tuß║Ñt
+     FAIL T╞░ß╗¢ng Qu├ón 4 Canh Ngß╗ì Nam: exp  got T├¡ ; ─Éinh Sß╗¡u Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp  got T├¡
+     FAIL Tß║Ñu Th╞░ 3 Canh Ngß╗ì Nam: exp  got Sß╗¡u ; Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL L╞░u H├á 2 Canh Ngß╗ì Nam: exp Th├¼n got M├úo ; Canh Ngß╗ì Nß╗»: exp Th├¼n got M├úo
+     FAIL ─É├áo Hoa 1 Canh Ngß╗ì Nam: exp Th├¼n got M├úo
+     FAIL Long Tr├¼ 3 Canh Ngß╗ì Nam: exp Dß║¡u got Tuß║Ñt ; Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Kiß║┐p S├ít 4 Canh Ngß╗ì Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi ; Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Phi Li├¬m 4 Canh Ngß╗ì Nam: exp M├úo got Dß║ºn ; Canh Dß║ºn Nam: exp M├úo got Dß║ºn ; Canh Ngß╗ì Nß╗»: exp M├úo got Dß║ºn
+     FAIL Tiß╗âu Hao 1 Canh Dß║ºn Nam: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éiß║┐u Kh├ích 7 Canh Dß║ºn Nam: exp  got T├¡ ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u ; ─Éinh M├úo Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quß║ú T├║ 12 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Qu├╜ M├úo Nam: exp Dß║ºn got Sß╗¡u
+     FAIL Hß╗ông Loan 2 Canh Dß║ºn Nam: exp  got Sß╗¡u ; Canh Ngß╗ì Nß╗»: exp Th├ón got Dß║¡u
+     FAIL Ph├í To├íi 6 Nh├óm Th├¼n Nam: exp Dß║ºn got Sß╗¡u ; Mß║¡u Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u ; Canh Th├¼n Nß╗»: exp Dß║ºn got Sß╗¡u
+     FAIL Quan Phß╗º 1 Qu├╜ Tß╗ï Nam: exp Dß║ºn,Dß║¡u got Sß╗¡u
+     FAIL Phß╗Ñc Binh 2 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt ; Canh Dß║ºn Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Hß╗ë Thß║ºn 2 Canh Ngß╗ì Nß╗»: exp  got Sß╗¡u ; Canh Dß║ºn Nß╗»: exp  got Sß╗¡u
+     FAIL Hoa C├íi 1 Canh Ngß╗ì Nß╗»: exp Dß║¡u got Tuß║Ñt
+     FAIL Thi├¬n Khß╗æc 1 Qu├╜ M├╣i Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL ─Éß║íi Hao 1 Canh Dß║ºn Nß╗»: exp Tuß║Ñt got Hß╗úi
+     FAIL Th├íi Tuß║┐ 1 Canh Dß║ºn Nß╗»: exp M├úo got Dß║ºn
+    Ex Gi├íp T├¡ T3 giß╗¥ M├úo: Mß╗çnh Sß╗¡u Th├ón M├╣i Hß╗Åa Tß╗ï Linh M├╣i
+    Ex2 d╞░╞íng nß╗»: Hß╗Åa Hß╗úi Linh Sß╗¡u
+    Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n)
+    Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+11:44:12 [INFO]   Thi├¬n H├¼nh T4: T├¡ Di├¬u: Th├¼n (s├ích: T├╜, Th├¼n) Ty le khop: 98.18% (sai lech con lai do nhan sao nam tren ranh gioi 2 o trong hinh SWF)
+11:44:12 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\calendar_test.js
+    calendar_test: 18/18 passed
+11:44:12 [INFO]   calendar_test: 18/18 passed
+11:44:12 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\i18n_test.js
+    languages complete: 68/68
+11:44:13 [INFO]   languages complete: 68/68
+11:44:13 [OK] 01_stage_and_unit_tests: OK 
+11:44:13 [STEP] 01b_native_crosscheck: RUN 
+11:44:13 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa007\crosscheck\cls D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa007\stage\tools\tests\native\Dump.java
+11:44:15 [INFO] > java.exe -cp D:\yh\aa007\crosscheck\cls Dump D:\yh\aa007\crosscheck\j_charts.json D:\yh\aa007\crosscheck\j_cal.json D:\yh\aa007\crosscheck\j_l2s.json
+11:44:16 [INFO] > node.exe D:\yh\aa007\stage\tools\tests\native\js_dump.js D:\yh\aa007\crosscheck\j_charts.json D:\yh\aa007\crosscheck\j_cal.json D:\yh\aa007\crosscheck\j_l2s.json
+    charts: 3000 compared, 3000 identical, 0 different
+    calendar days: 4000 compared, 4000 identical
+    lunar2solar: 1608 compared, 1608 identical
+11:44:18 [OK]   JS vs Java: charts: 3000 compared, 3000 identical, 0 different
+11:44:18 [OK]   JS vs Java: calendar days: 4000 compared, 4000 identical
+11:44:18 [OK]   JS vs Java: lunar2solar: 1608 compared, 1608 identical
+11:44:18 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa007\crosscheck\DumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa007\stage\src\windows\Core.cs D:\yh\aa007\stage\src\windows\Core2.cs D:\yh\aa007\stage\src\windows\Qr.cs D:\yh\aa007\stage\tools\tests\native\DumpCs.cs
+11:44:24 [INFO] > DumpCs.exe D:\yh\aa007\crosscheck\c_charts.json D:\yh\aa007\crosscheck\c_cal.json D:\yh\aa007\crosscheck\c_l2s.json D:\yh\aa007\crosscheck\c_qr.txt
+11:44:24 [OK]   C# vs Java (byte-identical): charts=identical, cal=identical, l2s=identical
+11:44:24 [INFO] > javac.exe -encoding UTF-8 -nowarn -d D:\yh\aa007\crosscheck\cls D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Assistant.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Cal.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Engine.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Fold.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Glass.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\I18n.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Json.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Library.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Lunar.java D:\yh\aa007\stage\src\android\java\com\appliedastrology\tuvi\core\Theme.java D:\yh\aa007\stage\tools\tests\native\GlassDumpJ.java
+11:44:26 [INFO] > java.exe -cp D:\yh\aa007\crosscheck\cls GlassDumpJ D:\yh\aa007\crosscheck\g_j.bin
+11:44:27 [INFO] > csc.exe /nologo /target:exe /optimize+ /codepage:65001 /out:D:\yh\aa007\crosscheck\GlassDumpCs.exe /nostdlib+ /noconfig /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\mscorlib.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll /r:C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Drawing.dll D:\yh\aa007\stage\src\windows\Core.cs D:\yh\aa007\stage\src\windows\Core2.cs D:\yh\aa007\stage\tools\tests\native\GlassDumpCs.cs
+11:44:33 [INFO] > GlassDumpCs.exe D:\yh\aa007\crosscheck\g_c.bin
+11:44:34 [OK]   Liquid Glass C# vs Java: identical (8828016 bytes, sha256 83543d2c1720420a)
+11:44:34 [OK] 01b_native_crosscheck: OK 
+11:44:34 [STEP] 30_git_commit_push: RUN 
+11:44:34 [INFO] > git.exe config core.quotepath false
+11:44:34 [INFO] > git.exe add -A src tools assets docs output/0.0.7 test_reports/0.0.7 screenshots A.I Brain - Second Brain reports build_scripts AG_REPORT_v0.0.7.md translations README.md TECHNICAL_UPDATE_NOTES.md CHANGELOG.md build_release_0.0.7.ps1 BUILD_v0.0.7.bat BUILD_TEST_v0.0.7.bat BUILD_ONLY_v0.0.7.bat PUBLISH_v0.0.7.bat .gitignore .gitattributes LICENSE
+    warning: in the working copy of 'TECHNICAL_UPDATE_NOTES.md', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'docs/index.html', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'docs/privacy.html', LF will be replaced by CRLF the next time Git touches it
+    warning: in the working copy of 'reports/work_progress/WORK_PROGRESS_v0.0.7.md', LF will be replaced by CRLF the next time Git touches it
+11:44:35 [INFO] > git.exe add -u .
+11:44:35 [INFO] > git.exe commit -m release: Yomi-Applied Astrology v0.0.7 - renamed Yomi- (68 languages), Yomi logo + icons, repository moved to YomiHub-Project, Network & VPN card removed, Windows narrow-window layout fix, Setup.exe display name + old shortcut cleanup, 56-step selftest, README (Standard template), files reorganized (build_scripts, reports); Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/Setup.exe/portable
+    [main 66fda04] release: Yomi-Applied Astrology v0.0.7 - renamed Yomi- (68 languages), Yomi logo + icons, repository moved to YomiHub-Project, Network & VPN card removed, Windows narrow-window layout fix, Setup.exe display name + old shortcut cleanup, 56-step selftest, README (Standard template), files reorganized (build_scripts, reports); Android arm64-v8a/armeabi-v7a/x86_64, Windows appxbundle/msi/Setup.exe/portable
+     4 files changed, 19 insertions(+), 4 deletions(-)
+11:44:38 [INFO] > git.exe config http.postBuffer 524288000
+11:44:38 [INFO] > git.exe config http.lowSpeedLimit 0
+11:44:38 [INFO] > git.exe fetch origin main
+    From https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-
+     * branch            main       -> FETCH_HEAD
+11:44:39 [INFO] > git.exe rev-list --count HEAD..origin/main
+    0
+11:44:39 [INFO] > git.exe push origin HEAD:main
+    To https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-.git
+       b7c566f..66fda04  HEAD -> main
+11:44:43 [INFO] > git.exe tag -f v0.0.7
+    Updated tag 'v0.0.7' (was b7c566f)
+11:44:43 [INFO] > git.exe push -f origin v0.0.7
+    To https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-.git
+     + b7c566f...66fda04 v0.0.7 -> v0.0.7 (forced update)
+11:44:47 [OK] 30_git_commit_push: OK 
+11:44:47 [STEP] 31_github_release: RUN 
+11:44:50 [INFO]   release id 458960409 https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/releases/tag/v0.0.7
+11:44:51 [INFO]   already uploaded SHA256SUMS-0.0.7.txt (sha256 match) - skip
+11:44:51 [INFO]   already uploaded Yomi-AppliedAstrology-0.0.7-arm64-v8a.apk (sha256 match) - skip
+11:44:51 [INFO]   already uploaded Yomi-AppliedAstrology-0.0.7-armeabi-v7a.apk (sha256 match) - skip
+11:44:51 [INFO]   already uploaded Yomi-AppliedAstrology-0.0.7-signing-certificate.cer (sha256 match) - skip
+11:44:51 [INFO]   already uploaded Yomi-AppliedAstrology-0.0.7-windows-appx-install.bat (sha256 match) - skip
+11:44:51 [INFO]   already uploaded Yomi-AppliedAstrology-0.0.7-windows-arm64.msi (sha256 match) - skip
+11:44:51 [INFO]   already uploaded Yomi-AppliedAstrology-0.0.7-windows-portable.zip (sha256 match) - skip
+11:44:51 [INFO]   already uploaded Yomi-AppliedAstrology-0.0.7-windows-Setup.exe (sha256 match) - skip
+11:44:51 [INFO]   already uploaded Yomi-AppliedAstrology-0.0.7-windows-x64.msi (sha256 match) - skip
+11:44:51 [INFO]   already uploaded Yomi-AppliedAstrology-0.0.7-windows-x86.msi (sha256 match) - skip
+11:44:51 [INFO]   already uploaded Yomi-AppliedAstrology-0.0.7-windows.appxbundle (sha256 match) - skip
+11:44:51 [INFO]   already uploaded Yomi-AppliedAstrology-0.0.7-x86_64.apk (sha256 match) - skip
+11:44:51 [INFO]   already uploaded test-video-device_SM-N960N-android_test_video.mp4 (sha256 match) - skip
+11:44:51 [INFO]   already uploaded test-video-device_SM-N960N-android_test_video_part2.mp4 (sha256 match) - skip
+11:44:51 [INFO]   already uploaded test-video-emulator_Medium_Phone_API_37.0-android_test_video.mp4 (sha256 match) - skip
+11:44:51 [INFO]   already uploaded test-video-emulator_OOS_Android6_API23-android_test_video.mp4 (sha256 match) - skip
+11:44:51 [INFO]   already uploaded test-video-windows-windows_test_video.mp4 (sha256 match) - skip
+11:44:52 [OK]   verified SHA256SUMS-0.0.7.txt 1243 bytes state=uploaded sha256:218e2df5a5b9ea243c7e990dbd781ca982f9f9f9226042aaacc1a52a977ca0f2
+11:44:52 [OK]   verified Yomi-AppliedAstrology-0.0.7-arm64-v8a.apk 2846433 bytes state=uploaded sha256:a711f1f1ecb3959318e4f30bbab193d337920c17231d4a45e15709d5443b0915
+11:44:52 [OK]   verified Yomi-AppliedAstrology-0.0.7-armeabi-v7a.apk 2846435 bytes state=uploaded sha256:045a53047cabaee16a5a2e5eff887cba805e6a2568480f5ef6ddb85e9caf2f59
+11:44:52 [OK]   verified Yomi-AppliedAstrology-0.0.7-signing-certificate.cer 794 bytes state=uploaded sha256:2d208698cad1bf9672284d91571c0f74d5dafd93ad7fecef3b0d86f75a52fe73
+11:44:52 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows-appx-install.bat 1693 bytes state=uploaded sha256:fa5766e204c963515546f1ec93c847b162511f7cdf188245501420c73c264a26
+11:44:52 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows-arm64.msi 2236416 bytes state=uploaded sha256:6f03f2bd8276925e1ab5e2d7e483e63b0460c34178d9a0c07dbb607547527489
+11:44:52 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows-portable.zip 2740965 bytes state=uploaded sha256:104f64f07e31a045ea0776dcaf900fe07876fb10aec0a8b233a8d519e6df1a86
+11:44:52 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows-Setup.exe 2815376 bytes state=uploaded sha256:3bf9dea07ccec4ae05c3c793960ba8105c0a83ca2c657e3fd5f03d8da5331242
+11:44:52 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows-x64.msi 2260992 bytes state=uploaded sha256:7da5ad2d172699b5ab03f6ed8d8dafd75705e6041b7414ffd526187e58f99241
+11:44:52 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows-x86.msi 2265088 bytes state=uploaded sha256:d9ce2e408a6ce3ddf8d080164291ad013686cfc47bd9992d23297f2475128fce
+11:44:52 [OK]   verified Yomi-AppliedAstrology-0.0.7-windows.appxbundle 9623273 bytes state=uploaded sha256:a6801275e9fa4be7bfd8061329bc4a4e079cbab72ca9af9a6344cc534e1b500a
+11:44:52 [OK]   verified Yomi-AppliedAstrology-0.0.7-x86_64.apk 2846430 bytes state=uploaded sha256:c98ded5d21b9065d2c9dd152ab631c522cf9845c7aedb4a35883a89e50f74acb
+11:44:52 [OK]   verified test-video-device_SM-N960N-android_test_video.mp4 19437301 bytes state=uploaded sha256:c5a84e731eeada568f6085bcb0143a782baabbf945f3f8a76b53818bc7f4e38d
+11:44:52 [OK]   verified test-video-device_SM-N960N-android_test_video_part2.mp4 1633804 bytes state=uploaded sha256:043e741aeff0769ff12f57919ceb34ca7718969b4df53a1badaf6583ebccd9e6
+11:44:52 [OK]   verified test-video-emulator_Medium_Phone_API_37.0-android_test_video.mp4 10035462 bytes state=uploaded sha256:284184fe949c30b166e6461be5d86600c0568b23d0dd589621575137ed759c1d
+11:44:52 [OK]   verified test-video-emulator_OOS_Android6_API23-android_test_video.mp4 12028341 bytes state=uploaded sha256:590a5de2d071e5a440003782b886151ce6a819bf3bc20671a4d7b0b63fc2691a
+11:44:52 [OK]   verified test-video-windows-windows_test_video.mp4 6860441 bytes state=uploaded sha256:b46565156c6856ad73749fe3255982a8c11ff5926c5039587661e42eed1e7ab8
+11:44:52 [OK]   Release: https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/releases/tag/v0.0.7
+11:44:52 [OK] 31_github_release: OK 
+11:44:52 [STEP] 32_github_pages_about: RUN 
+11:44:53 [OK]   GitHub Pages already on main /docs: https://yomihub-project.github.io/Applied-Astrology-T-Vi-/
+11:44:54 [OK]   About website: https://YomiHub-Project.github.io/Applied-Astrology-T-Vi-/
+11:44:55 [INFO]   Pages build: building
+11:45:11 [INFO]   Pages build: building
+11:45:26 [INFO]   Pages build: building
+11:45:42 [INFO]   Pages build: building
+11:45:57 [INFO]   Pages build: building
+11:46:13 [INFO]   Pages build: built
+11:46:13 [OK]   https://YomiHub-Project.github.io/Applied-Astrology-T-Vi-/ -> HTTP 200, 40877 bytes
+11:46:14 [OK]   https://YomiHub-Project.github.io/Applied-Astrology-T-Vi-/privacy.html -> HTTP 200, 20033 bytes
+11:46:14 [OK] 32_github_pages_about: OK 
+11:46:14 [OK] === ALL DONE ===

@@ -44,7 +44,7 @@
 10:57:53 update check https://api.github.com/repos/YomiHub-Project/Applied-Astrology-T-Vi-/releases/latest
 10:57:54 update latest=0.0.6 current=0.0.7 newer=False asset=AppliedAstrology-0.0.6-windows-portable.zip
 10:57:54 SELFTEST PASS 30_update_check latest=0.0.6 current=0.0.7 newer=False assets=18 asset=AppliedAstrology-0.0.6-windows-portable.zip
-10:57:57 update downloaded C:\Users\nguye\AppData\Local\Temp\AppliedAstrology-update\AppliedAstrology-0.0.6-windows-portable.zip 2681917
+10:57:57 update downloaded C:\Users\<user>\AppData\Local\Temp\AppliedAstrology-update\AppliedAstrology-0.0.6-windows-portable.zip 2681917
 10:57:57 SELFTEST PASS 31_update_download AppliedAstrology-0.0.6-windows-portable.zip done 2681917/2681917 1408ms 
 10:57:59 SELFTEST-LOG-639312874791065448
 10:57:59 SELFTEST PASS 32_app_logs native=11047 chars

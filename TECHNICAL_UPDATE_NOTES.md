@@ -83,7 +83,7 @@ Bản phát hành đầu tiên đánh dấu sự chuyển đổi lịch sử t�
 
 ### A. Kiểm thử trên thiết bị vật lý (Real Device Testing)
 - **Thiết bị**: Samsung Galaxy Note 9 (Model: `SM-N960N`, Android 10, ABI: `arm64-v8a`).
-- **Hình thức**: Kết nối qua ADB USB Debugging (`281038ac31217ece`).
+- **Hình thức**: Kết nối qua ADB USB Debugging (`<device-serial>`).
 - **Thực hiện**:
   1. Cài đặt file `AppliedAstrology-0.0.1-arm64-v8a.apk` qua `adb install -r` -> **Success (Streamed Install)**.
   2. Khởi chạy Activity `com.visicons.appliedastrology/.MainActivity` -> Khởi động tức thì < 0.8s.

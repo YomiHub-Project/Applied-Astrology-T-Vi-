@@ -130,7 +130,7 @@ Quét toàn bộ thư mục moko-resources (XML) và Flutter l10n (.arb):
 Đã chạy công cụ kiểm tra thiết bị:
 - **Lệnh ADB:** `D:\yh\tools\android-sdk\platform-tools\adb.exe devices -l`
   - **Thiết bị thật kết nối qua USB:**
-    - **Mã định danh (Serial):** `281038ac31217ece`
+    - **Mã định danh (Serial):** `<device-serial>`
     - **Trạng thái:** `device` (Đã xác thực và kết nối trực tiếp)
     - **Mẫu máy:** **Samsung Galaxy Note 9 (`SM-N960N`)**
     - **Thông số:** Sản phẩm `crownlteks`, kiến trúc `arm64-v8a`, hệ điều hành Android 10 (API 29). Sẵn sàng để Claude cài đặt và kiểm thử trực tiếp!

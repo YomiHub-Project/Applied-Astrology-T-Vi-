@@ -7,8 +7,8 @@
 ## Task A: Kiểm tra môi trường phát triển
 
 - **ADB (`D:\yh\tools\android-sdk\platform-tools\adb.exe devices -l`)**:
-  - `281038ac31217ece` — trạng thái `device`, `product:crownlteks`, `model:SM_N960N`, `device:crownlteks`, `transport_id:20`
-- **Android Emulator (`C:\Users\nguye\AppData\Local\Android\Sdk\emulator\emulator.exe -list-avds`)**:
+  - `<device-serial>` — trạng thái `device`, `product:crownlteks`, `model:SM_N960N`, `device:crownlteks`, `transport_id:20`
+- **Android Emulator (`C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe -list-avds`)**:
   - Tổng cộng **5 AVD**:
     1. `Medium_Phone_API_37.0`
     2. `OOS_Android6_API23`

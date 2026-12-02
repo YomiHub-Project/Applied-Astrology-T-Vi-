@@ -10,3 +10,7 @@ src/shared/
 # v0.0.7: tệp nháp/phiên làm việc cục bộ (không đưa lên git)
 _scratch/
 AG_DRAFT_*.md
+
+# 02/12/2026: video kiểm thử được đưa vào test_reports/<ver>/videos/
+!test_reports/**/*.mp4
+!test_reports/build_logs/

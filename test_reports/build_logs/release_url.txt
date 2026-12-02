@@ -1,0 +1,1 @@
+release_url=https://github.com/YomiHub-Project/Applied-Astrology-T-Vi-/releases/tag/v0.0.7

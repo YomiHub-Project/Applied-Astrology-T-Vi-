@@ -7,7 +7,7 @@
 |---|---|---|
 | Android SDK | `D:\yh\tools\android-sdk` (platforms 34–37, build-tools **36.0.0**, cmdline-tools, platform-tools) | `android.jar` (API 35), d8, aapt2, zipalign, apksigner, adb, sdkmanager, avdmanager |
 | Android NDK | `D:\yh\tools\android-sdk\ndk\28.2.13676358` | `clang` biên dịch `libaacore.so` cho 3 ABI, `llvm-strip` |
-| Emulator + AVD | `C:\Users\nguye\AppData\Local\Android\Sdk\emulator\emulator.exe` | Chạy `Medium_Phone_API_37.0`, `OOS_Android6_API23` (`-gpu auto`) |
+| Emulator + AVD | `C:\Users\<user>\AppData\Local\Android\Sdk\emulator\emulator.exe` | Chạy `Medium_Phone_API_37.0`, `OOS_Android6_API23` (`-gpu auto`) |
 | JDK | `D:\yh\tools\jdk` | `javac`, `jar`, `java` (đối chiếu chéo) |
 | Roslyn `csc` | `C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe` | Biên dịch app WinForms + Setup.exe (tham chiếu .NET 4.x tại `C:\Windows\Microsoft.NET\Framework64\v4.0.30319`) |
 | Windows SDK 10.0.26100 | `C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\` | `makeappx.exe` (appxbundle), `signtool.exe` (ký exe/msi/appx) |
@@ -16,12 +16,12 @@
 | Node.js | `C:\Program Files\nodejs\node.exe` | `build_native_data.js`, unit test JS, `zip_recompress.js` (zopfli WebAssembly ở `tools/zopfli_vendor`) |
 | ffmpeg 9.0.2 | `D:\yh\tools\ffmpeg-9.0.2-essentials_build\bin\ffmpeg.exe` | Quay video kiểm thử Windows (`gdigrab`) |
 | Git | `C:\Program Files\Git\cmd\git.exe` + Git Credential Manager | Commit/push, lấy token cho API Release (không in ra) |
-| GitHub Desktop | `C:\Users\nguye\AppData\Local\GitHubDesktop` | Đăng nhập GitHub (cấp credential), xem lịch sử commit, cấu hình danh tính git |
+| GitHub Desktop | `C:\Users\<user>\AppData\Local\GitHubDesktop` | Đăng nhập GitHub (cấp credential), xem lịch sử commit, cấu hình danh tính git |
 | PowerShell 5.1 | hệ thống | Chạy `build_release_0.0.N.ps1` (qua `.bat`) |
 | scrcpy 5.0.1 | `D:\yh\tools\scrcpy` | Xem/điều khiển màn hình Android qua USB (thủ công) |
 | Android Studio | `D:\programs\ads\bin\studio64.exe` | Có sẵn nhưng pipeline **không** dùng Gradle/IDE; chỉ dùng SDK/emulator của nó |
-| Visual Studio Code | `C:\Users\nguye\AppData\Local\Programs\Microsoft VS Code` | Xem/sửa tay mã nguồn (tùy chọn) |
-| Google Antigravity | `C:\Users\nguye\AppData\Local\Programs\Antigravity\antigravity.exe` | Tác nhân AI thứ hai (Gemini), nhận việc qua `/swarm` (xem `09`) |
+| Visual Studio Code | `C:\Users\<user>\AppData\Local\Programs\Microsoft VS Code` | Xem/sửa tay mã nguồn (tùy chọn) |
+| Google Antigravity | `C:\Users\<user>\AppData\Local\Programs\Antigravity\antigravity.exe` | Tác nhân AI thứ hai (Gemini), nhận việc qua `/swarm` (xem `09`) |
 | Có sẵn, chưa dùng cho dự án | `D:\yh\tools\flutter`, `flutter329`, `mingw64`, `cargo`, `rustup`, gradle 9.3.1 (zip) | – |
 
 ## 2. Phía Claude (phiên AI từ xa)

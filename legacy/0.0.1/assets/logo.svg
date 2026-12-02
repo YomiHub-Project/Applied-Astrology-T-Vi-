@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1024" height="1024">
+  <!-- Yomi-Applied Astrology – logo vector (cùng hình học với MainActivity.Logo / Icons.Logo) -->
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="15" y1="85" x2="85" y2="15">
+      <stop offset="0" stop-color="#1A9BB0"/><stop offset=".5" stop-color="#1F7BD6"/><stop offset="1" stop-color="#5038CC"/>
+    </linearGradient>
+  </defs>
+  <rect x=".3" y=".3" width="99.4" height="99.4" rx="15" fill="#fff" stroke="#D9D9DE" stroke-width=".6"/>
+  <circle cx="50" cy="50" r="41.5" fill="url(#g)"/>
+  <circle cx="50" cy="50" r="38.4" fill="none" stroke="#fff" stroke-width="1.2"/>
+  <circle cx="50" cy="50" r="27.4" fill="#fff"/>
+  <path fill="url(#g)" d="M50 24.9 A25.1 25.1 0 0 0 50 75.1 A12.55 12.55 0 0 0 50 50 A12.55 12.55 0 0 1 50 24.9 Z"/>
+  <circle cx="50" cy="37.6" r="4.0" fill="url(#g)"/>
+  <circle cx="50" cy="62.4" r="4.0" fill="#fff"/>
+</svg>

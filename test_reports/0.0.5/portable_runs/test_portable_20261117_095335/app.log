@@ -1,0 +1,263 @@
+﻿2026-11-17 10:20:27 start v0.0.5 native os=Microsoft Windows NT 10.0.26300.0 arch=x64 install=portable compat= selftest=True
+2026-11-17 10:20:27 SELFTEST start 51 steps
+2026-11-17 10:20:29 build solar,15,8,1995,6
+2026-11-17 10:20:29 SELFTEST PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+2026-11-17 10:20:31 SELFTEST PASS 02_palace_detail related=4
+2026-11-17 10:20:32 build lunar,1,2,2023,3
+2026-11-17 10:20:33 SELFTEST PASS 03_lunar_input solar=22/3/2023
+2026-11-17 10:20:34 SELFTEST PASS 04_qr size=29
+2026-11-17 10:20:35 capture Parameter is not valid.
+2026-11-17 10:20:36 capture Parameter is not valid.
+2026-11-17 10:20:37 saved D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\test_reports\0.0.5\windows\portable_native\exports\LaSo-Nguyễn_Văn_An-2023.png
+2026-11-17 10:20:37 SELFTEST PASS 05_png bytes=203687
+2026-11-17 10:20:38 capture Parameter is not valid.
+2026-11-17 10:20:38 capture Parameter is not valid.
+2026-11-17 10:20:39 toast Đã lưu lá số.
+2026-11-17 10:20:40 SELFTEST PASS 06_save_profile saved=1
+2026-11-17 10:20:40 capture Parameter is not valid.
+2026-11-17 10:20:41 SELFTEST PASS 07_library_home chapters=13 articles=611
+2026-11-17 10:20:41 capture Parameter is not valid.
+2026-11-17 10:20:43 SELFTEST PASS 08_library_chapter items=10
+2026-11-17 10:20:43 capture Parameter is not valid.
+2026-11-17 10:20:44 SELFTEST PASS 09_reader chars=21432
+2026-11-17 10:20:45 capture Parameter is not valid.
+2026-11-17 10:20:46 search Hóa Kỵ
+2026-11-17 10:20:48 SELFTEST PASS 10_search results=599 2571ms
+2026-11-17 10:20:49 capture Parameter is not valid.
+2026-11-17 10:20:50 search thien phu
+2026-11-17 10:20:53 SELFTEST PASS 11_search_noaccent results=604
+2026-11-17 10:20:53 capture Parameter is not valid.
+2026-11-17 10:20:55 SELFTEST PASS 12_assistant_overview chars=1379
+2026-11-17 10:20:55 capture Parameter is not valid.
+2026-11-17 10:20:57 SELFTEST PASS 13_assistant_question chars=1322
+2026-11-17 10:20:57 capture Parameter is not valid.
+2026-11-17 10:20:58 SELFTEST PASS 14_assistant_year chars=2330
+2026-11-17 10:20:59 capture Parameter is not valid.
+2026-11-17 10:21:00 SELFTEST PASS 15_settings_theme ivory-light
+2026-11-17 10:21:01 capture Parameter is not valid.
+2026-11-17 10:21:02 setting lang=en
+2026-11-17 10:21:02 SELFTEST PASS 16_settings_language_en Settings
+2026-11-17 10:21:02 capture Parameter is not valid.
+2026-11-17 10:21:04 setting lang=ja
+2026-11-17 10:21:04 SELFTEST PASS 17_settings_language_ja ライブラリ
+2026-11-17 10:21:05 capture Parameter is not valid.
+2026-11-17 10:21:06 SELFTEST PASS 18_settings_font_layout 
+2026-11-17 10:21:07 capture Parameter is not valid.
+2026-11-17 10:21:08 SELFTEST PASS 19_chart_list_layout 
+2026-11-17 10:21:08 capture Parameter is not valid.
+2026-11-17 10:21:10 SELFTEST PASS 20_desktop_dex desktop=True
+2026-11-17 10:21:11 capture Parameter is not valid.
+2026-11-17 10:21:12 saved D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\test_reports\0.0.5\windows\portable_native\exports\AppliedAstrology-backup-2026-11-17.json
+2026-11-17 10:21:12 toast バックアップを書き出し: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\test_reports\0.0.5\windows\portable_native\exports\AppliedAstrology-backup-2026-11-17.json
+2026-11-17 10:21:12 SELFTEST PASS 21_backup_export 
+2026-11-17 10:21:12 capture Parameter is not valid.
+2026-11-17 10:21:14 toast データを復元しました
+2026-11-17 10:21:14 SELFTEST PASS 22_backup_import royal-gold
+2026-11-17 10:21:15 capture Parameter is not valid.
+2026-11-17 10:21:16 net 277ms ip=14.163.142.75 warp=off
+2026-11-17 10:21:23 SELFTEST PASS 23_network_check 接続済み · 遅延: 277 ms
+IP: 14.163.142.75 · 場所: VN · PoP HKG · WARP は検出されません
+2026-11-17 10:21:23 capture Parameter is not valid.
+2026-11-17 10:21:26 SELFTEST PASS 24_calendar_view days=30 today=17/11
+2026-11-17 10:21:26 capture Parameter is not valid.
+2026-11-17 10:21:28 SELFTEST PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+2026-11-17 10:21:28 capture Parameter is not valid.
+2026-11-17 10:21:29 SELFTEST PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+2026-11-17 10:21:30 capture Parameter is not valid.
+2026-11-17 10:21:31 SELFTEST PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+2026-11-17 10:21:31 capture Parameter is not valid.
+2026-11-17 10:21:33 SELFTEST PASS 28_paper_background paper=vangchanh
+2026-11-17 10:21:33 capture Parameter is not valid.
+2026-11-17 10:21:36 SELFTEST PASS 29_about_view current=about
+2026-11-17 10:21:36 capture Parameter is not valid.
+2026-11-17 10:21:38 update check https://api.github.com/repos/kiritokmn1403/Applied-Astrology-T-Vi-/releases/latest
+2026-11-17 10:21:38 update latest=0.0.4 current=0.0.5 newer=False asset=AppliedAstrology-0.0.4-windows-portable.zip
+2026-11-17 10:21:38 SELFTEST PASS 30_update_check latest=0.0.4 current=0.0.5 newer=False assets=16 asset=AppliedAstrology-0.0.4-windows-portable.zip
+2026-11-17 10:21:39 capture Parameter is not valid.
+2026-11-17 10:21:42 update downloaded C:\Users\<user>\AppData\Local\Temp\AppliedAstrology-update\AppliedAstrology-0.0.4-windows-portable.zip 2850092
+2026-11-17 10:21:42 SELFTEST PASS 31_update_download AppliedAstrology-0.0.4-windows-portable.zip done 2850092/2850092 2131ms 
+2026-11-17 10:21:43 capture Parameter is not valid.
+2026-11-17 10:21:44 SELFTEST-LOG-639305077043247638
+2026-11-17 10:21:44 SELFTEST PASS 32_app_logs native=5606 chars
+2026-11-17 10:21:44 capture Parameter is not valid.
+2026-11-17 10:21:45 CRASH SELFTEST SELFTEST synthetic error
+2026-11-17 10:21:46 SELFTEST PASS 33_error_report crash files=1 url=1182 chars
+2026-11-17 10:21:47 capture Parameter is not valid.
+2026-11-17 10:21:49 SELFTEST FAIL 34_safe_area client={Width=0, Height=0} header={X=8,Y=6,Width=0,Height=288} nav={X=8,Y=-66,Width=0,Height=58} content={X=0,Y=298,Width=0,Height=0}
+2026-11-17 10:21:49 capture Parameter is not valid.
+2026-11-17 10:21:50 setting lang=fr
+2026-11-17 10:21:50 SELFTEST PASS 35_language_fr_new Calendrier
+2026-11-17 10:21:51 capture Parameter is not valid.
+2026-11-17 10:21:52 build solar,15,8,1995,6
+2026-11-17 10:21:53 SELFTEST PASS 36_restore_defaults 
+2026-11-17 10:21:53 capture Parameter is not valid.
+2026-11-17 10:21:55 SELFTEST PASS 37_glass_liquid blur=480x272 header={Width=0, Height=173}
+2026-11-17 10:21:55 capture Parameter is not valid.
+2026-11-17 10:21:57 SELFTEST PASS 38_glass_frost frost
+2026-11-17 10:21:57 capture Parameter is not valid.
+2026-11-17 10:22:03 SELFTEST PASS 39_glass_off off
+2026-11-17 10:22:04 capture Parameter is not valid.
+2026-11-17 10:22:07 SELFTEST PASS 40_glass_sliders blur=30 refr=0,9 spec=0,8
+2026-11-17 10:22:07 capture Parameter is not valid.
+2026-11-17 10:22:10 SELFTEST PASS 41_glass_bg_aurora aurora
+2026-11-17 10:22:10 capture Parameter is not valid.
+2026-11-17 10:22:12 toast Khôi phục Liquid Glass mặc định
+2026-11-17 10:22:12 SELFTEST PASS 42_glass_reset bg=nebula blur=18
+2026-11-17 10:22:12 capture Parameter is not valid.
+2026-11-17 10:22:14 SELFTEST PASS 43_native_no_webview webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) process=AppliedAstrology
+2026-11-17 10:22:14 capture Parameter is not valid.
+2026-11-17 10:22:15 SELFTEST PASS 44_lang_all_68 68/68 
+2026-11-17 10:22:16 capture Parameter is not valid.
+2026-11-17 10:22:17 setting lgOn=False
+2026-11-17 10:22:18 setting lgOn=True
+2026-11-17 10:22:18 SELFTEST PASS 45_glass_toggle off=True saved=True on=True i18n68=True mode=liquid
+2026-11-17 10:22:18 capture Parameter is not valid.
+2026-11-17 10:22:22 search Hóa Kỵ
+2026-11-17 10:22:25 SELFTEST PASS 46_perf_scroll frames=60 avg=1.3ms p90=1.7ms max=4.9ms bgBuilds=0 range=21400px
+2026-11-17 10:22:25 capture Parameter is not valid.
+2026-11-17 10:22:29 SELFTEST FAIL 47_perf_modal open+paint=24ms size=0x144 liquid=False
+2026-11-17 10:22:30 capture Parameter is not valid.
+2026-11-17 10:22:30 capture Parameter is not valid.
+2026-11-17 10:22:35 SELFTEST PASS 48_perf_tabs max=2252ms chart=224ms calendar=804ms library=2252ms assistant=133ms saved=32ms settings=257ms about=209ms 
+2026-11-17 10:22:36 capture Parameter is not valid.
+2026-11-17 10:22:38 SELFTEST PASS 49_perf_settings applySettings=280ms/273ms resize=3ms nebula=35ms builds=10
+2026-11-17 10:22:38 capture Parameter is not valid.
+2026-11-17 10:22:42 toast Khôi phục Liquid Glass mặc định
+2026-11-17 10:22:42 SELFTEST PASS 50_glass_stability errors=0 mode=liquid crashes=0 liquidBuilds=2
+2026-11-17 10:22:44 SELFTEST PASS 51_perf_memory managed=32MB workingSet=103MB private=79MB bgBuilds=25
+2026-11-17 10:22:44 capture Parameter is not valid.
+2026-11-17 10:22:45 SELFTEST_DONE 49/51
+2026-11-17 10:22:47 capture Parameter is not valid.
+2026-11-17 10:22:48 start v0.0.5 native os=Microsoft Windows NT 10.0.26300.0 arch=x64 install=portable compat=win7 selftest=True
+2026-11-17 10:22:49 SELFTEST start 51 steps
+2026-11-17 10:22:50 build solar,15,8,1995,6
+2026-11-17 10:22:51 SELFTEST PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+2026-11-17 10:22:52 SELFTEST PASS 02_palace_detail related=4
+2026-11-17 10:22:54 build lunar,1,2,2023,3
+2026-11-17 10:22:54 SELFTEST PASS 03_lunar_input solar=22/3/2023
+2026-11-17 10:22:55 capture Parameter is not valid.
+2026-11-17 10:22:56 SELFTEST PASS 04_qr size=29
+2026-11-17 10:22:57 capture Parameter is not valid.
+2026-11-17 10:22:57 capture Parameter is not valid.
+2026-11-17 10:22:59 saved D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\test_reports\0.0.5\windows\portable_compat_win7\exports\LaSo-Nguyễn_Văn_An-2023.png
+2026-11-17 10:22:59 SELFTEST PASS 05_png bytes=203687
+2026-11-17 10:23:00 capture Parameter is not valid.
+2026-11-17 10:23:00 capture Parameter is not valid.
+2026-11-17 10:23:01 toast Đã lưu lá số.
+2026-11-17 10:23:01 SELFTEST PASS 06_save_profile saved=2
+2026-11-17 10:23:02 capture Parameter is not valid.
+2026-11-17 10:23:03 SELFTEST PASS 07_library_home chapters=13 articles=611
+2026-11-17 10:23:03 capture Parameter is not valid.
+2026-11-17 10:23:05 SELFTEST PASS 08_library_chapter items=10
+2026-11-17 10:23:05 capture Parameter is not valid.
+2026-11-17 10:23:07 SELFTEST PASS 09_reader chars=21432
+2026-11-17 10:23:07 capture Parameter is not valid.
+2026-11-17 10:23:08 search Hóa Kỵ
+2026-11-17 10:23:11 SELFTEST PASS 10_search results=599 2832ms
+2026-11-17 10:23:11 capture Parameter is not valid.
+2026-11-17 10:23:12 search thien phu
+2026-11-17 10:23:14 SELFTEST PASS 11_search_noaccent results=604
+2026-11-17 10:23:15 capture Parameter is not valid.
+2026-11-17 10:23:16 SELFTEST PASS 12_assistant_overview chars=1379
+2026-11-17 10:23:16 capture Parameter is not valid.
+2026-11-17 10:23:18 SELFTEST PASS 13_assistant_question chars=1322
+2026-11-17 10:23:18 capture Parameter is not valid.
+2026-11-17 10:23:19 SELFTEST PASS 14_assistant_year chars=2330
+2026-11-17 10:23:20 capture Parameter is not valid.
+2026-11-17 10:23:21 SELFTEST PASS 15_settings_theme ivory-light
+2026-11-17 10:23:22 capture Parameter is not valid.
+2026-11-17 10:23:23 setting lang=en
+2026-11-17 10:23:23 SELFTEST PASS 16_settings_language_en Settings
+2026-11-17 10:23:23 capture Parameter is not valid.
+2026-11-17 10:23:25 setting lang=ja
+2026-11-17 10:23:25 SELFTEST PASS 17_settings_language_ja ライブラリ
+2026-11-17 10:23:25 capture Parameter is not valid.
+2026-11-17 10:23:27 SELFTEST PASS 18_settings_font_layout 
+2026-11-17 10:23:27 capture Parameter is not valid.
+2026-11-17 10:23:29 SELFTEST PASS 19_chart_list_layout 
+2026-11-17 10:23:29 capture Parameter is not valid.
+2026-11-17 10:23:31 SELFTEST PASS 20_desktop_dex desktop=True
+2026-11-17 10:23:31 capture Parameter is not valid.
+2026-11-17 10:23:33 saved D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\test_reports\0.0.5\windows\portable_compat_win7\exports\AppliedAstrology-backup-2026-11-17.json
+2026-11-17 10:23:33 toast バックアップを書き出し: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\test_reports\0.0.5\windows\portable_compat_win7\exports\AppliedAstrology-backup-2026-11-17.json
+2026-11-17 10:23:33 SELFTEST PASS 21_backup_export 
+2026-11-17 10:23:33 capture Parameter is not valid.
+2026-11-17 10:23:35 toast データを復元しました
+2026-11-17 10:23:35 SELFTEST PASS 22_backup_import royal-gold
+2026-11-17 10:23:35 capture Parameter is not valid.
+2026-11-17 10:23:37 net 290ms ip=14.163.142.75 warp=off
+2026-11-17 10:23:44 SELFTEST PASS 23_network_check 接続済み · 遅延: 290 ms
+IP: 14.163.142.75 · 場所: VN · PoP HKG · WARP は検出されません
+2026-11-17 10:23:44 capture Parameter is not valid.
+2026-11-17 10:23:46 SELFTEST PASS 24_calendar_view days=30 today=17/11
+2026-11-17 10:23:46 capture Parameter is not valid.
+2026-11-17 10:23:48 SELFTEST PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+2026-11-17 10:23:49 capture Parameter is not valid.
+2026-11-17 10:23:50 SELFTEST PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+2026-11-17 10:23:50 capture Parameter is not valid.
+2026-11-17 10:23:51 SELFTEST PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+2026-11-17 10:23:52 capture Parameter is not valid.
+2026-11-17 10:23:53 SELFTEST PASS 28_paper_background paper=vangchanh
+2026-11-17 10:23:53 capture Parameter is not valid.
+2026-11-17 10:23:55 SELFTEST PASS 29_about_view current=about
+2026-11-17 10:23:56 capture Parameter is not valid.
+2026-11-17 10:23:57 update check https://api.github.com/repos/kiritokmn1403/Applied-Astrology-T-Vi-/releases/latest
+2026-11-17 10:23:57 update latest=0.0.4 current=0.0.5 newer=False asset=AppliedAstrology-0.0.4-windows-portable.zip
+2026-11-17 10:23:57 SELFTEST PASS 30_update_check latest=0.0.4 current=0.0.5 newer=False assets=16 asset=AppliedAstrology-0.0.4-windows-portable.zip
+2026-11-17 10:23:58 capture Parameter is not valid.
+2026-11-17 10:24:00 update downloaded C:\Users\<user>\AppData\Local\Temp\AppliedAstrology-update\AppliedAstrology-0.0.4-windows-portable.zip 2850092
+2026-11-17 10:24:01 SELFTEST PASS 31_update_download AppliedAstrology-0.0.4-windows-portable.zip done 2850092/2850092 1407ms 
+2026-11-17 10:24:01 capture Parameter is not valid.
+2026-11-17 10:24:02 SELFTEST-LOG-639305078426056285
+2026-11-17 10:24:02 SELFTEST PASS 32_app_logs native=14693 chars
+2026-11-17 10:24:02 capture Parameter is not valid.
+2026-11-17 10:24:04 CRASH SELFTEST SELFTEST synthetic error
+2026-11-17 10:24:04 SELFTEST PASS 33_error_report crash files=1 url=1204 chars
+2026-11-17 10:24:04 capture Parameter is not valid.
+2026-11-17 10:24:06 SELFTEST FAIL 34_safe_area client={Width=0, Height=0} header={X=8,Y=6,Width=0,Height=288} nav={X=8,Y=-66,Width=0,Height=58} content={X=0,Y=298,Width=0,Height=0}
+2026-11-17 10:24:06 capture Parameter is not valid.
+2026-11-17 10:24:07 setting lang=fr
+2026-11-17 10:24:08 SELFTEST PASS 35_language_fr_new Calendrier
+2026-11-17 10:24:08 capture Parameter is not valid.
+2026-11-17 10:24:10 build solar,15,8,1995,6
+2026-11-17 10:24:10 SELFTEST PASS 36_restore_defaults 
+2026-11-17 10:24:10 capture Parameter is not valid.
+2026-11-17 10:24:12 SELFTEST PASS 37_glass_liquid blur=480x272 header={Width=0, Height=173}
+2026-11-17 10:24:12 capture Parameter is not valid.
+2026-11-17 10:24:13 SELFTEST PASS 38_glass_frost frost
+2026-11-17 10:24:14 capture Parameter is not valid.
+2026-11-17 10:24:15 SELFTEST PASS 39_glass_off off
+2026-11-17 10:24:16 capture Parameter is not valid.
+2026-11-17 10:24:18 SELFTEST PASS 40_glass_sliders blur=30 refr=0,9 spec=0,8
+2026-11-17 10:24:18 capture Parameter is not valid.
+2026-11-17 10:24:20 SELFTEST PASS 41_glass_bg_aurora aurora
+2026-11-17 10:24:21 capture Parameter is not valid.
+2026-11-17 10:24:23 toast Khôi phục Liquid Glass mặc định
+2026-11-17 10:24:23 SELFTEST PASS 42_glass_reset bg=nebula blur=18
+2026-11-17 10:24:23 capture Parameter is not valid.
+2026-11-17 10:24:24 SELFTEST PASS 43_native_no_webview webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) [compat win7] process=AppliedAstrology
+2026-11-17 10:24:25 capture Parameter is not valid.
+2026-11-17 10:24:26 SELFTEST PASS 44_lang_all_68 68/68 
+2026-11-17 10:24:26 capture Parameter is not valid.
+2026-11-17 10:24:27 setting lgOn=False
+2026-11-17 10:24:28 setting lgOn=True
+2026-11-17 10:24:28 SELFTEST PASS 45_glass_toggle off=True saved=True on=True i18n68=True mode=liquid
+2026-11-17 10:24:29 capture Parameter is not valid.
+2026-11-17 10:24:32 search Hóa Kỵ
+2026-11-17 10:24:34 SELFTEST PASS 46_perf_scroll frames=60 avg=1.7ms p90=2.7ms max=10.3ms bgBuilds=0 range=21400px
+2026-11-17 10:24:35 capture Parameter is not valid.
+2026-11-17 10:24:38 SELFTEST FAIL 47_perf_modal open+paint=26ms size=0x144 liquid=False
+2026-11-17 10:24:39 capture Parameter is not valid.
+2026-11-17 10:24:40 capture Parameter is not valid.
+2026-11-17 10:24:45 SELFTEST PASS 48_perf_tabs max=2316ms chart=173ms calendar=605ms library=2316ms assistant=143ms saved=95ms settings=242ms about=274ms 
+2026-11-17 10:24:46 capture Parameter is not valid.
+2026-11-17 10:24:48 SELFTEST PASS 49_perf_settings applySettings=317ms/311ms resize=0ms nebula=44ms builds=10
+2026-11-17 10:24:48 capture Parameter is not valid.
+2026-11-17 10:24:53 toast Khôi phục Liquid Glass mặc định
+2026-11-17 10:24:53 SELFTEST PASS 50_glass_stability errors=0 mode=liquid crashes=0 liquidBuilds=2
+2026-11-17 10:24:54 capture Parameter is not valid.
+2026-11-17 10:24:55 SELFTEST PASS 51_perf_memory managed=31MB workingSet=96MB private=72MB bgBuilds=19
+2026-11-17 10:24:55 capture Parameter is not valid.
+2026-11-17 10:24:56 SELFTEST_DONE 49/51
+2026-11-17 10:24:58 capture Parameter is not valid.
+2026-11-17 10:24:59 start v0.0.5 native os=Microsoft Windows NT 10.0.26300.0 arch=x64 install=portable compat= selftest=False
