@@ -13,6 +13,13 @@ Chi tiết theo phút nằm trong `WORK_PROGRESS_v<ver>.md`; chi tiết kỹ thu
 
 ---
 
+## 02/12/2026 08:45–~10:00 · Claude · 0.0.7 · Đẩy tệp kiểm thử + bản cũ lên GitHub, lọc nhạy cảm, dọn máy
+- Đã làm: quét repo + lịch sử (không có token/khóa; thay email cá nhân, tên người dùng Windows, serial Note 9 ở 57 tệp); đưa lên `test_reports/` video kiểm thử 0.0.2–0.0.7, crosscheck, log portable, `0.0.7_round1`, `0.0.7_windows_retest`, `build_logs/`; `legacy/0.0.1`; sửa `.gitignore`. Đối chiếu từng tệp với cây GitHub (0 thiếu, 0 lệch kích thước) rồi mới xóa: `D:\yh\aa002–aa006`, `aa_archive` cũ, thư mục 0.0.1, build log cũ; repo trên máy chuyển sang sparse-checkout.
+- Kết quả: commit `a3f650c` (894 tệp), `e3376a8` (698 tệp). Khóa ký giữ nguyên; khóa 0.0.1 chuyển vào `aa002_keys\old_v0.0.1`.
+- Sơ suất: `build_logs\v004_tmp` bị xóa khi chưa có trên GitHub (gói đồng bộ 0.0.4 – có trong lịch sử git; 2 ghi chú `tun_004*.md` + `qr.tgz` mất).
+- Còn dở / bàn giao: email cá nhân vẫn ở thông tin tác giả 28 commit cũ (cần viết lại lịch sử nếu muốn xóa).
+- Bài học đã ghi vào: 04, 10.
+
 ## 27/11/2026 07:59–~08:40 · Claude · Website · Chuyển website sang Yomi-Website, thêm Tải Xuống + Hướng Dẫn
 - Đã làm:
   - Đọc A.I Brain; tóm tắt yêu cầu, Kiệt xác nhận: đặt site vào `Yomi-Website/applied-astrology/` (gốc repo là site YomiHub), thêm liên kết từ Trang Chủ YomiHub.

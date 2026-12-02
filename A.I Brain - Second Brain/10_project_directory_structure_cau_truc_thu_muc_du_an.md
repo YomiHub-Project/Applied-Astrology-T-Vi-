@@ -29,8 +29,11 @@
 ├─ assets/                         (0.0.7) yomi_logo_source.png (logo Yomi gốc), logo.svg (vector), logo_*.png, app_icon.ico (8 cỡ)
 ├─ output/<ver>/                   tệp cài đặt + SHA256SUMS (0.0.1 … 0.0.6) – được commit
 ├─ test_reports/<ver>/             TEST_REPORT.md, all_results.json, perf_compare*.json, native_crosscheck.txt,
-│                                  android/<thiết bị>/selftest/*.png, windows/<gói>/*.png, *.mp4 (mp4 không commit)
-│  └─ 0.0.6_round1/                báo cáo lượt 1 của 0.0.6
+│                                  android/<thiết bị>/selftest/*.png, windows/<gói>/*.png, *.mp4 (mp4 được commit từ 02/12/2026),
+│                                  videos/ (video từ D:\yh\aa00N), crosscheck/, portable_runs/<lần chạy>/ (app.log, store.json)
+│  ├─ 0.0.6_round1/, 0.0.7_round1/, 0.0.7_windows_retest/   lượt kiểm thử phụ
+│  └─ build_logs/                  bản sao build_logs/ (log build + kiểm thử 0.0.2 → 0.0.7, đã lọc thông tin cá nhân)
+├─ legacy/0.0.1/                   (02/12/2026) mã nguồn bản 0.0.1 (WebView), không kèm keystore
 ├─ build_logs/                     build_<ver>_<ngày>_<giờ>.log, status.json (gitignore)
 ├─ screenshots/                    ảnh minh họa cũ cho README
 ├─ .github/workflows/scala.yml     do Kiệt thêm trên github.com (16/11/2026)
@@ -69,3 +72,8 @@ D:\yh\
 ## 4. Đường dẫn trên điện thoại (Android)
 - Dữ liệu app: SharedPreferences `aa_store`.
 - Kết quả selftest: `/sdcard/Android/data/com.appliedastrology.tuvi/files/selftest/` (`results.json`, `steps.jsonl`, `NN_<bước>.png`).
+
+## Máy của Kiệt sau đợt dọn 02/12/2026
+- Bản sao repo trên máy dùng **sparse-checkout** (`git sparse-checkout list`): KHÔNG có `output/0.0.1–0.0.6`, `test_reports/0.0.2–0.0.6`, `test_reports/0.0.6_round1`, `legacy/`, `build_scripts/archive/` – các thư mục này vẫn đủ trên GitHub. Cần xem lại: `git sparse-checkout add` hoặc đọc trên github.com. Không dùng `git sparse-checkout disable` trừ khi cần (sẽ tải lại ~1 GB).
+- Đã xóa: `D:\yh\aa002`…`aa006` (thư mục build cũ), `D:\yh\aa_archive\0.0.3|0.0.5|0.0.6`, thư mục bản 0.0.1 `…\Applied Astrology (Tử Vi)\A.I Project - Tử Vi Ứng Dụng`, build log 0.0.2–0.0.6 trong `build_logs/`.
+- Giữ: `D:\yh\aa002_keys` (khóa ký, + `old_v0.0.1\appliedastrology.jks` của bản 0.0.1), `D:\yh\aa007`, `aa007_assets`, `aa006_refs` (repo tham khảo + script dịch), `aa_archive\0.0.7`, `aa_archive\brain`, tệp `.swf` gốc.

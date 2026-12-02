@@ -135,8 +135,12 @@ tools/              build_native_data.js, i18n_v4…v7, make_icons_v7.py, tests/
 docs/               RELEASE_NOTES_<ver>.md; index.html + privacy.html chỉ còn là trang chuyển hướng sang website mới
 translations/       Bản dịch thư viện Bửu Đình (đang làm dần, xem translations/PROGRESS.md)
 build_scripts/      archive/: script các bản cũ (0.0.2 → 0.0.6)
+legacy/0.0.1/       Mã nguồn bản 0.0.1 (WebView, lưu trữ để tham khảo)
 reports/            work_progress/ (nhật ký tiến độ), antigravity/ (báo cáo tác nhân)
-test_reports/<ver>/ Báo cáo kiểm thử tự động (TEST_REPORT.md, all_results.json, ảnh)
+test_reports/<ver>/ Báo cáo kiểm thử: TEST_REPORT.md, all_results.json, ảnh chụp, videos/ (video kiểm thử),
+                    crosscheck/ (đối chiếu JS/Java/C#), portable_runs/ (log các lần chạy portable)
+test_reports/0.0.7_round1/, 0.0.7_windows_retest/  Lượt kiểm thử 1 và lượt chạy lại Windows của 0.0.7
+test_reports/build_logs/  Log build + kiểm thử của mọi bản (0.0.2 → 0.0.7)
 output/<ver>/       Tệp cài đặt của từng bản
 A.I Brain - Second Brain/  Kiến trúc, quy trình, bài học – bắt buộc đọc trước khi làm việc
 ```
