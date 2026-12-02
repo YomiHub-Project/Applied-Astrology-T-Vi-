@@ -1,0 +1,207 @@
+﻿--------- beginning of main
+--------- beginning of system
+11-26 09:56:23.582 31476 31476 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 09:56:23.586 31476 31476 I AndroidRuntime: Using default boot image
+11-26 09:56:23.586 31476 31476 I AndroidRuntime: Leaving lock profiling enabled
+11-26 09:56:23.589 31476 31476 D AndroidRuntime: addProductProperty
+11-26 09:56:23.589 31476 31476 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 09:56:23.589 31476 31476 D AndroidRuntime: addProductProperty: else
+11-26 09:56:23.716 31476 31476 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+11-26 09:56:24.028 31476 31476 D AndroidRuntime: Shutting down VM
+11-26 09:56:24.626 31585 31585 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 09:56:24.631 31585 31585 I AndroidRuntime: Using default boot image
+11-26 09:56:24.631 31585 31585 I AndroidRuntime: Leaving lock profiling enabled
+11-26 09:56:24.633 31585 31585 D AndroidRuntime: addProductProperty
+11-26 09:56:24.634 31585 31585 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 09:56:24.634 31585 31585 D AndroidRuntime: addProductProperty: else
+11-26 09:56:24.772 31585 31585 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 09:56:24.818 31585 31585 D AndroidRuntime: Shutting down VM
+11-26 09:56:25.216 31701 31701 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 09:56:25.220 31701 31701 I AndroidRuntime: Using default boot image
+11-26 09:56:25.220 31701 31701 I AndroidRuntime: Leaving lock profiling enabled
+11-26 09:56:25.223 31701 31701 D AndroidRuntime: addProductProperty
+11-26 09:56:25.223 31701 31701 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 09:56:25.223 31701 31701 D AndroidRuntime: addProductProperty: else
+11-26 09:56:25.356 31701 31701 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 09:56:25.545 31701 31701 D AndroidRuntime: Shutting down VM
+11-26 09:56:28.749  9911  9911 I AppliedAstrology: start v0.0.7 native abi=arm64-v8a sdk=29 device=samsung SM-N960N selftest=true
+11-26 09:56:28.952  9911 31871 I AppliedAstrology: library warm 289ms
+11-26 09:56:30.275  9911  9911 I AppliedAstrology: SELFTEST start 56 steps
+11-26 09:56:30.395  9911  9911 I AppliedAstrology: build solar,15,8,1995,6
+11-26 09:56:30.425  9911  9911 I AppliedAstrology: SELFTEST PASS 01_chart_build lunar=20/7/1995 cuc=Thß╗ò Ng┼⌐ Cß╗Ñc menh=Dß║ºn
+11-26 09:56:33.206  9911  9911 I AppliedAstrology: SELFTEST PASS 02_palace_detail related=4
+11-26 09:56:35.954  9911  9911 I AppliedAstrology: build lunar,1,2,2023,3
+11-26 09:56:35.988  9911  9911 I AppliedAstrology: SELFTEST PASS 03_lunar_input solar=22/3/2023
+11-26 09:56:38.819  9911  9911 I AppliedAstrology: SELFTEST PASS 04_qr size=29
+11-26 09:56:44.293  9911  9911 I AppliedAstrology: saved Download/AppliedAstrology/LaSo-Nguyß╗àn_V─ân_An-2023.png
+11-26 09:56:44.340  9911  9911 I AppliedAstrology: SELFTEST PASS 05_png bytes=399470
+11-26 09:56:49.471  9911  9911 I AppliedAstrology: toast ─É├ú l╞░u l├í sß╗æ.
+11-26 09:56:49.507  9911  9911 I AppliedAstrology: SELFTEST PASS 06_save_profile saved=1
+11-26 09:56:52.384  9911  9911 I AppliedAstrology: SELFTEST PASS 07_library_home chapters=13 articles=611
+11-26 09:56:55.195  9911  9911 I AppliedAstrology: SELFTEST PASS 08_library_chapter items=10
+11-26 09:56:58.043  9911  9911 I AppliedAstrology: SELFTEST PASS 09_reader chars=21432
+11-26 09:57:00.989  9911  9911 I AppliedAstrology: search H├│a Kß╗╡
+11-26 09:57:01.270  9911  9911 I AppliedAstrology: SELFTEST PASS 10_search results=300 native=true 313ms
+11-26 09:57:04.097  9911  9911 I AppliedAstrology: search thien phu
+11-26 09:57:04.189  9911  9911 I AppliedAstrology: SELFTEST PASS 11_search_noaccent results=300
+11-26 09:57:07.055  9911  9911 I AppliedAstrology: SELFTEST PASS 12_assistant_overview chars=1379
+11-26 09:57:09.999  9911  9911 I AppliedAstrology: SELFTEST PASS 13_assistant_question chars=1322
+11-26 09:57:12.944  9911  9911 I AppliedAstrology: SELFTEST PASS 14_assistant_year chars=2330
+11-26 09:57:15.981  9911  9911 I AppliedAstrology: SELFTEST PASS 15_settings_theme ivory-light
+11-26 09:57:18.820  9911  9911 I AppliedAstrology: setting lang=en
+11-26 09:57:18.948  9911  9911 I AppliedAstrology: SELFTEST PASS 16_settings_language_en Settings
+11-26 09:57:21.631  9911  9911 I AppliedAstrology: setting lang=ja
+11-26 09:57:21.796  9911  9911 I AppliedAstrology: SELFTEST PASS 17_settings_language_ja πâ⌐πéñπâûπâ⌐πâ¬
+11-26 09:57:24.722  9911  9911 I AppliedAstrology: SELFTEST PASS 18_settings_font_layout 
+11-26 09:57:27.549  9911  9911 I AppliedAstrology: SELFTEST PASS 19_chart_list_layout 
+11-26 09:57:30.595  9911  9911 I AppliedAstrology: SELFTEST PASS 20_desktop_dex wide=true dex=false
+11-26 09:57:33.483  9911  9911 I AppliedAstrology: saved Download/AppliedAstrology/AppliedAstrology-backup-2026-11-26.json
+11-26 09:57:33.485  9911  9911 I AppliedAstrology: toast πâÉπââπé»πéóπââπâùπéÆµ¢╕πüìσç║πüù: Download/AppliedAstrology/AppliedAstrology-backup-2026-11-26.json
+11-26 09:57:33.486  9911  9911 I AppliedAstrology: SELFTEST PASS 21_backup_export 
+11-26 09:57:36.321  9911  9911 I AppliedAstrology: toast πâçπâ╝πé┐πéÆσ╛⌐σàâπüùπü╛πüùπüƒ
+11-26 09:57:36.322  9911  9911 I AppliedAstrology: SELFTEST PASS 22_backup_import royal-gold
+11-26 09:57:39.304  9911  9911 I AppliedAstrology: SELFTEST PASS 23_no_network_tools networkCard=removed
+11-26 09:57:42.447  9911  9911 I AppliedAstrology: SELFTEST PASS 24_calendar_view days=30 today=26/11
+11-26 09:57:45.476  9911  9911 I AppliedAstrology: SELFTEST PASS 25_calendar_tet_2026 1/1/2026 Nh├óm Tuß║Ñt | Canh Dß║ºn | B├¡nh Ngß╗ì tiet=Lß║¡p Xu├ón T╞░ Mß╗çnh truc=Th├ánh ev=Tß║┐t Nguy├¬n ─É├ín
+11-26 09:57:48.436  9911  9911 I AppliedAstrology: SELFTEST PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+11-26 09:57:51.525  9911  9911 I AppliedAstrology: SELFTEST PASS 27_calendar_sixty rows=60 1995=ß║ñt Hß╗úi S╞ín ─Éß║ºu Hß╗Åa
+11-26 09:57:54.563  9911  9911 I AppliedAstrology: SELFTEST PASS 28_paper_background paper=vangchanh
+11-26 09:57:57.551  9911  9911 I AppliedAstrology: SELFTEST PASS 29_about_view current=about
+11-26 09:58:00.404  9911  9911 I AppliedAstrology: update check https://api.github.com/repos/YomiHub-Project/Applied-Astrology-T-Vi-/releases/latest
+11-26 09:58:01.299  9911  9911 I AppliedAstrology: update latest=0.0.6 current=0.0.7 newer=false asset=AppliedAstrology-0.0.6-arm64-v8a.apk
+11-26 09:58:01.301  9911  9911 I AppliedAstrology: SELFTEST PASS 30_update_check latest=0.0.6 current=0.0.7 newer=false assets=18 asset=AppliedAstrology-0.0.6-arm64-v8a.apk
+11-26 09:58:07.356  9911 32425 I AppliedAstrology: update downloaded /storage/emulated/0/Android/data/com.appliedastrology.tuvi/cache/updates/AppliedAstrology-0.0.6-arm64-v8a.apk 2842337
+11-26 09:58:07.783  9911  9911 I AppliedAstrology: SELFTEST PASS 31_update_download AppliedAstrology-0.0.6-arm64-v8a.apk done 2842337/2842337 3505ms 
+11-26 09:58:10.660  9911  9911 I AppliedAstrology: SELFTEST-LOG-1795661890660
+11-26 09:58:10.662  9911  9911 I AppliedAstrology: SELFTEST PASS 32_app_logs native=3819 chars
+11-26 09:58:13.670  9911  9911 I AppliedAstrology: SELFTEST PASS 33_error_report crash files=1 url=1754 chars
+11-26 09:58:17.613  9911  9911 I AppliedAstrology: SELFTEST PASS 34_safe_area nav 2475-2680 / root 2708 insets t=0 b=0 header.top=21 sdk=29
+11-26 09:58:20.392  9911  9911 I AppliedAstrology: setting lang=fr
+11-26 09:58:20.519  9911  9911 I AppliedAstrology: SELFTEST PASS 35_language_fr_new Calendrier
+11-26 09:58:23.554  9911  9911 I AppliedAstrology: build solar,15,8,1995,6
+11-26 09:58:23.577  9911  9911 I AppliedAstrology: SELFTEST PASS 36_restore_defaults 
+11-26 09:58:26.613  9911  9911 I AppliedAstrology: SELFTEST PASS 37_glass_liquid blur=360x677 band=1384x211 a=255 ready=141ms render=12ms
+11-26 09:58:29.591  9911  9911 I AppliedAstrology: SELFTEST PASS 38_glass_frost frost
+11-26 09:58:32.453  9911  9911 I AppliedAstrology: SELFTEST PASS 39_glass_off off
+11-26 09:58:35.220  9911  9911 I AppliedAstrology: SELFTEST PASS 40_glass_sliders blur=30.0 refr=0.9 spec=0.8
+11-26 09:58:38.214  9911  9911 I AppliedAstrology: SELFTEST PASS 41_glass_bg_aurora aurora
+11-26 09:58:41.205  9911  9911 I AppliedAstrology: toast Kh├┤i phß╗Ñc Liquid Glass mß║╖c ─æß╗ïnh
+11-26 09:58:41.206  9911  9911 I AppliedAstrology: SELFTEST PASS 42_glass_reset bg=nebula blur=18
+11-26 09:58:44.157  9911  9911 I AppliedAstrology: SELFTEST PASS 43_native_no_webview webviews=0 engine=Native Android Views (no WebView)
+11-26 09:58:47.072  9911  9911 I AppliedAstrology: SELFTEST PASS 44_lang_all_68 68/68 
+11-26 09:58:49.867  9911  9911 I AppliedAstrology: setting lgOn=false
+11-26 09:58:49.920  9911  9911 I AppliedAstrology: setting lgOn=true
+11-26 09:58:49.991  9911  9911 I AppliedAstrology: SELFTEST PASS 45_glass_toggle off=true saved=true on=true i18n68=true mode=liquid
+11-26 09:58:52.979  9911  9911 I AppliedAstrology: search H├│a Kß╗╡
+11-26 09:58:56.131  9911  9911 I AppliedAstrology: SELFTEST PASS 46_perf_scroll frames=179 avg=16.9ms p90=16.7ms max=50.5ms jank(>33ms)=0% cards=124 redraws=1291/ticks=175
+11-26 09:58:59.380  9911  9911 I AppliedAstrology: SELFTEST PASS 47_perf_modal open=2ms (UI) bandReady=226ms render=90ms size=1342x2385
+11-26 09:59:04.689  9911  9911 I AppliedAstrology: SELFTEST PASS 48_perf_tabs max=80ms chart=54ms calendar=80ms library=30ms assistant=8ms saved=10ms settings=38ms about=21ms 
+11-26 09:59:07.586  9911  9911 I AppliedAstrology: SELFTEST PASS 49_perf_settings applySettings=48ms / 31ms bgBuild=168ms (luß╗ông nß╗ün)
+11-26 09:59:10.822  9911  9911 I AppliedAstrology: toast Kh├┤i phß╗Ñc Liquid Glass mß║╖c ─æß╗ïnh
+11-26 09:59:11.224  9911  9911 I AppliedAstrology: SELFTEST PASS 50_glass_stability errors=0 bgReady=true band=true crashes=0 settle=379ms
+11-26 09:59:13.943  9911  9911 I AppliedAstrology: SELFTEST PASS 51_perf_memory heap=80/256 MB bands=60 frames=15
+11-26 09:59:17.311  9911  9911 I AppliedAstrology: SELFTEST PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 479ms
+11-26 09:59:20.081  9911  9911 I AppliedAstrology: search H├│a Kß╗╡
+11-26 09:59:20.164  9911  9911 I AppliedAstrology: SELFTEST PASS 53_results_paging results=300 firstPage=40 showMore=true afterMore=80
+11-26 09:59:22.966  9911  9911 I AppliedAstrology: SELFTEST PASS 54_library_warm chapters=13/13 lastArticleOfEach=0ms
+11-26 09:59:26.298  9911  9911 I AppliedAstrology: SELFTEST PASS 55_safe_area visible=[0,84][1440,2792] header=105..316 nav=2566..2764 insets=0,0,0,0 api=29 narrow
+11-26 09:59:29.131  9911  9911 I AppliedAstrology: SELFTEST PASS 56_branding app_name Yomi-=68/68 repo=true label=Yomi-Tß╗¡ Vi ß╗¿ng Dß╗Ñng
+11-26 09:59:31.993  9911  9911 I AppliedAstrology: SELFTEST_DONE 56/56
+11-26 09:59:53.270 31197 31197 I AppliedAstrology: start v0.0.7 native abi=arm64-v8a sdk=29 device=samsung SM-N960N selftest=false
+11-26 09:59:53.393 31197  1370 I AppliedAstrology: library warm 200ms
+11-26 10:00:01.092  1478  1478 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 10:00:01.107  1478  1478 I AndroidRuntime: Using default boot image
+11-26 10:00:01.107  1478  1478 I AndroidRuntime: Leaving lock profiling enabled
+11-26 10:00:01.110  1478  1478 D AndroidRuntime: addProductProperty
+11-26 10:00:01.110  1478  1478 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 10:00:01.110  1478  1478 D AndroidRuntime: addProductProperty: else
+11-26 10:00:01.323  1478  1478 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 10:00:01.605  1478  1478 D AndroidRuntime: Shutting down VM
+11-26 10:00:02.401  1499  1499 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 10:00:02.404  1499  1499 I AndroidRuntime: Using default boot image
+11-26 10:00:02.404  1499  1499 I AndroidRuntime: Leaving lock profiling enabled
+11-26 10:00:02.406  1499  1499 D AndroidRuntime: addProductProperty
+11-26 10:00:02.406  1499  1499 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 10:00:02.406  1499  1499 D AndroidRuntime: addProductProperty: else
+11-26 10:00:02.510  1499  1499 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 10:00:02.788  1499  1499 D AndroidRuntime: Shutting down VM
+11-26 10:00:03.550  1513  1513 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 10:00:03.553  1513  1513 I AndroidRuntime: Using default boot image
+11-26 10:00:03.553  1513  1513 I AndroidRuntime: Leaving lock profiling enabled
+11-26 10:00:03.555  1513  1513 D AndroidRuntime: addProductProperty
+11-26 10:00:03.555  1513  1513 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 10:00:03.555  1513  1513 D AndroidRuntime: addProductProperty: else
+11-26 10:00:03.660  1513  1513 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 10:00:03.949  1513  1513 D AndroidRuntime: Shutting down VM
+11-26 10:00:04.718  1527  1527 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 10:00:04.721  1527  1527 I AndroidRuntime: Using default boot image
+11-26 10:00:04.721  1527  1527 I AndroidRuntime: Leaving lock profiling enabled
+11-26 10:00:04.722  1527  1527 D AndroidRuntime: addProductProperty
+11-26 10:00:04.722  1527  1527 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 10:00:04.722  1527  1527 D AndroidRuntime: addProductProperty: else
+11-26 10:00:04.827  1527  1527 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 10:00:05.094  1527  1527 D AndroidRuntime: Shutting down VM
+11-26 10:00:05.858  1543  1543 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 10:00:05.861  1543  1543 I AndroidRuntime: Using default boot image
+11-26 10:00:05.861  1543  1543 I AndroidRuntime: Leaving lock profiling enabled
+11-26 10:00:05.863  1543  1543 D AndroidRuntime: addProductProperty
+11-26 10:00:05.863  1543  1543 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 10:00:05.863  1543  1543 D AndroidRuntime: addProductProperty: else
+11-26 10:00:05.967  1543  1543 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 10:00:06.246  1543  1543 D AndroidRuntime: Shutting down VM
+11-26 10:00:07.026  1559  1559 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 10:00:07.029  1559  1559 I AndroidRuntime: Using default boot image
+11-26 10:00:07.029  1559  1559 I AndroidRuntime: Leaving lock profiling enabled
+11-26 10:00:07.030  1559  1559 D AndroidRuntime: addProductProperty
+11-26 10:00:07.030  1559  1559 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 10:00:07.030  1559  1559 D AndroidRuntime: addProductProperty: else
+11-26 10:00:07.134  1559  1559 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 10:00:07.403  1559  1559 D AndroidRuntime: Shutting down VM
+11-26 10:00:08.177  1591  1591 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 10:00:08.180  1591  1591 I AndroidRuntime: Using default boot image
+11-26 10:00:08.180  1591  1591 I AndroidRuntime: Leaving lock profiling enabled
+11-26 10:00:08.182  1591  1591 D AndroidRuntime: addProductProperty
+11-26 10:00:08.182  1591  1591 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 10:00:08.182  1591  1591 D AndroidRuntime: addProductProperty: else
+11-26 10:00:08.285  1591  1591 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 10:00:08.553  1591  1591 D AndroidRuntime: Shutting down VM
+11-26 10:00:09.308  1624  1624 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 10:00:09.311  1624  1624 I AndroidRuntime: Using default boot image
+11-26 10:00:09.311  1624  1624 I AndroidRuntime: Leaving lock profiling enabled
+11-26 10:00:09.313  1624  1624 D AndroidRuntime: addProductProperty
+11-26 10:00:09.313  1624  1624 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 10:00:09.313  1624  1624 D AndroidRuntime: addProductProperty: else
+11-26 10:00:09.420  1624  1624 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 10:00:09.691  1624  1624 D AndroidRuntime: Shutting down VM
+11-26 10:00:10.462  1651  1651 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 10:00:10.466  1651  1651 I AndroidRuntime: Using default boot image
+11-26 10:00:10.466  1651  1651 I AndroidRuntime: Leaving lock profiling enabled
+11-26 10:00:10.467  1651  1651 D AndroidRuntime: addProductProperty
+11-26 10:00:10.467  1651  1651 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 10:00:10.467  1651  1651 D AndroidRuntime: addProductProperty: else
+11-26 10:00:10.578  1651  1651 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 10:00:10.859  1651  1651 D AndroidRuntime: Shutting down VM
+11-26 10:00:11.635  1670  1670 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 10:00:11.638  1670  1670 I AndroidRuntime: Using default boot image
+11-26 10:00:11.638  1670  1670 I AndroidRuntime: Leaving lock profiling enabled
+11-26 10:00:11.640  1670  1670 D AndroidRuntime: addProductProperty
+11-26 10:00:11.640  1670  1670 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 10:00:11.640  1670  1670 D AndroidRuntime: addProductProperty: else
+11-26 10:00:11.745  1670  1670 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 10:00:12.028  1670  1670 D AndroidRuntime: Shutting down VM
+11-26 10:00:12.785  1711  1711 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 10:00:12.788  1711  1711 I AndroidRuntime: Using default boot image
+11-26 10:00:12.788  1711  1711 I AndroidRuntime: Leaving lock profiling enabled
+11-26 10:00:12.790  1711  1711 D AndroidRuntime: addProductProperty
+11-26 10:00:12.790  1711  1711 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 10:00:12.790  1711  1711 D AndroidRuntime: addProductProperty: else
+11-26 10:00:12.894  1711  1711 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 10:00:13.164  1711  1711 D AndroidRuntime: Shutting down VM
+11-26 10:00:13.967  1749  1749 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-26 10:00:13.969  1749  1749 I AndroidRuntime: Using default boot image
+11-26 10:00:13.969  1749  1749 I AndroidRuntime: Leaving lock profiling enabled
+11-26 10:00:13.971  1749  1749 D AndroidRuntime: addProductProperty
+11-26 10:00:13.971  1749  1749 D AndroidRuntime: addProductProperty: pBrand1 != NULL
+11-26 10:00:13.971  1749  1749 D AndroidRuntime: addProductProperty: else
+11-26 10:00:14.076  1749  1749 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+11-26 10:00:14.349  1749  1749 D AndroidRuntime: Shutting down VM

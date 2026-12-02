@@ -1,0 +1,2377 @@
+﻿{
+    "android_device_SM-N960N":  {
+                                    "app":  "Applied Astrology",
+                                    "version":  "0.0.7",
+                                    "platform":  {
+                                                     "kind":  "android",
+                                                     "os":  "Android 10 (API 29)",
+                                                     "device":  "samsung SM-N960N",
+                                                     "abi":  "arm64-v8a",
+                                                     "engine":  "Native Android Views (no WebView)"
+                                                 },
+                                    "pass":  56,
+                                    "total":  56,
+                                    "results":  [
+                                                    {
+                                                        "step":  "01_chart_build",
+                                                        "ok":  true,
+                                                        "detail":  "lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần"
+                                                    },
+                                                    {
+                                                        "step":  "02_palace_detail",
+                                                        "ok":  true,
+                                                        "detail":  "related=4"
+                                                    },
+                                                    {
+                                                        "step":  "03_lunar_input",
+                                                        "ok":  true,
+                                                        "detail":  "solar=22/3/2023"
+                                                    },
+                                                    {
+                                                        "step":  "04_qr",
+                                                        "ok":  true,
+                                                        "detail":  "size=29"
+                                                    },
+                                                    {
+                                                        "step":  "05_png",
+                                                        "ok":  true,
+                                                        "detail":  "bytes=399470"
+                                                    },
+                                                    {
+                                                        "step":  "06_save_profile",
+                                                        "ok":  true,
+                                                        "detail":  "saved=1"
+                                                    },
+                                                    {
+                                                        "step":  "07_library_home",
+                                                        "ok":  true,
+                                                        "detail":  "chapters=13 articles=611"
+                                                    },
+                                                    {
+                                                        "step":  "08_library_chapter",
+                                                        "ok":  true,
+                                                        "detail":  "items=10"
+                                                    },
+                                                    {
+                                                        "step":  "09_reader",
+                                                        "ok":  true,
+                                                        "detail":  "chars=21432"
+                                                    },
+                                                    {
+                                                        "step":  "10_search",
+                                                        "ok":  true,
+                                                        "detail":  "results=300 native=true 313ms"
+                                                    },
+                                                    {
+                                                        "step":  "11_search_noaccent",
+                                                        "ok":  true,
+                                                        "detail":  "results=300"
+                                                    },
+                                                    {
+                                                        "step":  "12_assistant_overview",
+                                                        "ok":  true,
+                                                        "detail":  "chars=1379"
+                                                    },
+                                                    {
+                                                        "step":  "13_assistant_question",
+                                                        "ok":  true,
+                                                        "detail":  "chars=1322"
+                                                    },
+                                                    {
+                                                        "step":  "14_assistant_year",
+                                                        "ok":  true,
+                                                        "detail":  "chars=2330"
+                                                    },
+                                                    {
+                                                        "step":  "15_settings_theme",
+                                                        "ok":  true,
+                                                        "detail":  "ivory-light"
+                                                    },
+                                                    {
+                                                        "step":  "16_settings_language_en",
+                                                        "ok":  true,
+                                                        "detail":  "Settings"
+                                                    },
+                                                    {
+                                                        "step":  "17_settings_language_ja",
+                                                        "ok":  true,
+                                                        "detail":  "ライブラリ"
+                                                    },
+                                                    {
+                                                        "step":  "18_settings_font_layout",
+                                                        "ok":  true,
+                                                        "detail":  ""
+                                                    },
+                                                    {
+                                                        "step":  "19_chart_list_layout",
+                                                        "ok":  true,
+                                                        "detail":  ""
+                                                    },
+                                                    {
+                                                        "step":  "20_desktop_dex",
+                                                        "ok":  true,
+                                                        "detail":  "wide=true dex=false"
+                                                    },
+                                                    {
+                                                        "step":  "21_backup_export",
+                                                        "ok":  true,
+                                                        "detail":  ""
+                                                    },
+                                                    {
+                                                        "step":  "22_backup_import",
+                                                        "ok":  true,
+                                                        "detail":  "royal-gold"
+                                                    },
+                                                    {
+                                                        "step":  "23_no_network_tools",
+                                                        "ok":  true,
+                                                        "detail":  "networkCard=removed"
+                                                    },
+                                                    {
+                                                        "step":  "24_calendar_view",
+                                                        "ok":  true,
+                                                        "detail":  "days=30 today=26/11"
+                                                    },
+                                                    {
+                                                        "step":  "25_calendar_tet_2026",
+                                                        "ok":  true,
+                                                        "detail":  "1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán"
+                                                    },
+                                                    {
+                                                        "step":  "26_calendar_convert",
+                                                        "ok":  true,
+                                                        "detail":  "Tet2027=6/2/2027 3/11/2026-\u003e25/9/2026"
+                                                    },
+                                                    {
+                                                        "step":  "27_calendar_sixty",
+                                                        "ok":  true,
+                                                        "detail":  "rows=60 1995=Ất Hợi Sơn Đầu Hỏa"
+                                                    },
+                                                    {
+                                                        "step":  "28_paper_background",
+                                                        "ok":  true,
+                                                        "detail":  "paper=vangchanh"
+                                                    },
+                                                    {
+                                                        "step":  "29_about_view",
+                                                        "ok":  true,
+                                                        "detail":  "current=about"
+                                                    },
+                                                    {
+                                                        "step":  "30_update_check",
+                                                        "ok":  true,
+                                                        "detail":  "latest=0.0.6 current=0.0.7 newer=false assets=18 asset=AppliedAstrology-0.0.6-arm64-v8a.apk"
+                                                    },
+                                                    {
+                                                        "step":  "31_update_download",
+                                                        "ok":  true,
+                                                        "detail":  "AppliedAstrology-0.0.6-arm64-v8a.apk done 2842337/2842337 3505ms "
+                                                    },
+                                                    {
+                                                        "step":  "32_app_logs",
+                                                        "ok":  true,
+                                                        "detail":  "native=3819 chars"
+                                                    },
+                                                    {
+                                                        "step":  "33_error_report",
+                                                        "ok":  true,
+                                                        "detail":  "crash files=1 url=1754 chars"
+                                                    },
+                                                    {
+                                                        "step":  "34_safe_area",
+                                                        "ok":  true,
+                                                        "detail":  "nav 2475-2680 / root 2708 insets t=0 b=0 header.top=21 sdk=29"
+                                                    },
+                                                    {
+                                                        "step":  "35_language_fr_new",
+                                                        "ok":  true,
+                                                        "detail":  "Calendrier"
+                                                    },
+                                                    {
+                                                        "step":  "36_restore_defaults",
+                                                        "ok":  true,
+                                                        "detail":  ""
+                                                    },
+                                                    {
+                                                        "step":  "37_glass_liquid",
+                                                        "ok":  true,
+                                                        "detail":  "blur=360x677 band=1384x211 a=255 ready=141ms render=12ms"
+                                                    },
+                                                    {
+                                                        "step":  "38_glass_frost",
+                                                        "ok":  true,
+                                                        "detail":  "frost"
+                                                    },
+                                                    {
+                                                        "step":  "39_glass_off",
+                                                        "ok":  true,
+                                                        "detail":  "off"
+                                                    },
+                                                    {
+                                                        "step":  "40_glass_sliders",
+                                                        "ok":  true,
+                                                        "detail":  "blur=30.0 refr=0.9 spec=0.8"
+                                                    },
+                                                    {
+                                                        "step":  "41_glass_bg_aurora",
+                                                        "ok":  true,
+                                                        "detail":  "aurora"
+                                                    },
+                                                    {
+                                                        "step":  "42_glass_reset",
+                                                        "ok":  true,
+                                                        "detail":  "bg=nebula blur=18"
+                                                    },
+                                                    {
+                                                        "step":  "43_native_no_webview",
+                                                        "ok":  true,
+                                                        "detail":  "webviews=0 engine=Native Android Views (no WebView)"
+                                                    },
+                                                    {
+                                                        "step":  "44_lang_all_68",
+                                                        "ok":  true,
+                                                        "detail":  "68/68 "
+                                                    },
+                                                    {
+                                                        "step":  "45_glass_toggle",
+                                                        "ok":  true,
+                                                        "detail":  "off=true saved=true on=true i18n68=true mode=liquid"
+                                                    },
+                                                    {
+                                                        "step":  "46_perf_scroll",
+                                                        "ok":  true,
+                                                        "detail":  "frames=179 avg=16.9ms p90=16.7ms max=50.5ms jank(\u003e33ms)=0% cards=124 redraws=1291/ticks=175"
+                                                    },
+                                                    {
+                                                        "step":  "47_perf_modal",
+                                                        "ok":  true,
+                                                        "detail":  "open=2ms (UI) bandReady=226ms render=90ms size=1342x2385"
+                                                    },
+                                                    {
+                                                        "step":  "48_perf_tabs",
+                                                        "ok":  true,
+                                                        "detail":  "max=80ms chart=54ms calendar=80ms library=30ms assistant=8ms saved=10ms settings=38ms about=21ms "
+                                                    },
+                                                    {
+                                                        "step":  "49_perf_settings",
+                                                        "ok":  true,
+                                                        "detail":  "applySettings=48ms / 31ms bgBuild=168ms (luồng nền)"
+                                                    },
+                                                    {
+                                                        "step":  "50_glass_stability",
+                                                        "ok":  true,
+                                                        "detail":  "errors=0 bgReady=true band=true crashes=0 settle=379ms"
+                                                    },
+                                                    {
+                                                        "step":  "51_perf_memory",
+                                                        "ok":  true,
+                                                        "detail":  "heap=80/256 MB bands=60 frames=15"
+                                                    },
+                                                    {
+                                                        "step":  "52_lunar_full_range",
+                                                        "ok":  true,
+                                                        "detail":  "days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 479ms"
+                                                    },
+                                                    {
+                                                        "step":  "53_results_paging",
+                                                        "ok":  true,
+                                                        "detail":  "results=300 firstPage=40 showMore=true afterMore=80"
+                                                    },
+                                                    {
+                                                        "step":  "54_library_warm",
+                                                        "ok":  true,
+                                                        "detail":  "chapters=13/13 lastArticleOfEach=0ms"
+                                                    },
+                                                    {
+                                                        "step":  "55_safe_area",
+                                                        "ok":  true,
+                                                        "detail":  "visible=[0,84][1440,2792] header=105..316 nav=2566..2764 insets=0,0,0,0 api=29 narrow"
+                                                    },
+                                                    {
+                                                        "step":  "56_branding",
+                                                        "ok":  true,
+                                                        "detail":  "app_name Yomi-=68/68 repo=true label=Yomi-Tử Vi Ứng Dụng"
+                                                    }
+                                                ]
+                                },
+    "android_emulator_Medium_Phone_API_37.0":  {
+                                                   "app":  "Applied Astrology",
+                                                   "version":  "0.0.7",
+                                                   "platform":  {
+                                                                    "kind":  "android",
+                                                                    "os":  "Android 17 (API 37)",
+                                                                    "device":  "Google sdk_gphone64_x86_64",
+                                                                    "abi":  "x86_64",
+                                                                    "engine":  "Native Android Views (no WebView)"
+                                                                },
+                                                   "pass":  56,
+                                                   "total":  56,
+                                                   "results":  [
+                                                                   {
+                                                                       "step":  "01_chart_build",
+                                                                       "ok":  true,
+                                                                       "detail":  "lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần"
+                                                                   },
+                                                                   {
+                                                                       "step":  "02_palace_detail",
+                                                                       "ok":  true,
+                                                                       "detail":  "related=4"
+                                                                   },
+                                                                   {
+                                                                       "step":  "03_lunar_input",
+                                                                       "ok":  true,
+                                                                       "detail":  "solar=22/3/2023"
+                                                                   },
+                                                                   {
+                                                                       "step":  "04_qr",
+                                                                       "ok":  true,
+                                                                       "detail":  "size=29"
+                                                                   },
+                                                                   {
+                                                                       "step":  "05_png",
+                                                                       "ok":  true,
+                                                                       "detail":  "bytes=401003"
+                                                                   },
+                                                                   {
+                                                                       "step":  "06_save_profile",
+                                                                       "ok":  true,
+                                                                       "detail":  "saved=1"
+                                                                   },
+                                                                   {
+                                                                       "step":  "07_library_home",
+                                                                       "ok":  true,
+                                                                       "detail":  "chapters=13 articles=611"
+                                                                   },
+                                                                   {
+                                                                       "step":  "08_library_chapter",
+                                                                       "ok":  true,
+                                                                       "detail":  "items=10"
+                                                                   },
+                                                                   {
+                                                                       "step":  "09_reader",
+                                                                       "ok":  true,
+                                                                       "detail":  "chars=21432"
+                                                                   },
+                                                                   {
+                                                                       "step":  "10_search",
+                                                                       "ok":  true,
+                                                                       "detail":  "results=300 native=true 200ms"
+                                                                   },
+                                                                   {
+                                                                       "step":  "11_search_noaccent",
+                                                                       "ok":  true,
+                                                                       "detail":  "results=300"
+                                                                   },
+                                                                   {
+                                                                       "step":  "12_assistant_overview",
+                                                                       "ok":  true,
+                                                                       "detail":  "chars=1379"
+                                                                   },
+                                                                   {
+                                                                       "step":  "13_assistant_question",
+                                                                       "ok":  true,
+                                                                       "detail":  "chars=1322"
+                                                                   },
+                                                                   {
+                                                                       "step":  "14_assistant_year",
+                                                                       "ok":  true,
+                                                                       "detail":  "chars=2330"
+                                                                   },
+                                                                   {
+                                                                       "step":  "15_settings_theme",
+                                                                       "ok":  true,
+                                                                       "detail":  "ivory-light"
+                                                                   },
+                                                                   {
+                                                                       "step":  "16_settings_language_en",
+                                                                       "ok":  true,
+                                                                       "detail":  "Settings"
+                                                                   },
+                                                                   {
+                                                                       "step":  "17_settings_language_ja",
+                                                                       "ok":  true,
+                                                                       "detail":  "ライブラリ"
+                                                                   },
+                                                                   {
+                                                                       "step":  "18_settings_font_layout",
+                                                                       "ok":  true,
+                                                                       "detail":  ""
+                                                                   },
+                                                                   {
+                                                                       "step":  "19_chart_list_layout",
+                                                                       "ok":  true,
+                                                                       "detail":  ""
+                                                                   },
+                                                                   {
+                                                                       "step":  "20_desktop_dex",
+                                                                       "ok":  true,
+                                                                       "detail":  "wide=true dex=false"
+                                                                   },
+                                                                   {
+                                                                       "step":  "21_backup_export",
+                                                                       "ok":  true,
+                                                                       "detail":  ""
+                                                                   },
+                                                                   {
+                                                                       "step":  "22_backup_import",
+                                                                       "ok":  true,
+                                                                       "detail":  "royal-gold"
+                                                                   },
+                                                                   {
+                                                                       "step":  "23_no_network_tools",
+                                                                       "ok":  true,
+                                                                       "detail":  "networkCard=removed"
+                                                                   },
+                                                                   {
+                                                                       "step":  "24_calendar_view",
+                                                                       "ok":  true,
+                                                                       "detail":  "days=30 today=26/11"
+                                                                   },
+                                                                   {
+                                                                       "step":  "25_calendar_tet_2026",
+                                                                       "ok":  true,
+                                                                       "detail":  "1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán"
+                                                                   },
+                                                                   {
+                                                                       "step":  "26_calendar_convert",
+                                                                       "ok":  true,
+                                                                       "detail":  "Tet2027=6/2/2027 3/11/2026-\u003e25/9/2026"
+                                                                   },
+                                                                   {
+                                                                       "step":  "27_calendar_sixty",
+                                                                       "ok":  true,
+                                                                       "detail":  "rows=60 1995=Ất Hợi Sơn Đầu Hỏa"
+                                                                   },
+                                                                   {
+                                                                       "step":  "28_paper_background",
+                                                                       "ok":  true,
+                                                                       "detail":  "paper=vangchanh"
+                                                                   },
+                                                                   {
+                                                                       "step":  "29_about_view",
+                                                                       "ok":  true,
+                                                                       "detail":  "current=about"
+                                                                   },
+                                                                   {
+                                                                       "step":  "30_update_check",
+                                                                       "ok":  true,
+                                                                       "detail":  "latest=0.0.6 current=0.0.7 newer=false assets=18 asset=AppliedAstrology-0.0.6-x86_64.apk"
+                                                                   },
+                                                                   {
+                                                                       "step":  "31_update_download",
+                                                                       "ok":  true,
+                                                                       "detail":  "AppliedAstrology-0.0.6-x86_64.apk done 2842334/2842334 2827ms "
+                                                                   },
+                                                                   {
+                                                                       "step":  "32_app_logs",
+                                                                       "ok":  true,
+                                                                       "detail":  "native=4010 chars"
+                                                                   },
+                                                                   {
+                                                                       "step":  "33_error_report",
+                                                                       "ok":  true,
+                                                                       "detail":  "crash files=1 url=1901 chars"
+                                                                   },
+                                                                   {
+                                                                       "step":  "34_safe_area",
+                                                                       "ok":  true,
+                                                                       "detail":  "nav 2162-2316 / root 2400 insets t=63 b=63 header.top=79 sdk=37"
+                                                                   },
+                                                                   {
+                                                                       "step":  "35_language_fr_new",
+                                                                       "ok":  true,
+                                                                       "detail":  "Calendrier"
+                                                                   },
+                                                                   {
+                                                                       "step":  "36_restore_defaults",
+                                                                       "ok":  true,
+                                                                       "detail":  ""
+                                                                   },
+                                                                   {
+                                                                       "step":  "37_glass_liquid",
+                                                                       "ok":  true,
+                                                                       "detail":  "blur=270x600 band=1038x148 a=255 ready=131ms render=6ms"
+                                                                   },
+                                                                   {
+                                                                       "step":  "38_glass_frost",
+                                                                       "ok":  true,
+                                                                       "detail":  "frost"
+                                                                   },
+                                                                   {
+                                                                       "step":  "39_glass_off",
+                                                                       "ok":  true,
+                                                                       "detail":  "off"
+                                                                   },
+                                                                   {
+                                                                       "step":  "40_glass_sliders",
+                                                                       "ok":  true,
+                                                                       "detail":  "blur=30.0 refr=0.9 spec=0.8"
+                                                                   },
+                                                                   {
+                                                                       "step":  "41_glass_bg_aurora",
+                                                                       "ok":  true,
+                                                                       "detail":  "aurora"
+                                                                   },
+                                                                   {
+                                                                       "step":  "42_glass_reset",
+                                                                       "ok":  true,
+                                                                       "detail":  "bg=nebula blur=18"
+                                                                   },
+                                                                   {
+                                                                       "step":  "43_native_no_webview",
+                                                                       "ok":  true,
+                                                                       "detail":  "webviews=0 engine=Native Android Views (no WebView)"
+                                                                   },
+                                                                   {
+                                                                       "step":  "44_lang_all_68",
+                                                                       "ok":  true,
+                                                                       "detail":  "68/68 "
+                                                                   },
+                                                                   {
+                                                                       "step":  "45_glass_toggle",
+                                                                       "ok":  true,
+                                                                       "detail":  "off=true saved=true on=true i18n68=true mode=liquid"
+                                                                   },
+                                                                   {
+                                                                       "step":  "46_perf_scroll",
+                                                                       "ok":  true,
+                                                                       "detail":  "frames=179 avg=17.4ms p90=16.7ms max=66.7ms jank(\u003e33ms)=1% cards=124 redraws=1555/ticks=175"
+                                                                   },
+                                                                   {
+                                                                       "step":  "47_perf_modal",
+                                                                       "ok":  true,
+                                                                       "detail":  "open=0ms (UI) bandReady=214ms render=60ms size=1006x2005"
+                                                                   },
+                                                                   {
+                                                                       "step":  "48_perf_tabs",
+                                                                       "ok":  true,
+                                                                       "detail":  "max=21ms chart=8ms calendar=21ms library=7ms assistant=2ms saved=0ms settings=11ms about=4ms "
+                                                                   },
+                                                                   {
+                                                                       "step":  "49_perf_settings",
+                                                                       "ok":  true,
+                                                                       "detail":  "applySettings=24ms / 22ms bgBuild=185ms (luồng nền)"
+                                                                   },
+                                                                   {
+                                                                       "step":  "50_glass_stability",
+                                                                       "ok":  true,
+                                                                       "detail":  "errors=0 bgReady=true band=true crashes=0 settle=252ms"
+                                                                   },
+                                                                   {
+                                                                       "step":  "51_perf_memory",
+                                                                       "ok":  true,
+                                                                       "detail":  "heap=38/192 MB bands=59 frames=15"
+                                                                   },
+                                                                   {
+                                                                       "step":  "52_lunar_full_range",
+                                                                       "ok":  true,
+                                                                       "detail":  "days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 282ms"
+                                                                   },
+                                                                   {
+                                                                       "step":  "53_results_paging",
+                                                                       "ok":  true,
+                                                                       "detail":  "results=300 firstPage=40 showMore=true afterMore=80"
+                                                                   },
+                                                                   {
+                                                                       "step":  "54_library_warm",
+                                                                       "ok":  true,
+                                                                       "detail":  "chapters=13/13 lastArticleOfEach=0ms"
+                                                                   },
+                                                                   {
+                                                                       "step":  "55_safe_area",
+                                                                       "ok":  true,
+                                                                       "detail":  "visible=[0,63][1080,2337] header=79..227 nav=2171..2316 insets=0,63,0,63 api=37 narrow"
+                                                                   },
+                                                                   {
+                                                                       "step":  "56_branding",
+                                                                       "ok":  true,
+                                                                       "detail":  "app_name Yomi-=68/68 repo=true label=Yomi-Applied Astrology"
+                                                                   }
+                                                               ]
+                                               },
+    "android_emulator_OOS_Android6_API23":  {
+                                                "app":  "Applied Astrology",
+                                                "version":  "0.0.7",
+                                                "platform":  {
+                                                                 "kind":  "android",
+                                                                 "os":  "Android 6.0 (API 23)",
+                                                                 "device":  "unknown Android SDK built for x86_64",
+                                                                 "abi":  "x86_64",
+                                                                 "engine":  "Native Android Views (no WebView)"
+                                                             },
+                                                "pass":  56,
+                                                "total":  56,
+                                                "results":  [
+                                                                {
+                                                                    "step":  "01_chart_build",
+                                                                    "ok":  true,
+                                                                    "detail":  "lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần"
+                                                                },
+                                                                {
+                                                                    "step":  "02_palace_detail",
+                                                                    "ok":  true,
+                                                                    "detail":  "related=4"
+                                                                },
+                                                                {
+                                                                    "step":  "03_lunar_input",
+                                                                    "ok":  true,
+                                                                    "detail":  "solar=22/3/2023"
+                                                                },
+                                                                {
+                                                                    "step":  "04_qr",
+                                                                    "ok":  true,
+                                                                    "detail":  "size=29"
+                                                                },
+                                                                {
+                                                                    "step":  "05_png",
+                                                                    "ok":  true,
+                                                                    "detail":  "bytes=399252"
+                                                                },
+                                                                {
+                                                                    "step":  "06_save_profile",
+                                                                    "ok":  true,
+                                                                    "detail":  "saved=1"
+                                                                },
+                                                                {
+                                                                    "step":  "07_library_home",
+                                                                    "ok":  true,
+                                                                    "detail":  "chapters=13 articles=611"
+                                                                },
+                                                                {
+                                                                    "step":  "08_library_chapter",
+                                                                    "ok":  true,
+                                                                    "detail":  "items=10"
+                                                                },
+                                                                {
+                                                                    "step":  "09_reader",
+                                                                    "ok":  true,
+                                                                    "detail":  "chars=21432"
+                                                                },
+                                                                {
+                                                                    "step":  "10_search",
+                                                                    "ok":  true,
+                                                                    "detail":  "results=300 native=true 176ms"
+                                                                },
+                                                                {
+                                                                    "step":  "11_search_noaccent",
+                                                                    "ok":  true,
+                                                                    "detail":  "results=300"
+                                                                },
+                                                                {
+                                                                    "step":  "12_assistant_overview",
+                                                                    "ok":  true,
+                                                                    "detail":  "chars=1379"
+                                                                },
+                                                                {
+                                                                    "step":  "13_assistant_question",
+                                                                    "ok":  true,
+                                                                    "detail":  "chars=1322"
+                                                                },
+                                                                {
+                                                                    "step":  "14_assistant_year",
+                                                                    "ok":  true,
+                                                                    "detail":  "chars=2330"
+                                                                },
+                                                                {
+                                                                    "step":  "15_settings_theme",
+                                                                    "ok":  true,
+                                                                    "detail":  "ivory-light"
+                                                                },
+                                                                {
+                                                                    "step":  "16_settings_language_en",
+                                                                    "ok":  true,
+                                                                    "detail":  "Settings"
+                                                                },
+                                                                {
+                                                                    "step":  "17_settings_language_ja",
+                                                                    "ok":  true,
+                                                                    "detail":  "ライブラリ"
+                                                                },
+                                                                {
+                                                                    "step":  "18_settings_font_layout",
+                                                                    "ok":  true,
+                                                                    "detail":  ""
+                                                                },
+                                                                {
+                                                                    "step":  "19_chart_list_layout",
+                                                                    "ok":  true,
+                                                                    "detail":  ""
+                                                                },
+                                                                {
+                                                                    "step":  "20_desktop_dex",
+                                                                    "ok":  true,
+                                                                    "detail":  "wide=true dex=false"
+                                                                },
+                                                                {
+                                                                    "step":  "21_backup_export",
+                                                                    "ok":  true,
+                                                                    "detail":  ""
+                                                                },
+                                                                {
+                                                                    "step":  "22_backup_import",
+                                                                    "ok":  true,
+                                                                    "detail":  "royal-gold"
+                                                                },
+                                                                {
+                                                                    "step":  "23_no_network_tools",
+                                                                    "ok":  true,
+                                                                    "detail":  "networkCard=removed"
+                                                                },
+                                                                {
+                                                                    "step":  "24_calendar_view",
+                                                                    "ok":  true,
+                                                                    "detail":  "days=30 today=26/11"
+                                                                },
+                                                                {
+                                                                    "step":  "25_calendar_tet_2026",
+                                                                    "ok":  true,
+                                                                    "detail":  "1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán"
+                                                                },
+                                                                {
+                                                                    "step":  "26_calendar_convert",
+                                                                    "ok":  true,
+                                                                    "detail":  "Tet2027=6/2/2027 3/11/2026-\u003e25/9/2026"
+                                                                },
+                                                                {
+                                                                    "step":  "27_calendar_sixty",
+                                                                    "ok":  true,
+                                                                    "detail":  "rows=60 1995=Ất Hợi Sơn Đầu Hỏa"
+                                                                },
+                                                                {
+                                                                    "step":  "28_paper_background",
+                                                                    "ok":  true,
+                                                                    "detail":  "paper=vangchanh"
+                                                                },
+                                                                {
+                                                                    "step":  "29_about_view",
+                                                                    "ok":  true,
+                                                                    "detail":  "current=about"
+                                                                },
+                                                                {
+                                                                    "step":  "30_update_check",
+                                                                    "ok":  true,
+                                                                    "detail":  "latest=0.0.6 current=0.0.7 newer=false assets=18 asset=AppliedAstrology-0.0.6-x86_64.apk"
+                                                                },
+                                                                {
+                                                                    "step":  "31_update_download",
+                                                                    "ok":  true,
+                                                                    "detail":  "AppliedAstrology-0.0.6-x86_64.apk done 2842334/2842334 2108ms "
+                                                                },
+                                                                {
+                                                                    "step":  "32_app_logs",
+                                                                    "ok":  true,
+                                                                    "detail":  "native=3979 chars"
+                                                                },
+                                                                {
+                                                                    "step":  "33_error_report",
+                                                                    "ok":  true,
+                                                                    "detail":  "crash files=1 url=1787 chars"
+                                                                },
+                                                                {
+                                                                    "step":  "34_safe_area",
+                                                                    "ok":  true,
+                                                                    "detail":  "nav 1686-1836 / root 1857 insets t=0 b=0 header.top=16 sdk=23"
+                                                                },
+                                                                {
+                                                                    "step":  "35_language_fr_new",
+                                                                    "ok":  true,
+                                                                    "detail":  "Calendrier"
+                                                                },
+                                                                {
+                                                                    "step":  "36_restore_defaults",
+                                                                    "ok":  true,
+                                                                    "detail":  ""
+                                                                },
+                                                                {
+                                                                    "step":  "37_glass_liquid",
+                                                                    "ok":  true,
+                                                                    "detail":  "blur=270x464 band=1038x148 a=255 ready=134ms render=4ms"
+                                                                },
+                                                                {
+                                                                    "step":  "38_glass_frost",
+                                                                    "ok":  true,
+                                                                    "detail":  "frost"
+                                                                },
+                                                                {
+                                                                    "step":  "39_glass_off",
+                                                                    "ok":  true,
+                                                                    "detail":  "off"
+                                                                },
+                                                                {
+                                                                    "step":  "40_glass_sliders",
+                                                                    "ok":  true,
+                                                                    "detail":  "blur=30.0 refr=0.9 spec=0.8"
+                                                                },
+                                                                {
+                                                                    "step":  "41_glass_bg_aurora",
+                                                                    "ok":  true,
+                                                                    "detail":  "aurora"
+                                                                },
+                                                                {
+                                                                    "step":  "42_glass_reset",
+                                                                    "ok":  true,
+                                                                    "detail":  "bg=nebula blur=18"
+                                                                },
+                                                                {
+                                                                    "step":  "43_native_no_webview",
+                                                                    "ok":  true,
+                                                                    "detail":  "webviews=0 engine=Native Android Views (no WebView)"
+                                                                },
+                                                                {
+                                                                    "step":  "44_lang_all_68",
+                                                                    "ok":  true,
+                                                                    "detail":  "68/68 "
+                                                                },
+                                                                {
+                                                                    "step":  "45_glass_toggle",
+                                                                    "ok":  true,
+                                                                    "detail":  "off=true saved=true on=true i18n68=true mode=liquid"
+                                                                },
+                                                                {
+                                                                    "step":  "46_perf_scroll",
+                                                                    "ok":  true,
+                                                                    "detail":  "frames=179 avg=18.1ms p90=18.3ms max=38.7ms jank(\u003e33ms)=2% cards=124 redraws=1300/ticks=175"
+                                                                },
+                                                                {
+                                                                    "step":  "47_perf_modal",
+                                                                    "ok":  true,
+                                                                    "detail":  "open=0ms (UI) bandReady=222ms render=120ms size=1006x1659"
+                                                                },
+                                                                {
+                                                                    "step":  "48_perf_tabs",
+                                                                    "ok":  true,
+                                                                    "detail":  "max=17ms chart=8ms calendar=7ms library=7ms assistant=6ms saved=1ms settings=17ms about=3ms "
+                                                                },
+                                                                {
+                                                                    "step":  "49_perf_settings",
+                                                                    "ok":  true,
+                                                                    "detail":  "applySettings=9ms / 11ms bgBuild=97ms (luồng nền)"
+                                                                },
+                                                                {
+                                                                    "step":  "50_glass_stability",
+                                                                    "ok":  true,
+                                                                    "detail":  "errors=0 bgReady=true band=true crashes=0 settle=132ms"
+                                                                },
+                                                                {
+                                                                    "step":  "51_perf_memory",
+                                                                    "ok":  true,
+                                                                    "detail":  "heap=44/512 MB bands=32 frames=15"
+                                                                },
+                                                                {
+                                                                    "step":  "52_lunar_full_range",
+                                                                    "ok":  true,
+                                                                    "detail":  "days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 499ms"
+                                                                },
+                                                                {
+                                                                    "step":  "53_results_paging",
+                                                                    "ok":  true,
+                                                                    "detail":  "results=300 firstPage=40 showMore=true afterMore=80"
+                                                                },
+                                                                {
+                                                                    "step":  "54_library_warm",
+                                                                    "ok":  true,
+                                                                    "detail":  "chapters=13/13 lastArticleOfEach=0ms"
+                                                                },
+                                                                {
+                                                                    "step":  "55_safe_area",
+                                                                    "ok":  true,
+                                                                    "detail":  "visible=[0,63][1080,1920] header=79..227 nav=1754..1899 insets=0,0,0,0 api=23 narrow"
+                                                                },
+                                                                {
+                                                                    "step":  "56_branding",
+                                                                    "ok":  true,
+                                                                    "detail":  "app_name Yomi-=68/68 repo=true label=Yomi-Applied Astrology"
+                                                                }
+                                                            ]
+                                            },
+    "windows_portable_native":  {
+                                    "app":  "Applied Astrology",
+                                    "version":  "0.0.7",
+                                    "platform":  {
+                                                     "kind":  "windows",
+                                                     "os":  "Windows 11 Pro (build 26300) 64-bit",
+                                                     "arch":  "x64",
+                                                     "install":  "portable",
+                                                     "engine":  "Native WinForms + GDI+ (no WebView2/IE)",
+                                                     "device":  "KIRITOKMN_LAP"
+                                                 },
+                                    "pass":  55,
+                                    "total":  56,
+                                    "results":  [
+                                                    {
+                                                        "step":  "01_chart_build",
+                                                        "ok":  true,
+                                                        "detail":  "lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần"
+                                                    },
+                                                    {
+                                                        "step":  "02_palace_detail",
+                                                        "ok":  true,
+                                                        "detail":  "related=4"
+                                                    },
+                                                    {
+                                                        "step":  "03_lunar_input",
+                                                        "ok":  true,
+                                                        "detail":  "solar=22/3/2023"
+                                                    },
+                                                    {
+                                                        "step":  "04_qr",
+                                                        "ok":  true,
+                                                        "detail":  "size=29"
+                                                    },
+                                                    {
+                                                        "step":  "05_png",
+                                                        "ok":  true,
+                                                        "detail":  "bytes=203671"
+                                                    },
+                                                    {
+                                                        "step":  "06_save_profile",
+                                                        "ok":  true,
+                                                        "detail":  "saved=1"
+                                                    },
+                                                    {
+                                                        "step":  "07_library_home",
+                                                        "ok":  true,
+                                                        "detail":  "chapters=13 articles=611"
+                                                    },
+                                                    {
+                                                        "step":  "08_library_chapter",
+                                                        "ok":  true,
+                                                        "detail":  "items=10"
+                                                    },
+                                                    {
+                                                        "step":  "09_reader",
+                                                        "ok":  true,
+                                                        "detail":  "chars=21432"
+                                                    },
+                                                    {
+                                                        "step":  "10_search",
+                                                        "ok":  true,
+                                                        "detail":  "results=599 518ms"
+                                                    },
+                                                    {
+                                                        "step":  "11_search_noaccent",
+                                                        "ok":  true,
+                                                        "detail":  "results=604"
+                                                    },
+                                                    {
+                                                        "step":  "12_assistant_overview",
+                                                        "ok":  true,
+                                                        "detail":  "chars=1379"
+                                                    },
+                                                    {
+                                                        "step":  "13_assistant_question",
+                                                        "ok":  true,
+                                                        "detail":  "chars=1322"
+                                                    },
+                                                    {
+                                                        "step":  "14_assistant_year",
+                                                        "ok":  true,
+                                                        "detail":  "chars=2330"
+                                                    },
+                                                    {
+                                                        "step":  "15_settings_theme",
+                                                        "ok":  true,
+                                                        "detail":  "ivory-light"
+                                                    },
+                                                    {
+                                                        "step":  "16_settings_language_en",
+                                                        "ok":  true,
+                                                        "detail":  "Settings"
+                                                    },
+                                                    {
+                                                        "step":  "17_settings_language_ja",
+                                                        "ok":  true,
+                                                        "detail":  "ライブラリ"
+                                                    },
+                                                    {
+                                                        "step":  "18_settings_font_layout",
+                                                        "ok":  true,
+                                                        "detail":  ""
+                                                    },
+                                                    {
+                                                        "step":  "19_chart_list_layout",
+                                                        "ok":  true,
+                                                        "detail":  ""
+                                                    },
+                                                    {
+                                                        "step":  "20_desktop_dex",
+                                                        "ok":  true,
+                                                        "detail":  "desktop=True"
+                                                    },
+                                                    {
+                                                        "step":  "21_backup_export",
+                                                        "ok":  true,
+                                                        "detail":  ""
+                                                    },
+                                                    {
+                                                        "step":  "22_backup_import",
+                                                        "ok":  true,
+                                                        "detail":  "royal-gold"
+                                                    },
+                                                    {
+                                                        "step":  "23_no_network_tools",
+                                                        "ok":  true,
+                                                        "detail":  "networkCard=removed"
+                                                    },
+                                                    {
+                                                        "step":  "24_calendar_view",
+                                                        "ok":  true,
+                                                        "detail":  "days=30 today=26/11"
+                                                    },
+                                                    {
+                                                        "step":  "25_calendar_tet_2026",
+                                                        "ok":  true,
+                                                        "detail":  "1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán"
+                                                    },
+                                                    {
+                                                        "step":  "26_calendar_convert",
+                                                        "ok":  true,
+                                                        "detail":  "Tet2027=6/2/2027 3/11/2026-\u003e25/9/2026"
+                                                    },
+                                                    {
+                                                        "step":  "27_calendar_sixty",
+                                                        "ok":  true,
+                                                        "detail":  "rows=60 1995=Ất Hợi Sơn Đầu Hỏa"
+                                                    },
+                                                    {
+                                                        "step":  "28_paper_background",
+                                                        "ok":  true,
+                                                        "detail":  "paper=vangchanh"
+                                                    },
+                                                    {
+                                                        "step":  "29_about_view",
+                                                        "ok":  true,
+                                                        "detail":  "current=about"
+                                                    },
+                                                    {
+                                                        "step":  "30_update_check",
+                                                        "ok":  true,
+                                                        "detail":  "latest=0.0.6 current=0.0.7 newer=False assets=18 asset=AppliedAstrology-0.0.6-windows-portable.zip"
+                                                    },
+                                                    {
+                                                        "step":  "31_update_download",
+                                                        "ok":  true,
+                                                        "detail":  "AppliedAstrology-0.0.6-windows-portable.zip done 2681917/2681917 2117ms "
+                                                    },
+                                                    {
+                                                        "step":  "32_app_logs",
+                                                        "ok":  true,
+                                                        "detail":  "native=3952 chars"
+                                                    },
+                                                    {
+                                                        "step":  "33_error_report",
+                                                        "ok":  true,
+                                                        "detail":  "crash files=1 url=1199 chars"
+                                                    },
+                                                    {
+                                                        "step":  "34_safe_area",
+                                                        "ok":  true,
+                                                        "detail":  "client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}"
+                                                    },
+                                                    {
+                                                        "step":  "35_language_fr_new",
+                                                        "ok":  true,
+                                                        "detail":  "Calendrier"
+                                                    },
+                                                    {
+                                                        "step":  "36_restore_defaults",
+                                                        "ok":  true,
+                                                        "detail":  ""
+                                                    },
+                                                    {
+                                                        "step":  "37_glass_liquid",
+                                                        "ok":  true,
+                                                        "detail":  "blur=480x272 header={Width=1248, Height=78}"
+                                                    },
+                                                    {
+                                                        "step":  "38_glass_frost",
+                                                        "ok":  true,
+                                                        "detail":  "frost"
+                                                    },
+                                                    {
+                                                        "step":  "39_glass_off",
+                                                        "ok":  true,
+                                                        "detail":  "off"
+                                                    },
+                                                    {
+                                                        "step":  "40_glass_sliders",
+                                                        "ok":  true,
+                                                        "detail":  "blur=30 refr=0,9 spec=0,8"
+                                                    },
+                                                    {
+                                                        "step":  "41_glass_bg_aurora",
+                                                        "ok":  true,
+                                                        "detail":  "aurora"
+                                                    },
+                                                    {
+                                                        "step":  "42_glass_reset",
+                                                        "ok":  true,
+                                                        "detail":  "bg=nebula blur=18"
+                                                    },
+                                                    {
+                                                        "step":  "43_native_no_webview",
+                                                        "ok":  true,
+                                                        "detail":  "webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) process=AppliedAstrology"
+                                                    },
+                                                    {
+                                                        "step":  "44_lang_all_68",
+                                                        "ok":  true,
+                                                        "detail":  "68/68 "
+                                                    },
+                                                    {
+                                                        "step":  "45_glass_toggle",
+                                                        "ok":  true,
+                                                        "detail":  "off=True saved=True on=True i18n68=True mode=liquid"
+                                                    },
+                                                    {
+                                                        "step":  "46_perf_scroll",
+                                                        "ok":  false,
+                                                        "detail":  "frames=60 avg=68.2ms p90=90.4ms max=107.7ms settle=141.3ms bgBuilds=194 held=1044 range=11740px cards=120"
+                                                    },
+                                                    {
+                                                        "step":  "47_perf_modal",
+                                                        "ok":  true,
+                                                        "detail":  "open+paint=186ms size=620x712 liquid=True"
+                                                    },
+                                                    {
+                                                        "step":  "48_perf_tabs",
+                                                        "ok":  true,
+                                                        "detail":  "max=828ms chart=341ms calendar=828ms library=455ms assistant=209ms saved=72ms settings=385ms about=383ms "
+                                                    },
+                                                    {
+                                                        "step":  "49_perf_settings",
+                                                        "ok":  true,
+                                                        "detail":  "applySettings=350ms/375ms resize=532ms nebula=23ms builds=10"
+                                                    },
+                                                    {
+                                                        "step":  "50_glass_stability",
+                                                        "ok":  true,
+                                                        "detail":  "errors=0 mode=liquid crashes=0 liquidBuilds=51"
+                                                    },
+                                                    {
+                                                        "step":  "51_perf_memory",
+                                                        "ok":  true,
+                                                        "detail":  "managed=36MB workingSet=136MB private=109MB bgBuilds=564"
+                                                    },
+                                                    {
+                                                        "step":  "52_lunar_full_range",
+                                                        "ok":  true,
+                                                        "detail":  "days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 741ms"
+                                                    },
+                                                    {
+                                                        "step":  "53_results_paging",
+                                                        "ok":  true,
+                                                        "detail":  "results=599 firstPage=40 showMore=True afterMore=80"
+                                                    },
+                                                    {
+                                                        "step":  "54_library_warm",
+                                                        "ok":  true,
+                                                        "detail":  "warm=True search=53ms results=382"
+                                                    },
+                                                    {
+                                                        "step":  "55_safe_area",
+                                                        "ok":  true,
+                                                        "detail":  "normal: OK 1264x821 header=6..84/1256 nav=88..140/1256 scroll=144..821 wide | narrow: OK 444x821 header=6..84/436 nav=755..813/436 scroll=88..751 narrow | modalFits=True"
+                                                    },
+                                                    {
+                                                        "step":  "56_branding",
+                                                        "ok":  true,
+                                                        "detail":  "app_name Yomi-=68/68 repo=True title=Yomi-Applied Astrology 0.0.7 – Yomi-Tử Vi Ứng Dụng"
+                                                    }
+                                                ]
+                                },
+    "windows_portable_compat_win7":  {
+                                         "app":  "Applied Astrology",
+                                         "version":  "0.0.7",
+                                         "platform":  {
+                                                          "kind":  "windows",
+                                                          "os":  "Windows 11 Pro (build 26300) 64-bit",
+                                                          "arch":  "x64",
+                                                          "install":  "portable",
+                                                          "engine":  "Native WinForms + GDI+ (no WebView2/IE) [compat win7]",
+                                                          "device":  "KIRITOKMN_LAP"
+                                                      },
+                                         "pass":  56,
+                                         "total":  56,
+                                         "results":  [
+                                                         {
+                                                             "step":  "01_chart_build",
+                                                             "ok":  true,
+                                                             "detail":  "lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần"
+                                                         },
+                                                         {
+                                                             "step":  "02_palace_detail",
+                                                             "ok":  true,
+                                                             "detail":  "related=4"
+                                                         },
+                                                         {
+                                                             "step":  "03_lunar_input",
+                                                             "ok":  true,
+                                                             "detail":  "solar=22/3/2023"
+                                                         },
+                                                         {
+                                                             "step":  "04_qr",
+                                                             "ok":  true,
+                                                             "detail":  "size=29"
+                                                         },
+                                                         {
+                                                             "step":  "05_png",
+                                                             "ok":  true,
+                                                             "detail":  "bytes=203670"
+                                                         },
+                                                         {
+                                                             "step":  "06_save_profile",
+                                                             "ok":  true,
+                                                             "detail":  "saved=2"
+                                                         },
+                                                         {
+                                                             "step":  "07_library_home",
+                                                             "ok":  true,
+                                                             "detail":  "chapters=13 articles=611"
+                                                         },
+                                                         {
+                                                             "step":  "08_library_chapter",
+                                                             "ok":  true,
+                                                             "detail":  "items=10"
+                                                         },
+                                                         {
+                                                             "step":  "09_reader",
+                                                             "ok":  true,
+                                                             "detail":  "chars=21432"
+                                                         },
+                                                         {
+                                                             "step":  "10_search",
+                                                             "ok":  true,
+                                                             "detail":  "results=599 518ms"
+                                                         },
+                                                         {
+                                                             "step":  "11_search_noaccent",
+                                                             "ok":  true,
+                                                             "detail":  "results=604"
+                                                         },
+                                                         {
+                                                             "step":  "12_assistant_overview",
+                                                             "ok":  true,
+                                                             "detail":  "chars=1379"
+                                                         },
+                                                         {
+                                                             "step":  "13_assistant_question",
+                                                             "ok":  true,
+                                                             "detail":  "chars=1322"
+                                                         },
+                                                         {
+                                                             "step":  "14_assistant_year",
+                                                             "ok":  true,
+                                                             "detail":  "chars=2330"
+                                                         },
+                                                         {
+                                                             "step":  "15_settings_theme",
+                                                             "ok":  true,
+                                                             "detail":  "ivory-light"
+                                                         },
+                                                         {
+                                                             "step":  "16_settings_language_en",
+                                                             "ok":  true,
+                                                             "detail":  "Settings"
+                                                         },
+                                                         {
+                                                             "step":  "17_settings_language_ja",
+                                                             "ok":  true,
+                                                             "detail":  "ライブラリ"
+                                                         },
+                                                         {
+                                                             "step":  "18_settings_font_layout",
+                                                             "ok":  true,
+                                                             "detail":  ""
+                                                         },
+                                                         {
+                                                             "step":  "19_chart_list_layout",
+                                                             "ok":  true,
+                                                             "detail":  ""
+                                                         },
+                                                         {
+                                                             "step":  "20_desktop_dex",
+                                                             "ok":  true,
+                                                             "detail":  "desktop=True"
+                                                         },
+                                                         {
+                                                             "step":  "21_backup_export",
+                                                             "ok":  true,
+                                                             "detail":  ""
+                                                         },
+                                                         {
+                                                             "step":  "22_backup_import",
+                                                             "ok":  true,
+                                                             "detail":  "royal-gold"
+                                                         },
+                                                         {
+                                                             "step":  "23_no_network_tools",
+                                                             "ok":  true,
+                                                             "detail":  "networkCard=removed"
+                                                         },
+                                                         {
+                                                             "step":  "24_calendar_view",
+                                                             "ok":  true,
+                                                             "detail":  "days=30 today=26/11"
+                                                         },
+                                                         {
+                                                             "step":  "25_calendar_tet_2026",
+                                                             "ok":  true,
+                                                             "detail":  "1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán"
+                                                         },
+                                                         {
+                                                             "step":  "26_calendar_convert",
+                                                             "ok":  true,
+                                                             "detail":  "Tet2027=6/2/2027 3/11/2026-\u003e25/9/2026"
+                                                         },
+                                                         {
+                                                             "step":  "27_calendar_sixty",
+                                                             "ok":  true,
+                                                             "detail":  "rows=60 1995=Ất Hợi Sơn Đầu Hỏa"
+                                                         },
+                                                         {
+                                                             "step":  "28_paper_background",
+                                                             "ok":  true,
+                                                             "detail":  "paper=vangchanh"
+                                                         },
+                                                         {
+                                                             "step":  "29_about_view",
+                                                             "ok":  true,
+                                                             "detail":  "current=about"
+                                                         },
+                                                         {
+                                                             "step":  "30_update_check",
+                                                             "ok":  true,
+                                                             "detail":  "latest=0.0.6 current=0.0.7 newer=False assets=18 asset=AppliedAstrology-0.0.6-windows-portable.zip"
+                                                         },
+                                                         {
+                                                             "step":  "31_update_download",
+                                                             "ok":  true,
+                                                             "detail":  "AppliedAstrology-0.0.6-windows-portable.zip done 2681917/2681917 1403ms "
+                                                         },
+                                                         {
+                                                             "step":  "32_app_logs",
+                                                             "ok":  true,
+                                                             "detail":  "native=10976 chars"
+                                                         },
+                                                         {
+                                                             "step":  "33_error_report",
+                                                             "ok":  true,
+                                                             "detail":  "crash files=1 url=1221 chars"
+                                                         },
+                                                         {
+                                                             "step":  "34_safe_area",
+                                                             "ok":  true,
+                                                             "detail":  "client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}"
+                                                         },
+                                                         {
+                                                             "step":  "35_language_fr_new",
+                                                             "ok":  true,
+                                                             "detail":  "Calendrier"
+                                                         },
+                                                         {
+                                                             "step":  "36_restore_defaults",
+                                                             "ok":  true,
+                                                             "detail":  ""
+                                                         },
+                                                         {
+                                                             "step":  "37_glass_liquid",
+                                                             "ok":  true,
+                                                             "detail":  "blur=480x272 header={Width=1248, Height=78}"
+                                                         },
+                                                         {
+                                                             "step":  "38_glass_frost",
+                                                             "ok":  true,
+                                                             "detail":  "frost"
+                                                         },
+                                                         {
+                                                             "step":  "39_glass_off",
+                                                             "ok":  true,
+                                                             "detail":  "off"
+                                                         },
+                                                         {
+                                                             "step":  "40_glass_sliders",
+                                                             "ok":  true,
+                                                             "detail":  "blur=30 refr=0,9 spec=0,8"
+                                                         },
+                                                         {
+                                                             "step":  "41_glass_bg_aurora",
+                                                             "ok":  true,
+                                                             "detail":  "aurora"
+                                                         },
+                                                         {
+                                                             "step":  "42_glass_reset",
+                                                             "ok":  true,
+                                                             "detail":  "bg=nebula blur=18"
+                                                         },
+                                                         {
+                                                             "step":  "43_native_no_webview",
+                                                             "ok":  true,
+                                                             "detail":  "webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) [compat win7] process=AppliedAstrology"
+                                                         },
+                                                         {
+                                                             "step":  "44_lang_all_68",
+                                                             "ok":  true,
+                                                             "detail":  "68/68 "
+                                                         },
+                                                         {
+                                                             "step":  "45_glass_toggle",
+                                                             "ok":  true,
+                                                             "detail":  "off=True saved=True on=True i18n68=True mode=liquid"
+                                                         },
+                                                         {
+                                                             "step":  "46_perf_scroll",
+                                                             "ok":  true,
+                                                             "detail":  "frames=60 avg=40.3ms p90=48.5ms max=58.6ms settle=87.0ms bgBuilds=194 held=1044 range=11740px cards=120"
+                                                         },
+                                                         {
+                                                             "step":  "47_perf_modal",
+                                                             "ok":  true,
+                                                             "detail":  "open+paint=106ms size=620x712 liquid=True"
+                                                         },
+                                                         {
+                                                             "step":  "48_perf_tabs",
+                                                             "ok":  true,
+                                                             "detail":  "max=606ms chart=271ms calendar=606ms library=297ms assistant=142ms saved=76ms settings=258ms about=262ms "
+                                                         },
+                                                         {
+                                                             "step":  "49_perf_settings",
+                                                             "ok":  true,
+                                                             "detail":  "applySettings=294ms/291ms resize=402ms nebula=25ms builds=10"
+                                                         },
+                                                         {
+                                                             "step":  "50_glass_stability",
+                                                             "ok":  true,
+                                                             "detail":  "errors=0 mode=liquid crashes=0 liquidBuilds=51"
+                                                         },
+                                                         {
+                                                             "step":  "51_perf_memory",
+                                                             "ok":  true,
+                                                             "detail":  "managed=36MB workingSet=131MB private=106MB bgBuilds=557"
+                                                         },
+                                                         {
+                                                             "step":  "52_lunar_full_range",
+                                                             "ok":  true,
+                                                             "detail":  "days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 614ms"
+                                                         },
+                                                         {
+                                                             "step":  "53_results_paging",
+                                                             "ok":  true,
+                                                             "detail":  "results=599 firstPage=40 showMore=True afterMore=80"
+                                                         },
+                                                         {
+                                                             "step":  "54_library_warm",
+                                                             "ok":  true,
+                                                             "detail":  "warm=True search=22ms results=382"
+                                                         },
+                                                         {
+                                                             "step":  "55_safe_area",
+                                                             "ok":  true,
+                                                             "detail":  "normal: OK 1264x821 header=6..84/1256 nav=88..140/1256 scroll=144..821 wide | narrow: OK 444x821 header=6..84/436 nav=755..813/436 scroll=88..751 narrow | modalFits=True"
+                                                         },
+                                                         {
+                                                             "step":  "56_branding",
+                                                             "ok":  true,
+                                                             "detail":  "app_name Yomi-=68/68 repo=True title=Yomi-Applied Astrology 0.0.7 – Yomi-Tử Vi Ứng Dụng"
+                                                         }
+                                                     ]
+                                     },
+    "windows_no_browser_modules":  {
+                                       "error":  "",
+                                       "pass":  1,
+                                       "total":  1
+                                   },
+    "windows_setup_exe":  {
+                              "app":  "Applied Astrology",
+                              "version":  "0.0.7",
+                              "platform":  {
+                                               "kind":  "windows",
+                                               "os":  "Windows 11 Pro (build 26300) 64-bit",
+                                               "arch":  "x64",
+                                               "install":  "setup",
+                                               "engine":  "Native WinForms + GDI+ (no WebView2/IE)",
+                                               "device":  "KIRITOKMN_LAP"
+                                           },
+                              "pass":  56,
+                              "total":  56,
+                              "results":  [
+                                              {
+                                                  "step":  "01_chart_build",
+                                                  "ok":  true,
+                                                  "detail":  "lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần"
+                                              },
+                                              {
+                                                  "step":  "02_palace_detail",
+                                                  "ok":  true,
+                                                  "detail":  "related=4"
+                                              },
+                                              {
+                                                  "step":  "03_lunar_input",
+                                                  "ok":  true,
+                                                  "detail":  "solar=22/3/2023"
+                                              },
+                                              {
+                                                  "step":  "04_qr",
+                                                  "ok":  true,
+                                                  "detail":  "size=29"
+                                              },
+                                              {
+                                                  "step":  "05_png",
+                                                  "ok":  true,
+                                                  "detail":  "bytes=203670"
+                                              },
+                                              {
+                                                  "step":  "06_save_profile",
+                                                  "ok":  true,
+                                                  "detail":  "saved=36"
+                                              },
+                                              {
+                                                  "step":  "07_library_home",
+                                                  "ok":  true,
+                                                  "detail":  "chapters=13 articles=611"
+                                              },
+                                              {
+                                                  "step":  "08_library_chapter",
+                                                  "ok":  true,
+                                                  "detail":  "items=10"
+                                              },
+                                              {
+                                                  "step":  "09_reader",
+                                                  "ok":  true,
+                                                  "detail":  "chars=21432"
+                                              },
+                                              {
+                                                  "step":  "10_search",
+                                                  "ok":  true,
+                                                  "detail":  "results=599 484ms"
+                                              },
+                                              {
+                                                  "step":  "11_search_noaccent",
+                                                  "ok":  true,
+                                                  "detail":  "results=604"
+                                              },
+                                              {
+                                                  "step":  "12_assistant_overview",
+                                                  "ok":  true,
+                                                  "detail":  "chars=1379"
+                                              },
+                                              {
+                                                  "step":  "13_assistant_question",
+                                                  "ok":  true,
+                                                  "detail":  "chars=1322"
+                                              },
+                                              {
+                                                  "step":  "14_assistant_year",
+                                                  "ok":  true,
+                                                  "detail":  "chars=2330"
+                                              },
+                                              {
+                                                  "step":  "15_settings_theme",
+                                                  "ok":  true,
+                                                  "detail":  "ivory-light"
+                                              },
+                                              {
+                                                  "step":  "16_settings_language_en",
+                                                  "ok":  true,
+                                                  "detail":  "Settings"
+                                              },
+                                              {
+                                                  "step":  "17_settings_language_ja",
+                                                  "ok":  true,
+                                                  "detail":  "ライブラリ"
+                                              },
+                                              {
+                                                  "step":  "18_settings_font_layout",
+                                                  "ok":  true,
+                                                  "detail":  ""
+                                              },
+                                              {
+                                                  "step":  "19_chart_list_layout",
+                                                  "ok":  true,
+                                                  "detail":  ""
+                                              },
+                                              {
+                                                  "step":  "20_desktop_dex",
+                                                  "ok":  true,
+                                                  "detail":  "desktop=True"
+                                              },
+                                              {
+                                                  "step":  "21_backup_export",
+                                                  "ok":  true,
+                                                  "detail":  ""
+                                              },
+                                              {
+                                                  "step":  "22_backup_import",
+                                                  "ok":  true,
+                                                  "detail":  "royal-gold"
+                                              },
+                                              {
+                                                  "step":  "23_no_network_tools",
+                                                  "ok":  true,
+                                                  "detail":  "networkCard=removed"
+                                              },
+                                              {
+                                                  "step":  "24_calendar_view",
+                                                  "ok":  true,
+                                                  "detail":  "days=30 today=26/11"
+                                              },
+                                              {
+                                                  "step":  "25_calendar_tet_2026",
+                                                  "ok":  true,
+                                                  "detail":  "1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán"
+                                              },
+                                              {
+                                                  "step":  "26_calendar_convert",
+                                                  "ok":  true,
+                                                  "detail":  "Tet2027=6/2/2027 3/11/2026-\u003e25/9/2026"
+                                              },
+                                              {
+                                                  "step":  "27_calendar_sixty",
+                                                  "ok":  true,
+                                                  "detail":  "rows=60 1995=Ất Hợi Sơn Đầu Hỏa"
+                                              },
+                                              {
+                                                  "step":  "28_paper_background",
+                                                  "ok":  true,
+                                                  "detail":  "paper=vangchanh"
+                                              },
+                                              {
+                                                  "step":  "29_about_view",
+                                                  "ok":  true,
+                                                  "detail":  "current=about"
+                                              },
+                                              {
+                                                  "step":  "30_update_check",
+                                                  "ok":  true,
+                                                  "detail":  "latest=0.0.6 current=0.0.7 newer=False assets=18 asset=AppliedAstrology-0.0.6-windows-Setup.exe"
+                                              },
+                                              {
+                                                  "step":  "31_update_download",
+                                                  "ok":  true,
+                                                  "detail":  "AppliedAstrology-0.0.6-windows-Setup.exe done 2702736/2702736 2105ms "
+                                              },
+                                              {
+                                                  "step":  "32_app_logs",
+                                                  "ok":  true,
+                                                  "detail":  "native=160000 chars"
+                                              },
+                                              {
+                                                  "step":  "33_error_report",
+                                                  "ok":  true,
+                                                  "detail":  "crash files=1 url=1193 chars"
+                                              },
+                                              {
+                                                  "step":  "34_safe_area",
+                                                  "ok":  true,
+                                                  "detail":  "client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}"
+                                              },
+                                              {
+                                                  "step":  "35_language_fr_new",
+                                                  "ok":  true,
+                                                  "detail":  "Calendrier"
+                                              },
+                                              {
+                                                  "step":  "36_restore_defaults",
+                                                  "ok":  true,
+                                                  "detail":  ""
+                                              },
+                                              {
+                                                  "step":  "37_glass_liquid",
+                                                  "ok":  true,
+                                                  "detail":  "blur=480x272 header={Width=1248, Height=78}"
+                                              },
+                                              {
+                                                  "step":  "38_glass_frost",
+                                                  "ok":  true,
+                                                  "detail":  "frost"
+                                              },
+                                              {
+                                                  "step":  "39_glass_off",
+                                                  "ok":  true,
+                                                  "detail":  "off"
+                                              },
+                                              {
+                                                  "step":  "40_glass_sliders",
+                                                  "ok":  true,
+                                                  "detail":  "blur=30 refr=0,9 spec=0,8"
+                                              },
+                                              {
+                                                  "step":  "41_glass_bg_aurora",
+                                                  "ok":  true,
+                                                  "detail":  "aurora"
+                                              },
+                                              {
+                                                  "step":  "42_glass_reset",
+                                                  "ok":  true,
+                                                  "detail":  "bg=nebula blur=18"
+                                              },
+                                              {
+                                                  "step":  "43_native_no_webview",
+                                                  "ok":  true,
+                                                  "detail":  "webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) process=AppliedAstrology"
+                                              },
+                                              {
+                                                  "step":  "44_lang_all_68",
+                                                  "ok":  true,
+                                                  "detail":  "68/68 "
+                                              },
+                                              {
+                                                  "step":  "45_glass_toggle",
+                                                  "ok":  true,
+                                                  "detail":  "off=True saved=True on=True i18n68=True mode=liquid"
+                                              },
+                                              {
+                                                  "step":  "46_perf_scroll",
+                                                  "ok":  true,
+                                                  "detail":  "frames=60 avg=43.3ms p90=53.1ms max=57.9ms settle=86.2ms bgBuilds=194 held=1036 range=11740px cards=120"
+                                              },
+                                              {
+                                                  "step":  "47_perf_modal",
+                                                  "ok":  true,
+                                                  "detail":  "open+paint=106ms size=620x712 liquid=True"
+                                              },
+                                              {
+                                                  "step":  "48_perf_tabs",
+                                                  "ok":  true,
+                                                  "detail":  "max=570ms chart=246ms calendar=570ms library=307ms assistant=146ms saved=505ms settings=261ms about=241ms "
+                                              },
+                                              {
+                                                  "step":  "49_perf_settings",
+                                                  "ok":  true,
+                                                  "detail":  "applySettings=293ms/282ms resize=379ms nebula=22ms builds=10"
+                                              },
+                                              {
+                                                  "step":  "50_glass_stability",
+                                                  "ok":  true,
+                                                  "detail":  "errors=0 mode=liquid crashes=0 liquidBuilds=51"
+                                              },
+                                              {
+                                                  "step":  "51_perf_memory",
+                                                  "ok":  true,
+                                                  "detail":  "managed=36MB workingSet=135MB private=110MB bgBuilds=545"
+                                              },
+                                              {
+                                                  "step":  "52_lunar_full_range",
+                                                  "ok":  true,
+                                                  "detail":  "days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 615ms"
+                                              },
+                                              {
+                                                  "step":  "53_results_paging",
+                                                  "ok":  true,
+                                                  "detail":  "results=599 firstPage=40 showMore=True afterMore=80"
+                                              },
+                                              {
+                                                  "step":  "54_library_warm",
+                                                  "ok":  true,
+                                                  "detail":  "warm=True search=15ms results=382"
+                                              },
+                                              {
+                                                  "step":  "55_safe_area",
+                                                  "ok":  true,
+                                                  "detail":  "normal: OK 1264x821 header=6..84/1256 nav=88..140/1256 scroll=144..821 wide | narrow: OK 444x821 header=6..84/436 nav=755..813/436 scroll=88..751 narrow | modalFits=True"
+                                              },
+                                              {
+                                                  "step":  "56_branding",
+                                                  "ok":  true,
+                                                  "detail":  "app_name Yomi-=68/68 repo=True title=Yomi-Applied Astrology 0.0.7 – Yomi-Tử Vi Ứng Dụng"
+                                              }
+                                          ]
+                          },
+    "windows_setup_shortcuts":  {
+                                    "error":  "",
+                                    "pass":  1,
+                                    "total":  1
+                                },
+    "windows_msi_x64":  {
+                            "app":  "Applied Astrology",
+                            "version":  "0.0.7",
+                            "platform":  {
+                                             "kind":  "windows",
+                                             "os":  "Windows 11 Pro (build 26300) 64-bit",
+                                             "arch":  "x64",
+                                             "install":  "msi",
+                                             "engine":  "Native WinForms + GDI+ (no WebView2/IE)",
+                                             "device":  "KIRITOKMN_LAP"
+                                         },
+                            "pass":  56,
+                            "total":  56,
+                            "results":  [
+                                            {
+                                                "step":  "01_chart_build",
+                                                "ok":  true,
+                                                "detail":  "lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần"
+                                            },
+                                            {
+                                                "step":  "02_palace_detail",
+                                                "ok":  true,
+                                                "detail":  "related=4"
+                                            },
+                                            {
+                                                "step":  "03_lunar_input",
+                                                "ok":  true,
+                                                "detail":  "solar=22/3/2023"
+                                            },
+                                            {
+                                                "step":  "04_qr",
+                                                "ok":  true,
+                                                "detail":  "size=29"
+                                            },
+                                            {
+                                                "step":  "05_png",
+                                                "ok":  true,
+                                                "detail":  "bytes=203670"
+                                            },
+                                            {
+                                                "step":  "06_save_profile",
+                                                "ok":  true,
+                                                "detail":  "saved=37"
+                                            },
+                                            {
+                                                "step":  "07_library_home",
+                                                "ok":  true,
+                                                "detail":  "chapters=13 articles=611"
+                                            },
+                                            {
+                                                "step":  "08_library_chapter",
+                                                "ok":  true,
+                                                "detail":  "items=10"
+                                            },
+                                            {
+                                                "step":  "09_reader",
+                                                "ok":  true,
+                                                "detail":  "chars=21432"
+                                            },
+                                            {
+                                                "step":  "10_search",
+                                                "ok":  true,
+                                                "detail":  "results=599 540ms"
+                                            },
+                                            {
+                                                "step":  "11_search_noaccent",
+                                                "ok":  true,
+                                                "detail":  "results=604"
+                                            },
+                                            {
+                                                "step":  "12_assistant_overview",
+                                                "ok":  true,
+                                                "detail":  "chars=1379"
+                                            },
+                                            {
+                                                "step":  "13_assistant_question",
+                                                "ok":  true,
+                                                "detail":  "chars=1322"
+                                            },
+                                            {
+                                                "step":  "14_assistant_year",
+                                                "ok":  true,
+                                                "detail":  "chars=2330"
+                                            },
+                                            {
+                                                "step":  "15_settings_theme",
+                                                "ok":  true,
+                                                "detail":  "ivory-light"
+                                            },
+                                            {
+                                                "step":  "16_settings_language_en",
+                                                "ok":  true,
+                                                "detail":  "Settings"
+                                            },
+                                            {
+                                                "step":  "17_settings_language_ja",
+                                                "ok":  true,
+                                                "detail":  "ライブラリ"
+                                            },
+                                            {
+                                                "step":  "18_settings_font_layout",
+                                                "ok":  true,
+                                                "detail":  ""
+                                            },
+                                            {
+                                                "step":  "19_chart_list_layout",
+                                                "ok":  true,
+                                                "detail":  ""
+                                            },
+                                            {
+                                                "step":  "20_desktop_dex",
+                                                "ok":  true,
+                                                "detail":  "desktop=True"
+                                            },
+                                            {
+                                                "step":  "21_backup_export",
+                                                "ok":  true,
+                                                "detail":  ""
+                                            },
+                                            {
+                                                "step":  "22_backup_import",
+                                                "ok":  true,
+                                                "detail":  "royal-gold"
+                                            },
+                                            {
+                                                "step":  "23_no_network_tools",
+                                                "ok":  true,
+                                                "detail":  "networkCard=removed"
+                                            },
+                                            {
+                                                "step":  "24_calendar_view",
+                                                "ok":  true,
+                                                "detail":  "days=30 today=26/11"
+                                            },
+                                            {
+                                                "step":  "25_calendar_tet_2026",
+                                                "ok":  true,
+                                                "detail":  "1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán"
+                                            },
+                                            {
+                                                "step":  "26_calendar_convert",
+                                                "ok":  true,
+                                                "detail":  "Tet2027=6/2/2027 3/11/2026-\u003e25/9/2026"
+                                            },
+                                            {
+                                                "step":  "27_calendar_sixty",
+                                                "ok":  true,
+                                                "detail":  "rows=60 1995=Ất Hợi Sơn Đầu Hỏa"
+                                            },
+                                            {
+                                                "step":  "28_paper_background",
+                                                "ok":  true,
+                                                "detail":  "paper=vangchanh"
+                                            },
+                                            {
+                                                "step":  "29_about_view",
+                                                "ok":  true,
+                                                "detail":  "current=about"
+                                            },
+                                            {
+                                                "step":  "30_update_check",
+                                                "ok":  true,
+                                                "detail":  "latest=0.0.6 current=0.0.7 newer=False assets=18 asset=AppliedAstrology-0.0.6-windows-x64.msi"
+                                            },
+                                            {
+                                                "step":  "31_update_download",
+                                                "ok":  true,
+                                                "detail":  "AppliedAstrology-0.0.6-windows-x64.msi done 2142208/2142208 2113ms "
+                                            },
+                                            {
+                                                "step":  "32_app_logs",
+                                                "ok":  true,
+                                                "detail":  "native=160000 chars"
+                                            },
+                                            {
+                                                "step":  "33_error_report",
+                                                "ok":  true,
+                                                "detail":  "crash files=1 url=1189 chars"
+                                            },
+                                            {
+                                                "step":  "34_safe_area",
+                                                "ok":  true,
+                                                "detail":  "client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}"
+                                            },
+                                            {
+                                                "step":  "35_language_fr_new",
+                                                "ok":  true,
+                                                "detail":  "Calendrier"
+                                            },
+                                            {
+                                                "step":  "36_restore_defaults",
+                                                "ok":  true,
+                                                "detail":  ""
+                                            },
+                                            {
+                                                "step":  "37_glass_liquid",
+                                                "ok":  true,
+                                                "detail":  "blur=480x272 header={Width=1248, Height=78}"
+                                            },
+                                            {
+                                                "step":  "38_glass_frost",
+                                                "ok":  true,
+                                                "detail":  "frost"
+                                            },
+                                            {
+                                                "step":  "39_glass_off",
+                                                "ok":  true,
+                                                "detail":  "off"
+                                            },
+                                            {
+                                                "step":  "40_glass_sliders",
+                                                "ok":  true,
+                                                "detail":  "blur=30 refr=0,9 spec=0,8"
+                                            },
+                                            {
+                                                "step":  "41_glass_bg_aurora",
+                                                "ok":  true,
+                                                "detail":  "aurora"
+                                            },
+                                            {
+                                                "step":  "42_glass_reset",
+                                                "ok":  true,
+                                                "detail":  "bg=nebula blur=18"
+                                            },
+                                            {
+                                                "step":  "43_native_no_webview",
+                                                "ok":  true,
+                                                "detail":  "webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) process=AppliedAstrology"
+                                            },
+                                            {
+                                                "step":  "44_lang_all_68",
+                                                "ok":  true,
+                                                "detail":  "68/68 "
+                                            },
+                                            {
+                                                "step":  "45_glass_toggle",
+                                                "ok":  true,
+                                                "detail":  "off=True saved=True on=True i18n68=True mode=liquid"
+                                            },
+                                            {
+                                                "step":  "46_perf_scroll",
+                                                "ok":  true,
+                                                "detail":  "frames=60 avg=38.7ms p90=45.3ms max=49.5ms settle=83.4ms bgBuilds=194 held=1044 range=11740px cards=120"
+                                            },
+                                            {
+                                                "step":  "47_perf_modal",
+                                                "ok":  true,
+                                                "detail":  "open+paint=104ms size=620x712 liquid=True"
+                                            },
+                                            {
+                                                "step":  "48_perf_tabs",
+                                                "ok":  true,
+                                                "detail":  "max=584ms chart=255ms calendar=584ms library=291ms assistant=157ms saved=546ms settings=293ms about=271ms "
+                                            },
+                                            {
+                                                "step":  "49_perf_settings",
+                                                "ok":  true,
+                                                "detail":  "applySettings=286ms/280ms resize=393ms nebula=23ms builds=10"
+                                            },
+                                            {
+                                                "step":  "50_glass_stability",
+                                                "ok":  true,
+                                                "detail":  "errors=0 mode=liquid crashes=0 liquidBuilds=51"
+                                            },
+                                            {
+                                                "step":  "51_perf_memory",
+                                                "ok":  true,
+                                                "detail":  "managed=36MB workingSet=133MB private=108MB bgBuilds=558"
+                                            },
+                                            {
+                                                "step":  "52_lunar_full_range",
+                                                "ok":  true,
+                                                "detail":  "days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 575ms"
+                                            },
+                                            {
+                                                "step":  "53_results_paging",
+                                                "ok":  true,
+                                                "detail":  "results=599 firstPage=40 showMore=True afterMore=80"
+                                            },
+                                            {
+                                                "step":  "54_library_warm",
+                                                "ok":  true,
+                                                "detail":  "warm=True search=21ms results=382"
+                                            },
+                                            {
+                                                "step":  "55_safe_area",
+                                                "ok":  true,
+                                                "detail":  "normal: OK 1264x821 header=6..84/1256 nav=88..140/1256 scroll=144..821 wide | narrow: OK 444x821 header=6..84/436 nav=755..813/436 scroll=88..751 narrow | modalFits=True"
+                                            },
+                                            {
+                                                "step":  "56_branding",
+                                                "ok":  true,
+                                                "detail":  "app_name Yomi-=68/68 repo=True title=Yomi-Applied Astrology 0.0.7 – Yomi-Tử Vi Ứng Dụng"
+                                            }
+                                        ]
+                        },
+    "windows_appxbundle":  {
+                               "app":  "Applied Astrology",
+                               "version":  "0.0.7",
+                               "platform":  {
+                                                "kind":  "windows",
+                                                "os":  "Windows 11 Pro (build 26300) 64-bit",
+                                                "arch":  "x64",
+                                                "install":  "setup",
+                                                "engine":  "Native WinForms + GDI+ (no WebView2/IE)",
+                                                "device":  "KIRITOKMN_LAP"
+                                            },
+                               "pass":  56,
+                               "total":  56,
+                               "results":  [
+                                               {
+                                                   "step":  "01_chart_build",
+                                                   "ok":  true,
+                                                   "detail":  "lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần"
+                                               },
+                                               {
+                                                   "step":  "02_palace_detail",
+                                                   "ok":  true,
+                                                   "detail":  "related=4"
+                                               },
+                                               {
+                                                   "step":  "03_lunar_input",
+                                                   "ok":  true,
+                                                   "detail":  "solar=22/3/2023"
+                                               },
+                                               {
+                                                   "step":  "04_qr",
+                                                   "ok":  true,
+                                                   "detail":  "size=29"
+                                               },
+                                               {
+                                                   "step":  "05_png",
+                                                   "ok":  true,
+                                                   "detail":  "bytes=203670"
+                                               },
+                                               {
+                                                   "step":  "06_save_profile",
+                                                   "ok":  true,
+                                                   "detail":  "saved=38"
+                                               },
+                                               {
+                                                   "step":  "07_library_home",
+                                                   "ok":  true,
+                                                   "detail":  "chapters=13 articles=611"
+                                               },
+                                               {
+                                                   "step":  "08_library_chapter",
+                                                   "ok":  true,
+                                                   "detail":  "items=10"
+                                               },
+                                               {
+                                                   "step":  "09_reader",
+                                                   "ok":  true,
+                                                   "detail":  "chars=21432"
+                                               },
+                                               {
+                                                   "step":  "10_search",
+                                                   "ok":  true,
+                                                   "detail":  "results=599 494ms"
+                                               },
+                                               {
+                                                   "step":  "11_search_noaccent",
+                                                   "ok":  true,
+                                                   "detail":  "results=604"
+                                               },
+                                               {
+                                                   "step":  "12_assistant_overview",
+                                                   "ok":  true,
+                                                   "detail":  "chars=1379"
+                                               },
+                                               {
+                                                   "step":  "13_assistant_question",
+                                                   "ok":  true,
+                                                   "detail":  "chars=1322"
+                                               },
+                                               {
+                                                   "step":  "14_assistant_year",
+                                                   "ok":  true,
+                                                   "detail":  "chars=2330"
+                                               },
+                                               {
+                                                   "step":  "15_settings_theme",
+                                                   "ok":  true,
+                                                   "detail":  "ivory-light"
+                                               },
+                                               {
+                                                   "step":  "16_settings_language_en",
+                                                   "ok":  true,
+                                                   "detail":  "Settings"
+                                               },
+                                               {
+                                                   "step":  "17_settings_language_ja",
+                                                   "ok":  true,
+                                                   "detail":  "ライブラリ"
+                                               },
+                                               {
+                                                   "step":  "18_settings_font_layout",
+                                                   "ok":  true,
+                                                   "detail":  ""
+                                               },
+                                               {
+                                                   "step":  "19_chart_list_layout",
+                                                   "ok":  true,
+                                                   "detail":  ""
+                                               },
+                                               {
+                                                   "step":  "20_desktop_dex",
+                                                   "ok":  true,
+                                                   "detail":  "desktop=True"
+                                               },
+                                               {
+                                                   "step":  "21_backup_export",
+                                                   "ok":  true,
+                                                   "detail":  ""
+                                               },
+                                               {
+                                                   "step":  "22_backup_import",
+                                                   "ok":  true,
+                                                   "detail":  "royal-gold"
+                                               },
+                                               {
+                                                   "step":  "23_no_network_tools",
+                                                   "ok":  true,
+                                                   "detail":  "networkCard=removed"
+                                               },
+                                               {
+                                                   "step":  "24_calendar_view",
+                                                   "ok":  true,
+                                                   "detail":  "days=30 today=26/11"
+                                               },
+                                               {
+                                                   "step":  "25_calendar_tet_2026",
+                                                   "ok":  true,
+                                                   "detail":  "1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán"
+                                               },
+                                               {
+                                                   "step":  "26_calendar_convert",
+                                                   "ok":  true,
+                                                   "detail":  "Tet2027=6/2/2027 3/11/2026-\u003e25/9/2026"
+                                               },
+                                               {
+                                                   "step":  "27_calendar_sixty",
+                                                   "ok":  true,
+                                                   "detail":  "rows=60 1995=Ất Hợi Sơn Đầu Hỏa"
+                                               },
+                                               {
+                                                   "step":  "28_paper_background",
+                                                   "ok":  true,
+                                                   "detail":  "paper=vangchanh"
+                                               },
+                                               {
+                                                   "step":  "29_about_view",
+                                                   "ok":  true,
+                                                   "detail":  "current=about"
+                                               },
+                                               {
+                                                   "step":  "30_update_check",
+                                                   "ok":  true,
+                                                   "detail":  "latest=0.0.6 current=0.0.7 newer=False assets=18 asset=AppliedAstrology-0.0.6-windows-Setup.exe"
+                                               },
+                                               {
+                                                   "step":  "31_update_download",
+                                                   "ok":  true,
+                                                   "detail":  "AppliedAstrology-0.0.6-windows-Setup.exe done 2702736/2702736 1413ms "
+                                               },
+                                               {
+                                                   "step":  "32_app_logs",
+                                                   "ok":  true,
+                                                   "detail":  "native=160000 chars"
+                                               },
+                                               {
+                                                   "step":  "33_error_report",
+                                                   "ok":  true,
+                                                   "detail":  "crash files=1 url=1193 chars"
+                                               },
+                                               {
+                                                   "step":  "34_safe_area",
+                                                   "ok":  true,
+                                                   "detail":  "client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}"
+                                               },
+                                               {
+                                                   "step":  "35_language_fr_new",
+                                                   "ok":  true,
+                                                   "detail":  "Calendrier"
+                                               },
+                                               {
+                                                   "step":  "36_restore_defaults",
+                                                   "ok":  true,
+                                                   "detail":  ""
+                                               },
+                                               {
+                                                   "step":  "37_glass_liquid",
+                                                   "ok":  true,
+                                                   "detail":  "blur=480x272 header={Width=1248, Height=78}"
+                                               },
+                                               {
+                                                   "step":  "38_glass_frost",
+                                                   "ok":  true,
+                                                   "detail":  "frost"
+                                               },
+                                               {
+                                                   "step":  "39_glass_off",
+                                                   "ok":  true,
+                                                   "detail":  "off"
+                                               },
+                                               {
+                                                   "step":  "40_glass_sliders",
+                                                   "ok":  true,
+                                                   "detail":  "blur=30 refr=0,9 spec=0,8"
+                                               },
+                                               {
+                                                   "step":  "41_glass_bg_aurora",
+                                                   "ok":  true,
+                                                   "detail":  "aurora"
+                                               },
+                                               {
+                                                   "step":  "42_glass_reset",
+                                                   "ok":  true,
+                                                   "detail":  "bg=nebula blur=18"
+                                               },
+                                               {
+                                                   "step":  "43_native_no_webview",
+                                                   "ok":  true,
+                                                   "detail":  "webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) process=AppliedAstrology"
+                                               },
+                                               {
+                                                   "step":  "44_lang_all_68",
+                                                   "ok":  true,
+                                                   "detail":  "68/68 "
+                                               },
+                                               {
+                                                   "step":  "45_glass_toggle",
+                                                   "ok":  true,
+                                                   "detail":  "off=True saved=True on=True i18n68=True mode=liquid"
+                                               },
+                                               {
+                                                   "step":  "46_perf_scroll",
+                                                   "ok":  true,
+                                                   "detail":  "frames=60 avg=37.0ms p90=41.6ms max=50.1ms settle=75.6ms bgBuilds=194 held=1044 range=11740px cards=120"
+                                               },
+                                               {
+                                                   "step":  "47_perf_modal",
+                                                   "ok":  true,
+                                                   "detail":  "open+paint=118ms size=620x712 liquid=True"
+                                               },
+                                               {
+                                                   "step":  "48_perf_tabs",
+                                                   "ok":  true,
+                                                   "detail":  "max=611ms chart=238ms calendar=563ms library=296ms assistant=142ms saved=611ms settings=289ms about=264ms "
+                                               },
+                                               {
+                                                   "step":  "49_perf_settings",
+                                                   "ok":  true,
+                                                   "detail":  "applySettings=332ms/317ms resize=378ms nebula=20ms builds=10"
+                                               },
+                                               {
+                                                   "step":  "50_glass_stability",
+                                                   "ok":  true,
+                                                   "detail":  "errors=0 mode=liquid crashes=0 liquidBuilds=51"
+                                               },
+                                               {
+                                                   "step":  "51_perf_memory",
+                                                   "ok":  true,
+                                                   "detail":  "managed=36MB workingSet=134MB private=108MB bgBuilds=558"
+                                               },
+                                               {
+                                                   "step":  "52_lunar_full_range",
+                                                   "ok":  true,
+                                                   "detail":  "days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 606ms"
+                                               },
+                                               {
+                                                   "step":  "53_results_paging",
+                                                   "ok":  true,
+                                                   "detail":  "results=599 firstPage=40 showMore=True afterMore=80"
+                                               },
+                                               {
+                                                   "step":  "54_library_warm",
+                                                   "ok":  true,
+                                                   "detail":  "warm=True search=24ms results=382"
+                                               },
+                                               {
+                                                   "step":  "55_safe_area",
+                                                   "ok":  true,
+                                                   "detail":  "normal: OK 1264x821 header=6..84/1256 nav=88..140/1256 scroll=144..821 wide | narrow: OK 444x821 header=6..84/436 nav=755..813/436 scroll=88..751 narrow | modalFits=True"
+                                               },
+                                               {
+                                                   "step":  "56_branding",
+                                                   "ok":  true,
+                                                   "detail":  "app_name Yomi-=68/68 repo=True title=Yomi-Applied Astrology 0.0.7 – Yomi-Tử Vi Ứng Dụng"
+                                               }
+                                           ]
+                           }
+}

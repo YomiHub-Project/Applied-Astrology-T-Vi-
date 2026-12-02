@@ -1,0 +1,122 @@
+﻿Applications Graphics Acceleration Info:
+
+Uptime: 297064 Realtime: 297064
+
+
+
+** Graphics info for pid 6728 [com.appliedastrology.tuvi] **
+
+
+
+Stats since: 283344322000ns
+
+Total frames rendered: 627
+
+Janky frames: 1 (0.16%)
+
+90th percentile: 8ms
+
+95th percentile: 8ms
+
+99th percentile: 10ms
+
+Number Missed Vsync: 0
+
+Number High input latency: 0
+
+Number Slow UI thread: 0
+
+Number Slow bitmap uploads: 0
+
+Number Slow issue draw commands: 1
+
+
+
+Caches:
+
+Current memory usage / total memory usage (bytes):
+
+  TextureCache          3968704 / 75497472
+
+  LayerCache                  0 / 50331648 (numLayers = 0)
+
+  Layers total          0 (numLayers = 0)
+
+  RenderBufferCache           0 /  8388608
+
+  GradientCache            4096 /  1048576
+
+  PathCache                8852 / 33554432
+
+  TessellationCache      112080 /  1048576
+
+  TextDropShadowCache         0 /  6291456
+
+  PatchCache                256 /   131072
+
+  FontRenderer 0 A8     1048576 /  1048576
+
+  FontRenderer 0 RGBA         0 /        0
+
+  FontRenderer 0 total  1048576 /  1048576
+
+Other:
+
+  FboCache                    0 /        0
+
+Total memory usage:
+
+  5142564 bytes, 4.90 MB
+
+
+
+Profile data in ms:
+
+
+
+	com.appliedastrology.tuvi/com.appliedastrology.tuvi.MainActivity/android.view.ViewRootImpl@7b56330 (visibility=0)
+
+Stats since: 283344322000ns
+
+Total frames rendered: 627
+
+Janky frames: 1 (0.16%)
+
+90th percentile: 8ms
+
+95th percentile: 8ms
+
+99th percentile: 10ms
+
+Number Missed Vsync: 0
+
+Number High input latency: 0
+
+Number Slow UI thread: 0
+
+Number Slow bitmap uploads: 0
+
+Number Slow issue draw commands: 1
+
+
+
+View hierarchy:
+
+
+
+  com.appliedastrology.tuvi/com.appliedastrology.tuvi.MainActivity/android.view.ViewRootImpl@7b56330
+
+  121 views, 183.18 kB of display lists
+
+
+
+
+
+Total ViewRootImpl: 1
+
+Total Views:        121
+
+Total DisplayList:  183.18 kB
+
+
+

@@ -1,0 +1,616 @@
+﻿--------- beginning of main
+
+11-26 10:08:11.420  3385  3385 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+--------- beginning of system
+
+11-26 10:08:11.421  3385  3385 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:11.453  3385  3385 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+
+11-26 10:08:11.462  3385  3385 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:11.864  3399  3399 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:11.864  3399  3399 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:11.892  3399  3399 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+
+11-26 10:08:11.901  3399  3399 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:12.262  3409  3409 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:12.264  3409  3409 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:12.290  3409  3409 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:08:12.295  3409  3409 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:12.665  3418  3418 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:12.665  3418  3418 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:12.691  3418  3418 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+
+11-26 10:08:12.694  3418  3418 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:13.087  3427  3427 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:13.087  3427  3427 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:13.116  3427  3427 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:08:13.123  3427  3427 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:15.572  3451  3451 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:15.573  3451  3451 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:15.602  3451  3451 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:08:15.611  3451  3451 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:15.973  3460  3460 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:15.973  3460  3460 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:16.000  3460  3460 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:08:16.507  3469  3469 I AppliedAstrology: start v0.0.7 native abi=x86_64 sdk=23 device=unknown Android SDK built for x86_64 selftest=true
+
+11-26 10:08:16.882  3460  3460 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:17.237  3469  3486 I AppliedAstrology: library warm 877ms
+
+11-26 10:08:18.037  3469  3469 I AppliedAstrology: SELFTEST start 56 steps
+
+11-26 10:08:18.060  3469  3469 I AppliedAstrology: build solar,15,8,1995,6
+
+11-26 10:08:18.071  3469  3469 I AppliedAstrology: SELFTEST PASS 01_chart_build lunar=20/7/1995 cuc=Thß╗ò Ng┼⌐ Cß╗Ñc menh=Dß║ºn
+
+11-26 10:08:20.514  3469  3469 I AppliedAstrology: SELFTEST PASS 02_palace_detail related=4
+
+11-26 10:08:22.708  3650  3650 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:22.710  3650  3650 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:22.745  3650  3650 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:08:22.755  3650  3650 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:22.970  3469  3469 I AppliedAstrology: build lunar,1,2,2023,3
+
+11-26 10:08:22.986  3469  3469 I AppliedAstrology: SELFTEST PASS 03_lunar_input solar=22/3/2023
+
+11-26 10:08:25.411  3469  3469 I AppliedAstrology: SELFTEST PASS 04_qr size=29
+
+11-26 10:08:28.554  3739  3739 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:28.555  3739  3739 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:28.587  3739  3739 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:08:28.597  3739  3739 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:29.813  3469  3469 I AppliedAstrology: saved /storage/emulated/0/Android/data/com.appliedastrology.tuvi/files/exports/LaSo-Nguyß╗àn_V─ân_An-2023.png
+
+11-26 10:08:29.845  3469  3469 I AppliedAstrology: SELFTEST PASS 05_png bytes=399252
+
+11-26 10:08:34.170  3469  3469 I AppliedAstrology: toast ─É├ú l╞░u l├í sß╗æ.
+
+11-26 10:08:34.173  3469  3469 I AppliedAstrology: SELFTEST PASS 06_save_profile saved=1
+
+11-26 10:08:34.381  3783  3783 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:34.382  3783  3783 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:34.421  3783  3783 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:08:34.431  3783  3783 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:36.622  3469  3469 I AppliedAstrology: SELFTEST PASS 07_library_home chapters=13 articles=611
+
+11-26 10:08:39.090  3469  3469 I AppliedAstrology: SELFTEST PASS 08_library_chapter items=10
+
+11-26 10:08:40.193  3875  3875 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:40.194  3875  3875 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:40.230  3875  3875 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:08:40.239  3875  3875 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:41.556  3469  3469 I AppliedAstrology: SELFTEST PASS 09_reader chars=21432
+
+11-26 10:08:44.017  3469  3469 I AppliedAstrology: search H├│a Kß╗╡
+
+11-26 10:08:44.186  3469  3469 I AppliedAstrology: SELFTEST PASS 10_search results=300 native=true 176ms
+
+11-26 10:08:46.319  3977  3977 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:46.320  3977  3977 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:46.343  3977  3977 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:08:46.351  3977  3977 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:46.579  3469  3469 I AppliedAstrology: search thien phu
+
+11-26 10:08:46.651  3469  3469 I AppliedAstrology: SELFTEST PASS 11_search_noaccent results=300
+
+11-26 10:08:49.051  3469  3469 I AppliedAstrology: SELFTEST PASS 12_assistant_overview chars=1379
+
+11-26 10:08:51.553  3469  3469 I AppliedAstrology: SELFTEST PASS 13_assistant_question chars=1322
+
+11-26 10:08:52.333  4150  4150 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:52.338  4150  4150 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:52.363  4150  4150 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:08:52.371  4150  4150 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:54.110  3469  3469 I AppliedAstrology: SELFTEST PASS 14_assistant_year chars=2330
+
+11-26 10:08:56.576  3469  3469 I AppliedAstrology: SELFTEST PASS 15_settings_theme ivory-light
+
+11-26 10:08:58.096  4277  4277 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:08:58.098  4277  4277 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:08:58.192  4277  4277 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:08:58.202  4277  4277 D AndroidRuntime: Shutting down VM
+
+11-26 10:08:58.981  3469  3469 I AppliedAstrology: setting lang=en
+
+11-26 10:08:59.008  3469  3469 I AppliedAstrology: SELFTEST PASS 16_settings_language_en Settings
+
+11-26 10:09:01.414  3469  3469 I AppliedAstrology: setting lang=ja
+
+11-26 10:09:01.520  3469  3469 I AppliedAstrology: SELFTEST PASS 17_settings_language_ja πâ⌐πéñπâûπâ⌐πâ¬
+
+11-26 10:09:03.989  3469  3469 I AppliedAstrology: SELFTEST PASS 18_settings_font_layout 
+
+11-26 10:09:04.045  4393  4393 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:09:04.046  4393  4393 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:09:04.102  4393  4393 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:09:04.116  4393  4393 D AndroidRuntime: Shutting down VM
+
+11-26 10:09:06.439  3469  3469 I AppliedAstrology: SELFTEST PASS 19_chart_list_layout 
+
+11-26 10:09:08.844  3469  3469 I AppliedAstrology: SELFTEST PASS 20_desktop_dex wide=true dex=false
+
+11-26 10:09:09.815  4499  4499 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:09:09.816  4499  4499 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:09:09.842  4499  4499 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:09:09.851  4499  4499 D AndroidRuntime: Shutting down VM
+
+11-26 10:09:11.307  3469  3469 I AppliedAstrology: saved /storage/emulated/0/Android/data/com.appliedastrology.tuvi/files/exports/AppliedAstrology-backup-2026-11-26.json
+
+11-26 10:09:11.308  3469  3469 I AppliedAstrology: toast πâÉπââπé»πéóπââπâùπéÆµ¢╕πüìσç║πüù: /storage/emulated/0/Android/data/com.appliedastrology.tuvi/files/exports/AppliedAstrology-backup-2026-11-26.json
+
+11-26 10:09:11.308  3469  3469 I AppliedAstrology: SELFTEST PASS 21_backup_export 
+
+11-26 10:09:13.780  3469  3469 I AppliedAstrology: toast πâçπâ╝πé┐πéÆσ╛⌐σàâπüùπü╛πüùπüƒ
+
+11-26 10:09:13.780  3469  3469 I AppliedAstrology: SELFTEST PASS 22_backup_import royal-gold
+
+11-26 10:09:15.747  4618  4618 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:09:15.748  4618  4618 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:09:15.772  4618  4618 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:09:15.781  4618  4618 D AndroidRuntime: Shutting down VM
+
+11-26 10:09:16.190  3469  3469 I AppliedAstrology: SELFTEST PASS 23_no_network_tools networkCard=removed
+
+11-26 10:09:18.589  3469  3469 I AppliedAstrology: SELFTEST PASS 24_calendar_view days=30 today=26/11
+
+11-26 10:09:20.994  3469  3469 I AppliedAstrology: SELFTEST PASS 25_calendar_tet_2026 1/1/2026 Nh├óm Tuß║Ñt | Canh Dß║ºn | B├¡nh Ngß╗ì tiet=Lß║¡p Xu├ón T╞░ Mß╗çnh truc=Th├ánh ev=Tß║┐t Nguy├¬n ─É├ín
+
+11-26 10:09:21.552  4729  4729 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:09:21.552  4729  4729 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:09:21.584  4729  4729 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:09:21.593  4729  4729 D AndroidRuntime: Shutting down VM
+
+11-26 10:09:23.564  3469  3469 I AppliedAstrology: SELFTEST PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+
+11-26 10:09:25.965  3469  3469 I AppliedAstrology: SELFTEST PASS 27_calendar_sixty rows=60 1995=ß║ñt Hß╗úi S╞ín ─Éß║ºu Hß╗Åa
+
+11-26 10:09:27.459  4849  4849 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:09:27.460  4849  4849 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:09:27.487  4849  4849 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:09:27.495  4849  4849 D AndroidRuntime: Shutting down VM
+
+11-26 10:09:28.558  3469  3469 I AppliedAstrology: SELFTEST PASS 28_paper_background paper=vangchanh
+
+11-26 10:09:31.079  3469  3469 I AppliedAstrology: SELFTEST PASS 29_about_view current=about
+
+11-26 10:09:33.336  4945  4945 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:09:33.336  4945  4945 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:09:33.376  4945  4945 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:09:33.383  4945  4945 D AndroidRuntime: Shutting down VM
+
+11-26 10:09:33.639  3469  3469 I AppliedAstrology: update check https://api.github.com/repos/YomiHub-Project/Applied-Astrology-T-Vi-/releases/latest
+
+11-26 10:09:33.696  3469  4954 I AppliedAstrology: TlsCompat: 13 bundled roots as fallback (API 23)
+
+11-26 10:09:34.304  3469  3469 I AppliedAstrology: update latest=0.0.6 current=0.0.7 newer=false asset=AppliedAstrology-0.0.6-x86_64.apk
+
+11-26 10:09:34.304  3469  3469 I AppliedAstrology: SELFTEST PASS 30_update_check latest=0.0.6 current=0.0.7 newer=false assets=18 asset=AppliedAstrology-0.0.6-x86_64.apk
+
+11-26 10:09:38.270  3469  5002 I AppliedAstrology: update downloaded /storage/emulated/0/Android/data/com.appliedastrology.tuvi/cache/updates/AppliedAstrology-0.0.6-x86_64.apk 2842334
+
+11-26 10:09:38.831  3469  3469 I AppliedAstrology: SELFTEST PASS 31_update_download AppliedAstrology-0.0.6-x86_64.apk done 2842334/2842334 2108ms 
+
+11-26 10:09:39.166  5013  5013 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:09:39.167  5013  5013 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:09:39.197  5013  5013 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:09:39.205  5013  5013 D AndroidRuntime: Shutting down VM
+
+11-26 10:09:41.340  3469  3469 I AppliedAstrology: SELFTEST-LOG-1795662581340
+
+11-26 10:09:41.341  3469  3469 I AppliedAstrology: SELFTEST PASS 32_app_logs native=3979 chars
+
+11-26 10:09:43.890  3469  3469 I AppliedAstrology: SELFTEST PASS 33_error_report crash files=1 url=1787 chars
+
+11-26 10:09:44.954  5040  5040 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:09:44.956  5040  5040 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:09:44.982  5040  5040 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:09:44.990  5040  5040 D AndroidRuntime: Shutting down VM
+
+11-26 10:09:47.217  3469  3469 I AppliedAstrology: SELFTEST PASS 34_safe_area nav 1686-1836 / root 1857 insets t=0 b=0 header.top=16 sdk=23
+
+11-26 10:09:49.707  3469  3469 I AppliedAstrology: setting lang=fr
+
+11-26 10:09:49.717  3469  3469 I AppliedAstrology: SELFTEST PASS 35_language_fr_new Calendrier
+
+11-26 10:09:50.741  5144  5144 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:09:50.741  5144  5144 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:09:50.768  5144  5144 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:09:50.779  5144  5144 D AndroidRuntime: Shutting down VM
+
+11-26 10:09:52.132  3469  3469 I AppliedAstrology: build solar,15,8,1995,6
+
+11-26 10:09:52.140  3469  3469 I AppliedAstrology: SELFTEST PASS 36_restore_defaults 
+
+11-26 10:09:54.685  3469  3469 I AppliedAstrology: SELFTEST PASS 37_glass_liquid blur=270x464 band=1038x148 a=255 ready=134ms render=4ms
+
+11-26 10:09:56.623  5272  5272 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:09:56.624  5272  5272 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:09:56.651  5272  5272 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:09:56.659  5272  5272 D AndroidRuntime: Shutting down VM
+
+11-26 10:09:57.172  3469  3469 I AppliedAstrology: SELFTEST PASS 38_glass_frost frost
+
+11-26 10:09:59.586  3469  3469 I AppliedAstrology: SELFTEST PASS 39_glass_off off
+
+11-26 10:10:01.959  3469  3469 I AppliedAstrology: SELFTEST PASS 40_glass_sliders blur=30.0 refr=0.9 spec=0.8
+
+11-26 10:10:02.450  5432  5432 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:10:02.451  5432  5432 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:10:02.477  5432  5432 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:10:02.486  5432  5432 D AndroidRuntime: Shutting down VM
+
+11-26 10:10:04.458  3469  3469 I AppliedAstrology: SELFTEST PASS 41_glass_bg_aurora aurora
+
+11-26 10:10:06.944  3469  3469 I AppliedAstrology: toast Kh├┤i phß╗Ñc Liquid Glass mß║╖c ─æß╗ïnh
+
+11-26 10:10:06.944  3469  3469 I AppliedAstrology: SELFTEST PASS 42_glass_reset bg=nebula blur=18
+
+11-26 10:10:08.327  5550  5550 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:10:08.328  5550  5550 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:10:08.360  5550  5550 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:10:08.371  5550  5550 D AndroidRuntime: Shutting down VM
+
+11-26 10:10:09.354  3469  3469 I AppliedAstrology: SELFTEST PASS 43_native_no_webview webviews=0 engine=Native Android Views (no WebView)
+
+11-26 10:10:11.815  3469  3469 I AppliedAstrology: SELFTEST PASS 44_lang_all_68 68/68 
+
+11-26 10:10:14.111  5645  5645 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:10:14.112  5645  5645 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:10:14.138  5645  5645 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:10:14.146  5645  5645 D AndroidRuntime: Shutting down VM
+
+11-26 10:10:14.247  3469  3469 I AppliedAstrology: setting lgOn=false
+
+11-26 10:10:14.277  3469  3469 I AppliedAstrology: setting lgOn=true
+
+11-26 10:10:14.333  3469  3469 I AppliedAstrology: SELFTEST PASS 45_glass_toggle off=true saved=true on=true i18n68=true mode=liquid
+
+11-26 10:10:16.849  3469  3469 I AppliedAstrology: search H├│a Kß╗╡
+
+11-26 10:10:20.127  3469  3469 I AppliedAstrology: SELFTEST PASS 46_perf_scroll frames=179 avg=18.1ms p90=18.3ms max=38.7ms jank(>33ms)=2% cards=124 redraws=1300/ticks=175
+
+11-26 10:10:20.167  6014  6014 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:10:20.168  6014  6014 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:10:20.193  6014  6014 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:10:20.200  6014  6014 D AndroidRuntime: Shutting down VM
+
+11-26 10:10:22.938  3469  3469 I AppliedAstrology: SELFTEST PASS 47_perf_modal open=0ms (UI) bandReady=222ms render=120ms size=1006x1659
+
+11-26 10:10:25.941  6139  6139 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:10:25.942  6139  6139 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:10:25.965  6139  6139 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:10:25.986  6139  6139 D AndroidRuntime: Shutting down VM
+
+11-26 10:10:27.466  3469  3469 I AppliedAstrology: SELFTEST PASS 48_perf_tabs max=17ms chart=8ms calendar=7ms library=7ms assistant=6ms saved=1ms settings=17ms about=3ms 
+
+11-26 10:10:29.876  3469  3469 I AppliedAstrology: SELFTEST PASS 49_perf_settings applySettings=9ms / 11ms bgBuild=97ms (luß╗ông nß╗ün)
+
+11-26 10:10:31.870  6226  6226 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:10:31.871  6226  6226 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:10:31.913  6226  6226 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:10:31.923  6226  6226 D AndroidRuntime: Shutting down VM
+
+11-26 10:10:32.636  3469  3469 I AppliedAstrology: toast Kh├┤i phß╗Ñc Liquid Glass mß║╖c ─æß╗ïnh
+
+11-26 10:10:32.775  3469  3469 I AppliedAstrology: SELFTEST PASS 50_glass_stability errors=0 bgReady=true band=true crashes=0 settle=132ms
+
+11-26 10:10:35.222  3469  3469 I AppliedAstrology: SELFTEST PASS 51_perf_memory heap=44/512 MB bands=32 frames=15
+
+11-26 10:10:37.623  6305  6305 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:10:37.624  6305  6305 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:10:37.648  6305  6305 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:10:37.659  6305  6305 D AndroidRuntime: Shutting down VM
+
+11-26 10:10:38.167  3469  3469 I AppliedAstrology: SELFTEST PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 499ms
+
+11-26 10:10:40.608  3469  3469 I AppliedAstrology: search H├│a Kß╗╡
+
+11-26 10:10:40.638  3469  3469 I AppliedAstrology: SELFTEST PASS 53_results_paging results=300 firstPage=40 showMore=true afterMore=80
+
+11-26 10:10:43.110  3469  3469 I AppliedAstrology: SELFTEST PASS 54_library_warm chapters=13/13 lastArticleOfEach=0ms
+
+11-26 10:10:43.416  6352  6352 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:10:43.416  6352  6352 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:10:43.443  6352  6352 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:10:43.452  6352  6352 D AndroidRuntime: Shutting down VM
+
+11-26 10:10:45.958  3469  3469 I AppliedAstrology: SELFTEST PASS 55_safe_area visible=[0,63][1080,1920] header=79..227 nav=1754..1899 insets=0,0,0,0 api=23 narrow
+
+11-26 10:10:48.427  3469  3469 I AppliedAstrology: SELFTEST PASS 56_branding app_name Yomi-=68/68 repo=true label=Yomi-Applied Astrology
+
+11-26 10:10:49.270  6409  6409 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:10:49.270  6409  6409 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:10:49.294  6409  6409 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:10:49.301  6409  6409 D AndroidRuntime: Shutting down VM
+
+11-26 10:10:50.837  3469  3469 I AppliedAstrology: SELFTEST_DONE 56/56
+
+11-26 10:10:55.019  6482  6482 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:10:55.020  6482  6482 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:10:55.043  6482  6482 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:10:55.051  6482  6482 D AndroidRuntime: Shutting down VM
+
+11-26 10:10:58.830  6508  6508 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:10:58.831  6508  6508 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:10:58.858  6508  6508 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+
+11-26 10:10:58.866  6508  6508 D AndroidRuntime: Shutting down VM
+
+11-26 10:10:59.221  6518  6518 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:10:59.221  6518  6518 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:10:59.248  6518  6518 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+
+11-26 10:10:59.258  6518  6518 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:04.115  6611  6611 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:04.116  6611  6611 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:04.155  6611  6611 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:11:04.164  6611  6611 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:04.588  6624  6624 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:04.589  6624  6624 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:04.622  6624  6624 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+
+11-26 10:11:04.631  6624  6624 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:11.866  6701  6701 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:11.867  6701  6701 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:11.898  6701  6701 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:11:11.970  6701  6701 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:12.314  6710  6710 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:12.315  6710  6710 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:12.340  6710  6710 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:11:12.349  6710  6710 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:12.720  6719  6719 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:12.721  6719  6719 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:12.745  6719  6719 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:11:13.230  6728  6728 I AppliedAstrology: start v0.0.7 native abi=x86_64 sdk=23 device=unknown Android SDK built for x86_64 selftest=false
+
+11-26 10:11:13.624  6719  6719 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:13.675  6728  6742 I AppliedAstrology: library warm 574ms
+
+11-26 10:11:20.974  6751  6751 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:20.974  6751  6751 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:21.002  6751  6751 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+
+11-26 10:11:21.007  6751  6751 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:21.389  6763  6763 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:21.389  6763  6763 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:21.426  6763  6763 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:11:21.693  6763  6763 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:22.442  6773  6773 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:22.443  6773  6773 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:22.472  6773  6773 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:11:22.748  6773  6773 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:23.501  6782  6782 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:23.501  6782  6782 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:23.525  6782  6782 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:11:23.792  6782  6782 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:24.558  6791  6791 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:24.558  6791  6791 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:24.588  6791  6791 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:11:24.862  6791  6791 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:25.620  6800  6800 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:25.621  6800  6800 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:25.646  6800  6800 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:11:25.912  6800  6800 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:26.662  6809  6809 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:26.662  6809  6809 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:26.687  6809  6809 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:11:26.962  6809  6809 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:27.717  6819  6819 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:27.718  6819  6819 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:27.747  6819  6819 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:11:28.016  6819  6819 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:28.758  6828  6828 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:28.758  6828  6828 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:28.783  6828  6828 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:11:29.056  6828  6828 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:29.813  6837  6837 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:29.814  6837  6837 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:29.841  6837  6837 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:11:30.111  6837  6837 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:30.862  6846  6846 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:30.862  6846  6846 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:30.888  6846  6846 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:11:31.162  6846  6846 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:31.937  6855  6855 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:31.937  6855  6855 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:31.966  6855  6855 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:11:32.236  6855  6855 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:32.997  6864  6864 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:32.998  6864  6864 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:33.020  6864  6864 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+
+11-26 10:11:33.294  6864  6864 D AndroidRuntime: Shutting down VM
+
+11-26 10:11:35.348  6881  6881 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+
+11-26 10:11:35.349  6881  6881 D AndroidRuntime: CheckJNI is OFF
+
+11-26 10:11:35.378  6881  6881 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+
+11-26 10:11:35.390  6881  6881 D AndroidRuntime: Shutting down VM
+

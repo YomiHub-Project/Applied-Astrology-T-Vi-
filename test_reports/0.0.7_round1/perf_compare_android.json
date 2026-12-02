@@ -1,0 +1,71 @@
+﻿{
+    "device_SM-N960N":  {
+                            "device":  "device_SM-N960N",
+                            "prev":  {
+                                         "what":  "0.0.6",
+                                         "frames":  673,
+                                         "janky":  45,
+                                         "jankyPct":  6.69,
+                                         "p50":  7,
+                                         "p90":  14,
+                                         "p95":  17,
+                                         "p99":  22
+                                     },
+                            "new":  {
+                                        "what":  "0.0.7",
+                                        "frames":  669,
+                                        "janky":  48,
+                                        "jankyPct":  7.17,
+                                        "p50":  7,
+                                        "p90":  15,
+                                        "p95":  17,
+                                        "p99":  20
+                                    }
+                        },
+    "emulator_Medium_Phone_API_37.0":  {
+                                           "device":  "emulator_Medium_Phone_API_37.0",
+                                           "prev":  {
+                                                        "what":  "0.0.6",
+                                                        "frames":  586,
+                                                        "janky":  23,
+                                                        "jankyPct":  3.92,
+                                                        "p50":  17,
+                                                        "p90":  28,
+                                                        "p95":  31,
+                                                        "p99":  46
+                                                    },
+                                           "new":  {
+                                                       "what":  "0.0.7",
+                                                       "frames":  563,
+                                                       "janky":  21,
+                                                       "jankyPct":  3.73,
+                                                       "p50":  17,
+                                                       "p90":  26,
+                                                       "p95":  30,
+                                                       "p99":  48
+                                                   }
+                                       },
+    "emulator_OOS_Android6_API23":  {
+                                        "device":  "emulator_OOS_Android6_API23",
+                                        "prev":  {
+                                                     "what":  "0.0.6",
+                                                     "frames":  624,
+                                                     "janky":  49,
+                                                     "jankyPct":  7.85,
+                                                     "p50":  null,
+                                                     "p90":  9,
+                                                     "p95":  19,
+                                                     "p99":  21
+                                                 },
+                                        "new":  {
+                                                    "what":  "0.0.7",
+                                                    "frames":  627,
+                                                    "janky":  1,
+                                                    "jankyPct":  0.16,
+                                                    "p50":  null,
+                                                    "p90":  8,
+                                                    "p95":  8,
+                                                    "p99":  10
+                                                }
+                                    }
+}
