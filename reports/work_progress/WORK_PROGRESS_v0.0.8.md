@@ -26,6 +26,8 @@ Ghi khoảng 5 phút/lần (A.I Brain/02). Tác nhân: Claude (phiên chính, Re
 | 07/12/2026 12:06 | Vong 3: Android 3 may 57/57; gfx Android 6 7.7% la dao dong 2 muc cua emulator (0.0.7 release: 0.16%<->7.72%, 7.85%<->0.16%), khong phai hoi quy; dang chay Windows · _build: 21_windows_tests RUN_ | Đang làm |
 | 07/12/2026 12:33 | Windows retest xong: portable/Win7/Setup/MSI/appx đều 57/57, 0.0.7 đối chứng 56/56. Bắt đầu gom tests/test app/0.0.8 và chuẩn bị phát hành. · _build: 22_test_report OK (xong 12:31)_ | Đang làm |
 | 07/12/2026 12:47 | Đã gom tests/test app/0.0.8 (2540 tệp, 16 video), xóa thông tin cá nhân, điền README/RELEASE_NOTES/TECHNICAL, lưu trữ script 0.0.7. Bắt đầu PUBLISH. · _build: 22_test_report OK (xong 12:31)_ | Đang làm |
+| 07/12/2026 12:51 | PUBLISH đang push (~1 GB, commit release đã tạo 12:48). Trong lúc chờ: cập nhật Yomi-Website (download/index/guide/privacy) và 8 trang wp-export bằng Node (máy không có Python), ghi bài học 0.0.8 vào A.I Brain 03/04/05/09. · _build: 30_git_commit_push RUN_ | Đang làm |
+| 07/12/2026 13:01 | Push lên main xong 12:59 (commit 9552cef). Bước tạo Release lỗi: lấy token qua stdin .NET bị git báo 'credential missing protocol field'. Sửa script: đưa dữ liệu cho git credential qua tệp tạm + cmd. Chạy lại PUBLISH. · _build: 32_github_pages_about FAIL (xong 12:59)_ | Đang làm |
 
 ## Antigravity
 | Thời gian | Việc đã làm | Trạng thái |

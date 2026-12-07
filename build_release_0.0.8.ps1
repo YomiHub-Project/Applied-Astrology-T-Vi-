@@ -839,29 +839,17 @@ if ($Phase -in @("all", "publish") -and -not $NoPublish) {
     }
     function Get-GhToken {
         # Token from the user's own Git Credential Manager (never printed or logged)
-        $psi = New-Object System.Diagnostics.ProcessStartInfo
-        $psi.FileName = $T.git; $psi.Arguments = "credential fill"
-        $psi.UseShellExecute = $false; $psi.RedirectStandardInput = $true; $psi.RedirectStandardOutput = $true; $psi.CreateNoWindow = $true
-        $gp = [System.Diagnostics.Process]::Start($psi)
-        $gp.StandardInput.NewLine = "`n"
-        $gp.StandardInput.WriteLine("protocol=https"); $gp.StandardInput.WriteLine("host=github.com"); $gp.StandardInput.WriteLine("")
-        $gp.StandardInput.Close()
-        $cred = $gp.StandardOutput.ReadToEnd() -split "`n"
-        $gp.WaitForExit(60000) | Out-Null
-        return (($cred | Where-Object { $_ -like "password=*" }) -replace "^password=", "").Trim()
+        # v0.0.8: .NET-redirected stdin gives "credential missing protocol field" -> feed git from a file via cmd
+        $cf = Join-Path $env:TEMP "aa_cred_in.txt"; [IO.File]::WriteAllText($cf, "protocol=https`nhost=github.com`n`n")
+        $cred = @(& cmd /c "`"$($T.git)`" credential fill < `"$cf`""); Remove-Item $cf -Force -ErrorAction SilentlyContinue
+        return (($cred | Where-Object { $_ -like "password=*" } | Select-Object -First 1) -replace "^password=", "").Trim()
     }
     Step "31_github_release" {
         # Token from the user's own Git Credential Manager (never printed or logged)
-        $psi = New-Object System.Diagnostics.ProcessStartInfo
-        $psi.FileName = $T.git; $psi.Arguments = "credential fill"
-        $psi.UseShellExecute = $false; $psi.RedirectStandardInput = $true; $psi.RedirectStandardOutput = $true; $psi.CreateNoWindow = $true
-        $gp = [System.Diagnostics.Process]::Start($psi)
-        $gp.StandardInput.NewLine = "`n"
-        $gp.StandardInput.WriteLine("protocol=https"); $gp.StandardInput.WriteLine("host=github.com"); $gp.StandardInput.WriteLine("")
-        $gp.StandardInput.Close()
-        $cred = $gp.StandardOutput.ReadToEnd() -split "`n"
-        $gp.WaitForExit(60000) | Out-Null
-        $tok = (($cred | Where-Object { $_ -like "password=*" }) -replace "^password=", "").Trim()
+        # v0.0.8: .NET-redirected stdin gives "credential missing protocol field" -> feed git from a file via cmd
+        $cf = Join-Path $env:TEMP "aa_cred_in.txt"; [IO.File]::WriteAllText($cf, "protocol=https`nhost=github.com`n`n")
+        $cred = @(& cmd /c "`"$($T.git)`" credential fill < `"$cf`""); Remove-Item $cf -Force -ErrorAction SilentlyContinue
+        $tok = (($cred | Where-Object { $_ -like "password=*" } | Select-Object -First 1) -replace "^password=", "").Trim()
         if (-not $tok) { throw "no GitHub credential in Git Credential Manager - sign in with GitHub Desktop/git first" }
         $h = @{ Authorization = "token $tok"; "User-Agent" = "AppliedAstrology-release"; Accept = "application/vnd.github+json" }
         $api = "https://api.github.com/repos/$Owner/$RepoName"

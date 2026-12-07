@@ -13,6 +13,12 @@ Chi tiết theo phút nằm trong `WORK_PROGRESS_v<ver>.md`; chi tiết kỹ thu
 
 ---
 
+## 07/12/2026 ~08:30–13:30 · Claude (+ Google Antigravity qua /swarm) · v0.0.8 · Bản dịch thư viện tải khi cần, phát hành 0.0.8
+- Đã làm: 9 mục Feature Check + backlog 0.0.7; gói dịch `translations/packs` trên main (67 ngôn ngữ, 87 gói, 1140 bài; tiếng Anh 396/611); `LibTr` Java/C#, nút bản gốc/bản dịch, cài đặt bật/tắt + xóa; "Có gì mới" 68 ngôn ngữ; cuộn Windows vẽ dải mới; selftest 57 bước.
+- Kết quả: 3 vòng BUILD_TEST đều 57/57 (MSI vòng 3 55/57 do mạng → chạy lại 57/57); kết quả kiểm thử ở `tests/test app/0.0.8/`.
+- Còn dở / bàn giao: dịch tiếp tiếng Anh ch09 (109 bài), ch10 30–99, ch01 24–40, ch11 14–32; ch12/13 cho 10 ngôn ngữ → đẩy gói dần (commit dữ liệu, không cần phát hành).
+- Bài học đã ghi vào: 03, 04, 05, 09.
+
 ## 02/12/2026 08:45–~10:00 · Claude · 0.0.7 · Đẩy tệp kiểm thử + bản cũ lên GitHub, lọc nhạy cảm, dọn máy
 - Đã làm: quét repo + lịch sử (không có token/khóa; thay email cá nhân, tên người dùng Windows, serial Note 9 ở 57 tệp); đưa lên `test_reports/` video kiểm thử 0.0.2–0.0.7, crosscheck, log portable, `0.0.7_round1`, `0.0.7_windows_retest`, `build_logs/`; `legacy/0.0.1`; sửa `.gitignore`. Đối chiếu từng tệp với cây GitHub (0 thiếu, 0 lệch kích thước) rồi mới xóa: `D:\yh\aa002–aa006`, `aa_archive` cũ, thư mục 0.0.1, build log cũ; repo trên máy chuyển sang sparse-checkout.
 - Kết quả: commit `a3f650c` (894 tệp), `e3376a8` (698 tệp). Khóa ký giữ nguyên; khóa 0.0.1 chuyển vào `aa002_keys\old_v0.0.1`.
