@@ -17,3 +17,4 @@ AG_DRAFT_*.md
 
 # v0.0.8: kết quả kiểm thử (ảnh, video, log) nằm trong tests/test app/<ver>/
 !tests/**/*.mp4
+!tests/**/build_logs/
