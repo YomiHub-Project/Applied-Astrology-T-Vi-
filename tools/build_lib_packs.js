@@ -10,6 +10,7 @@
  *   NN_part1 / NN_part2        nửa đầu ceil(c/2) bài / phần còn lại
  *   NN_part1a / NN_part1b      nửa đầu / nửa sau của part1;  NN_part1b_1, _2 …: chia tiếp part1b theo thứ tự
  *   NN_sub1, NN_sub2 …         chia part1 theo thứ tự
+ *   NN_r<S>                    các bài liên tiếp bắt đầu từ chỉ số S (chương dịch dở dang, v0.0.8)
  * Tệp có số bài không khớp đúng vùng của nó bị bỏ qua (in cảnh báo). Mỗi bài phải là [chuỗi, chuỗi] không rỗng.
  * Cách chạy: node tools/build_lib_packs.js   (cần src/web/data/lib_NN.js để biết số bài từng chương)
  */
@@ -35,6 +36,7 @@ function ranges(files, c) {
     else if (k === 'part2') r[f.name] = [h, c];
     else if (k === 'part1a') r[f.name] = [0, ha];
     else if (k === 'part1b') r[f.name] = [ha, h];
+    else if (/^r\d+$/.test(k)) { const st = +k.slice(1); r[f.name] = st + f.data.length <= c ? [st, st + f.data.length] : null; }   // v0.0.8: NN_rS = bài S, S+1, … (chương dịch dở)
   }
   // chia tiếp theo thứ tự: part1b_k trong [ha,h), sub_k trong [0,h)
   const chain = (rx, start, end) => {
