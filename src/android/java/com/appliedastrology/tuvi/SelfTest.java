@@ -11,6 +11,7 @@ import com.appliedastrology.tuvi.core.Engine;
 import com.appliedastrology.tuvi.core.I18n;
 import com.appliedastrology.tuvi.core.Json;
 import com.appliedastrology.tuvi.core.Library;
+import com.appliedastrology.tuvi.core.LibTr;
 
 import java.io.File;
 import java.io.FileOutputStream;
@@ -923,6 +924,66 @@ public final class SelfTest {
                 d.done();
             }
         });
+        // v0.0.8: bản dịch thư viện tải khi cần.
+        //  (1) logic gói với máy chủ giả (không mạng): tải + kiểm SHA-256 + cache, bài null → bản gốc, gói sai SHA bị từ chối, chương không có gói → null
+        //  (2) mạng thật: index + chương 07 tiếng Anh từ raw.githubusercontent.com (kiểm TLS trên Android 6)
+        //  (3) màn đọc tiếng Anh hiện bài dịch + nút chuyển bản gốc/bản dịch; (4) 8 chuỗi lib_tr_* có ở đủ 68 ngôn ngữ
+        step("57_lib_translation", new Step() {
+            public void run(final Done d) {
+                Thread t = new Thread(new Runnable() { public void run() {
+                    StringBuilder sb = new StringBuilder(); boolean ok = true; String id7 = null;
+                    try {
+                        final byte[] pb = "[[\"T0\",\"B0\"],null]".getBytes("UTF-8");
+                        final byte[] idx = ("{\"v\":1,\"langs\":{\"xx\":{\"01\":{\"n\":1,\"c\":2,\"sha\":\"" + LibTr.sha256(pb) + "\",\"size\":" + pb.length + "},"
+                                + "\"02\":{\"n\":1,\"c\":1,\"sha\":\"00\",\"size\":9}}}}").getBytes("UTF-8");
+                        final byte[] bad2 = "[[\"x\",\"y\"]]".getBytes("UTF-8");
+                        final int[] hits = {0};
+                        LibTr f = new LibTr(new File(a.getCacheDir(), "st_libtr"), new LibTr.Http() { public byte[] get(String url, int ms) {
+                            hits[0]++;
+                            if (url.endsWith("/index.json")) return idx;
+                            if (url.endsWith("/xx/01.json")) return pb;
+                            if (url.endsWith("/xx/02.json")) return bad2;
+                            return null; } });
+                        f.setBase("https://example.invalid/packs/"); f.clear();
+                        boolean idxOk = f.refreshIndex(true) && f.available("xx", 1) == 1 && f.availableChapters("xx") == 2;
+                        boolean got = f.fetch("xx", 1) != null; String[] a0 = f.article("xx", 1, 0); boolean nullArt = f.article("xx", 1, 1) == null;
+                        int h = hits[0]; boolean cacheHit = f.fetch("xx", 1) != null && hits[0] == h;
+                        boolean shaReject = f.fetch("xx", 2) == null && f.lastError.contains("sha256");
+                        boolean noPack = f.fetch("xx", 3) == null;
+                        f.clear(); boolean cleared = f.cached("xx", 1) == null;
+                        boolean off = idxOk && got && a0 != null && "T0".equals(a0[0]) && "B0".equals(a0[1]) && nullArt && cacheHit && shaReject && noPack && cleared;
+                        sb.append("offline=").append(off).append(" (idx=").append(idxOk).append(" fetch=").append(got).append(" null=orig:").append(nullArt)
+                          .append(" cache=").append(cacheHit).append(" shaReject=").append(shaReject).append(" noPack=").append(noPack).append(" clear=").append(cleared).append(')');
+                        ok &= off;
+                        // (2) mạng thật
+                        long t0 = System.currentTimeMillis();
+                        boolean ri = a.libtr.refreshIndex(true); int en7 = a.libtr.available("en", 7);
+                        boolean fe = en7 > 0 && a.libtr.fetch("en", 7) != null; long ms = System.currentTimeMillis() - t0;
+                        for (Library.Chapter c : a.lib.chapters) if (c.n == 7) id7 = c.id;
+                        String[] art = fe ? a.libtr.article("en", 7, 0) : null; String tt = art == null ? null : art[0];
+                        boolean net = ri && fe && art != null && art[1].length() > 200 && id7 != null && !tt.equals(a.lib.title(id7, 0));
+                        sb.append(" | net=").append(net).append(" index=").append(ri).append(" en/07=").append(en7).append(" fetch=").append(fe).append(' ').append(ms).append("ms")
+                          .append(" title=\"").append(tt == null ? "" : tt.length() > 40 ? tt.substring(0, 40) : tt).append('"').append(net ? "" : " err=" + a.libtr.lastError);
+                        ok &= net;
+                    } catch (Throwable e) { ok = false; sb.append(" EXC ").append(e); }
+                    final boolean fok = ok; final String msg = sb.toString(); final String ch = id7;
+                    a.h.post(new Runnable() { public void run() {
+                        lang57 = a.i18n.current(); sc().setLang("en"); a.lib.setTranslation(a.libtr, "en");
+                        boolean ui = false;
+                        if (ch != null) {
+                            sc().trShowOrig = false; sc().openArticle(ch, 0);
+                            Library.Article tr = a.lib.trGet(ch, 0);
+                            ui = find(a.root, "rTrToggle") != null && tr != null && !tr.title.equals(a.lib.title(ch, 0));
+                        }
+                        int keys = 0; String[] K = {"lib_tr_setting", "lib_tr_setting_d", "lib_tr_note", "lib_tr_show_orig", "lib_tr_show_tr", "lib_tr_loading", "lib_tr_none", "lib_tr_clear"};
+                        for (I18n.Lang g : a.i18n.langs) { boolean all = true; for (String k : K) { String v = a.i18n.tIn(g.code, k); if (v == null || v.length() == 0) all = false; } if (all) keys++; }
+                        rec("57_lib_translation", fok && ui && keys == a.i18n.langs.size(), msg + " | reader toggle=" + ui + " | lib_tr strings=" + keys + "/" + a.i18n.langs.size());
+                        d.done();
+                    } });
+                } }, "st-libtr");
+                t.setDaemon(true); t.start();
+            }
+        });
     }
 
     void later(final Done d, final boolean closeModal) {
@@ -996,7 +1057,10 @@ public final class SelfTest {
         }
     }
 
+    String lang57;   // v0.0.8: ngôn ngữ trước bước 57 – trả lại khi kết thúc (không để máy kiểm thử kẹt ở tiếng Anh)
+
     void finish() {
+        if (lang57 != null) sc().setLang(lang57);
         int pass = 0;
         for (Map<String, Object> r : results)
             if (Json.bool(r.get("ok"), false))

@@ -16,7 +16,7 @@ namespace AppliedAstrology
 {
     partial class MainForm : Form
     {
-        internal Library Lib; internal I18n I18n; internal Assistant Asst; internal Dictionary<string, object> St; internal readonly GlassCtx G = new GlassCtx();
+        internal Library Lib; internal LibTr LibTr; internal I18n I18n; internal Assistant Asst; internal Dictionary<string, object> St; internal readonly GlassCtx G = new GlassCtx();
         internal float Dpi = 1; internal string Current = "chart"; internal Box Header, Root; internal NavBar Nav; internal Panel Scroll; internal Overlay Ov; internal SelfTestWin Test;
         internal Chart Chart; internal int SelChi = -1; internal ChartInput Form0; internal bool Wide = true;
         static readonly string[] VIEWS = { "chart", "calendar", "library", "assistant", "saved", "settings" };
@@ -24,7 +24,7 @@ namespace AppliedAstrology
 
         internal static Dictionary<string, object> Defaults()
         {
-            return Json.Map("lang", "vi", "theme", "celestial-dark", "font", "normal", "layout", "auto", "desktop", null, "ts", true, "bs", false, "tt", true, "luu", true, "leap", "same", "paper", "none", "autoUpdate", true, "autoInstall", true, "logs", true,
+            return Json.Map("lang", "vi", "theme", "celestial-dark", "font", "normal", "layout", "auto", "desktop", null, "ts", true, "bs", false, "tt", true, "luu", true, "leap", "same", "paper", "none", "autoUpdate", true, "autoInstall", true, "logs", true, "libTr", true,
                 "lgOn", true, "lgMode", "liquid", "lgBg", "nebula", "lgBlur", 18L, "lgRefr", 60L, "lgBezel", 18L, "lgTint", 35L, "lgSpec", 55L, "lgSat", 135L, "lgCards", true, "lgChart", false);
         }
         internal string S(string k) { object v; return St.TryGetValue(k, out v) && v != null ? System.Convert.ToString(v) : null; }
@@ -46,6 +46,7 @@ namespace AppliedAstrology
             if (saved != null && saved.ContainsKey("lgMode") && System.Convert.ToString(saved["lgMode"]) == "off") { St["lgOn"] = false; St["lgMode"] = "liquid"; }
             Host.LogEnabled = B("logs");
             var src = new Host.Src(); Lib = new Library(src); I18n = new I18n(src); I18n.SetLang(S("lang")); Asst = new Assistant(Lib, I18n);
+            LibTr = new LibTr(System.IO.Path.Combine(Program.DataDir, "libtr"), Host.HttpBytes);   // v0.0.8
             Form0 = new ChartInput { Name = "Nguyễn Văn An", Gender = "Nam", Day = 15, Month = 8, Year = 1995, HourChi = 6 };
             var last = Json.Obj(Host.Get("aa.last")); if (last != null) Form0 = InputFrom(last);
             Form0.ViewYear = DateTime.Now.Year;
@@ -79,16 +80,24 @@ namespace AppliedAstrology
             BeginInvoke((Action)(() => { scrollPaintQueued = false; ScrollStep(); }));
         }
         System.Windows.Forms.Timer settleTimer;
-        /// <summary>v0.0.6: 1 bước cuộn – giữ nền kính cũ trong lúc cuộn, hẹn vẽ lại chính xác khi cuộn dừng 220 ms</summary>
+        /// <summary>v0.0.6: 1 bước cuộn – giữ nền kính cũ trong lúc cuộn, hẹn vẽ lại chính xác khi cuộn dừng 220 ms.
+        /// v0.0.8: từ bước thứ 2 của một lượt cuộn KHÔNG vẽ lại mọi điều khiển đang hiện nữa: WinForms đã chép khối phần nội dung cũ bằng
+        /// ScrollWindowEx (SW_SCROLLCHILDREN) và chỉ đánh dấu dải mới lộ ra → chỉ cần Update() để vẽ dải đó. 0.0.6–0.0.7 vẽ lại toàn bộ
+        /// khung nhìn mỗi bước (≈40–70 ms khi máy bận → FAIL 46_perf_scroll). Nền tinh vân phía sau trôi theo nội dung trong lúc cuộn và được
+        /// vẽ lại đúng vị trí khi cuộn dừng (ScrollSettle) – cùng nguyên tắc "giữ nền kính khi cuộn" của 0.0.6.</summary>
         internal void ScrollStep()
         {
+            bool inGesture = Box.Scrolling;
             Box.ScrollHoldUntil = unchecked(Environment.TickCount + 200);
-            ScrollPaintNow();
+            if (inGesture) ScrollFast(); else ScrollPaintNow();
             if (settleTimer == null) { settleTimer = new System.Windows.Forms.Timer { Interval = 220 }; settleTimer.Tick += (s, e) => { settleTimer.Stop(); ScrollSettle(); }; }
             settleTimer.Stop(); settleTimer.Start();
         }
         /// <summary>cuộn đã dừng: vẽ lại các thẻ đang hiện với vị trí chính xác</summary>
         internal void ScrollSettle() { Box.ScrollHoldUntil = unchecked(Environment.TickCount - 1); ScrollPaintNow(); }
+        internal static long FastScrolls;
+        /// <summary>v0.0.8: chỉ vẽ phần cửa sổ đã bị đánh dấu (dải mới lộ ra sau khi chép khối)</summary>
+        internal void ScrollFast() { ScrollPaints++; FastScrolls++; Scroll.Update(); }
         /// <summary>v0.0.6: chỉ vẽ lại các điều khiển ĐANG NẰM TRONG khung nhìn (0.0.5 gọi Invalidate(true) cho cả cây – hàng trăm điều khiển ngoài màn hình)</summary>
         internal void ScrollPaintNow()
         {
@@ -118,7 +127,13 @@ namespace AppliedAstrology
         {
             ApplyGlass(); BackColor = Gfx.C(G.Th.Bg);
             RightToLeft = I18n.Rtl ? RightToLeft.Yes : RightToLeft.No;
-            BuildHeader(); Nav.Invalidate(); DoLayout(); Show(Current);
+            ApplyLibTr(); BuildHeader(); Nav.Invalidate(); DoLayout(); Show(Current);
+        }
+        /// <summary>v0.0.8: bật/tắt lớp bản dịch thư viện theo ngôn ngữ đang chọn; làm mới index ở luồng nền (tối đa 1 lần/24 giờ)</summary>
+        internal void ApplyLibTr()
+        {
+            bool on = B("libTr") && I18n.Current != "vi"; Lib.SetTranslation(on ? LibTr : null, I18n.Current);
+            if (on && !LibTr.IndexFresh) { string lang = I18n.Current; var t = new System.Threading.Thread(() => { bool ok = LibTr.RefreshIndex(false); Host.Log("libtr index ok=" + ok + " lang=" + lang + " chapters=" + LibTr.AvailableChapters(lang) + (ok ? "" : " err=" + LibTr.LastError)); }) { IsBackground = true, Name = "aa-libtr" }; t.Start(); }
         }
         /// <summary>v0.0.6: kích thước nền dùng chung cho form và bố cục (0.0.5 dùng 2 kích thước khác nhau → có thể co giãn lại ảnh nền liên tục)</summary>
         internal Size GlassSize { get { return new Size(Math.Max(D(720), ClientSize.Width), Math.Max(D(520), ClientSize.Height)); } }

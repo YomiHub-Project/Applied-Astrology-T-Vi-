@@ -45,8 +45,8 @@ import java.util.Map;
  */
 public final class Host implements Library.Source {
     public static final String TAG = "AppliedAstrology";
-    public static final String VERSION = "0.0.7";
-    public static final String BUILD_DATE = "2026-11-26";
+    public static final String VERSION = "0.0.8";
+    public static final String BUILD_DATE = "2026-12-07";
     final Activity act; final SharedPreferences prefs;
     public Host(Activity a) { act = a; prefs = a.getSharedPreferences("aa_store", Context.MODE_PRIVATE); }
 
@@ -148,6 +148,24 @@ public final class Host implements Library.Source {
         finally { if (c != null) c.disconnect(); r.ms = System.currentTimeMillis() - t0; }
         return r;
     }
+
+    /** v0.0.8: tải nhị phân (gói bản dịch thư viện) – null nếu lỗi hoặc mã HTTP khác 200; tối đa 8 MB */
+    public byte[] httpBytes(String url, int timeout) {
+        HttpURLConnection c = null; long t0 = System.currentTimeMillis();
+        try {
+            c = (HttpURLConnection) new URL(url).openConnection();
+            TlsCompat.apply(act, c);
+            c.setConnectTimeout(timeout); c.setReadTimeout(timeout);
+            c.setRequestProperty("User-Agent", "AppliedAstrology/" + VERSION + " (Android; native)");
+            int code = c.getResponseCode();
+            if (code != 200) { log("http " + code + " " + url); return null; }
+            InputStream in = c.getInputStream(); ByteArrayOutputStream bo = new ByteArrayOutputStream(); byte[] buf = new byte[16384]; int n;
+            while ((n = in.read(buf)) > 0) { bo.write(buf, 0, n); if (bo.size() > 8388608) { in.close(); return null; } }
+            in.close(); log("http 200 " + url + " " + bo.size() + "B " + (System.currentTimeMillis() - t0) + "ms"); return bo.toByteArray();
+        } catch (Exception e) { log("http fail " + url + " " + e); return null; }
+        finally { if (c != null) c.disconnect(); }
+    }
+    public File libTrDir() { return new File(act.getFilesDir(), "libtr"); }
 
     // ---------------- tải & cài cập nhật ----------------
     public final Object dlLock = new Object();

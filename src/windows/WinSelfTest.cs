@@ -103,7 +103,7 @@ namespace AppliedAstrology
             Step("46_perf_scroll", done =>
             {
                 f.Show("library"); f.Search("Hóa Kỵ"); int items = f.ExpandResults(120); Application.DoEvents();   // v0.0.6: phân trang → mở rộng tới 120 thẻ như điều kiện đo 0.0.5
-                var times = new List<double>(); long p0 = MainForm.ScrollPaints, b0 = Box.BgBuilds, h0 = Box.HeldPaints; int max = Math.Max(0, f.Scroll.DisplayRectangle.Height - f.Scroll.ClientSize.Height);
+                var times = new List<double>(); long p0 = MainForm.ScrollPaints, b0 = Box.BgBuilds, h0 = Box.HeldPaints, fs0 = MainForm.FastScrolls; int max = Math.Max(0, f.Scroll.DisplayRectangle.Height - f.Scroll.ClientSize.Height);
                 for (int i = 0; i < 60; i++)
                 {
                     var sw = Stopwatch.StartNew(); int y = (i < 30 ? i : 60 - i) * Math.Max(1, max / 30);
@@ -111,7 +111,7 @@ namespace AppliedAstrology
                 }
                 var swS = Stopwatch.StartNew(); f.ScrollSettle(); double settle = swS.Elapsed.TotalMilliseconds;   // vẽ lại chính xác khi dừng cuộn
                 times.Sort(); double avg = times.Average(), p90 = times[(int)(times.Count * 0.9)], mx = times.Max();
-                Rec("46_perf_scroll", avg < 60 && mx < 800 && settle < 800, string.Format(System.Globalization.CultureInfo.InvariantCulture, "frames=60 avg={0:0.0}ms p90={1:0.0}ms max={2:0.0}ms settle={6:0.0}ms bgBuilds={3} held={7} range={4}px cards={5}", avg, p90, mx, Box.BgBuilds - b0, max, items, settle, Box.HeldPaints - h0));
+                Rec("46_perf_scroll", avg < 60 && mx < 800 && settle < 800, string.Format(System.Globalization.CultureInfo.InvariantCulture, "frames=60 avg={0:0.0}ms p90={1:0.0}ms max={2:0.0}ms settle={6:0.0}ms bgBuilds={3} held={7} range={4}px cards={5} fast={8}", avg, p90, mx, Box.BgBuilds - b0, max, items, settle, Box.HeldPaints - h0, MainForm.FastScrolls - fs0));
                 f.Scroll.AutoScrollPosition = new Point(0, 0); done();
             });
             Step("47_perf_modal", done =>
@@ -193,6 +193,46 @@ namespace AppliedAstrology
                 bool repo = Updater.API_LATEST.Contains("/repos/YomiHub-Project/Applied-Astrology-T-Vi-/") && Updater.REPO_URL.EndsWith("/YomiHub-Project/Applied-Astrology-T-Vi-");
                 Rec("56_branding", ok == f.I18n.Langs.Count && repo && f.Text.StartsWith("Yomi-"), "app_name Yomi-=" + ok + "/" + f.I18n.Langs.Count + " repo=" + repo + " title=" + f.Text); done();
             });
+            // v0.0.8: bản dịch thư viện tải khi cần – (1) logic gói với máy chủ giả (không mạng): tải + SHA-256 + cache, bài null → bản gốc, sai SHA bị từ chối;
+            // (2) mạng thật: index + chương 07 tiếng Anh từ raw.githubusercontent.com; (3) màn đọc tiếng Anh có bài dịch + nút chuyển; (4) 8 chuỗi lib_tr_* đủ 68 ngôn ngữ
+            Step("57_lib_translation", done =>
+            {
+                var sb = new StringBuilder(); bool ok = true; string id7 = null;
+                try
+                {
+                    byte[] pb = Encoding.UTF8.GetBytes("[[\"T0\",\"B0\"],null]"), bad2 = Encoding.UTF8.GetBytes("[[\"x\",\"y\"]]");
+                    byte[] idx = Encoding.UTF8.GetBytes("{\"v\":1,\"langs\":{\"xx\":{\"01\":{\"n\":1,\"c\":2,\"sha\":\"" + LibTr.Sha256(pb) + "\",\"size\":" + pb.Length + "},\"02\":{\"n\":1,\"c\":1,\"sha\":\"00\",\"size\":9}}}}");
+                    int hits = 0;
+                    var t = new LibTr(Path.Combine(Path.GetTempPath(), "aa_st_libtr"), (url, ms) => { hits++; return url.EndsWith("/index.json") ? idx : url.EndsWith("/xx/01.json") ? pb : url.EndsWith("/xx/02.json") ? bad2 : null; });
+                    t.SetBase("https://example.invalid/packs/"); t.Clear();
+                    bool idxOk = t.RefreshIndex(true) && t.Available("xx", 1) == 1 && t.AvailableChapters("xx") == 2;
+                    bool got = t.Fetch("xx", 1) != null; var a0 = t.Article("xx", 1, 0); bool nullArt = t.Article("xx", 1, 1) == null;
+                    int h = hits; bool cacheHit = t.Fetch("xx", 1) != null && hits == h;
+                    bool shaReject = t.Fetch("xx", 2) == null && t.LastError.Contains("sha256");
+                    bool noPack = t.Fetch("xx", 3) == null;
+                    t.Clear(); bool cleared = t.Cached("xx", 1) == null;
+                    bool off = idxOk && got && a0 != null && a0[0] == "T0" && a0[1] == "B0" && nullArt && cacheHit && shaReject && noPack && cleared;
+                    sb.Append("offline=" + off + " (idx=" + idxOk + " fetch=" + got + " null=orig:" + nullArt + " cache=" + cacheHit + " shaReject=" + shaReject + " noPack=" + noPack + " clear=" + cleared + ")");
+                    ok &= off;
+                    // (2) mạng thật – luồng nền, giao diện vẫn chạy
+                    bool ri = false, fe = false; int en7 = 0; var sw = Stopwatch.StartNew();
+                    var th = new System.Threading.Thread(() => { ri = f.LibTr.RefreshIndex(true); en7 = f.LibTr.Available("en", 7); fe = en7 > 0 && f.LibTr.Fetch("en", 7) != null; }) { IsBackground = true };
+                    th.Start(); while (th.IsAlive && sw.ElapsedMilliseconds < 60000) { Application.DoEvents(); System.Threading.Thread.Sleep(20); }
+                    long ms7 = sw.ElapsedMilliseconds;
+                    var c7 = f.Lib.Chapters.FirstOrDefault(c => c.N == 7); id7 = c7 == null ? null : c7.Id;
+                    var art = fe ? f.LibTr.Article("en", 7, 0) : null; string tt = art == null ? null : art[0];
+                    bool net = ri && fe && art != null && art[1].Length > 200 && id7 != null && tt != f.Lib.Title(id7, 0);
+                    sb.Append(" | net=" + net + " index=" + ri + " en/07=" + en7 + " fetch=" + fe + " " + ms7 + "ms title=\"" + (tt == null ? "" : tt.Length > 40 ? tt.Substring(0, 40) : tt) + "\"" + (net ? "" : " err=" + f.LibTr.LastError));
+                    ok &= net;
+                }
+                catch (Exception e) { ok = false; sb.Append(" EXC " + e.Message); }
+                lang57 = f.I18n.Current; f.SetLang("en"); f.Lib.SetTranslation(f.LibTr, "en");
+                bool ui = false;
+                if (id7 != null) { f.TrShowOrig = false; f.OpenArticle(id7, 0); Application.DoEvents(); var tr = f.Lib.TrArt(id7, 0); ui = Find(f, "rTrToggle") != null && tr != null && tr.Title != f.Lib.Title(id7, 0); }
+                string[] K = { "lib_tr_setting", "lib_tr_setting_d", "lib_tr_note", "lib_tr_show_orig", "lib_tr_show_tr", "lib_tr_loading", "lib_tr_none", "lib_tr_clear" };
+                int keys = f.I18n.Langs.Count(g => K.All(k => !string.IsNullOrEmpty(f.I18n.TIn(g.Code, k))));
+                Rec("57_lib_translation", ok && ui && keys == f.I18n.Langs.Count, sb + " | reader toggle=" + ui + " | lib_tr strings=" + keys + "/" + f.I18n.Langs.Count); done();
+            });
         }
         string SafeArea()
         {
@@ -231,8 +271,10 @@ namespace AppliedAstrology
             }
             catch (Exception e) { Host.Log("capture " + e.Message); }
         }
+        string lang57;   // v0.0.8: ngôn ngữ trước bước 57 – trả lại khi kết thúc
         void Finish()
         {
+            if (lang57 != null) f.SetLang(lang57);
             int pass = results.Count(r => Json.Bool(r["ok"], false));
             var sum = Json.Map("app", "Applied Astrology", "version", Program.Version, "platform", Json.Map("kind", "windows", "os", Host.OsName(), "arch", Host.ProcArch(), "install", Host.InstallKind(), "engine", Host.Engine(), "device", Environment.MachineName), "pass", (long)pass, "total", (long)results.Count, "results", results);
             File.WriteAllText(Path.Combine(Program.TestOut, "results.json"), Json.Stringify(sum), new UTF8Encoding(false));

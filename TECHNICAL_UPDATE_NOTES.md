@@ -1081,3 +1081,95 @@ c98ded5d21b9065d2c9dd152ab631c522cf9845c7aedb4a35883a89e50f74acb *Yomi-AppliedAs
 - Repo app: `ca66777..76f91d7` (17 tệp). PowerShell 5.1 coi cảnh báo LF→CRLF của `git add` là lỗi khi `$ErrorActionPreference = "Stop"` → chạy git ở chế độ `Continue`, chỉ dựa vào mã thoát.
 - About: lần đầu 422 (mô tả 406 ký tự > 350); rút gọn còn 242 ký tự → homepage = `https://yomihub-project.github.io/Yomi-Website/applied-astrology/` (kiểm qua API). Bước 32 của script sửa theo.
 - Link cũ: `yomihub-project.github.io/Applied-Astrology-T-Vi-/#download` → `applied-astrology/download.html`; `…/privacy.html` → `applied-astrology/privacy.html` (thử trên trình duyệt tích hợp).
+
+---
+
+# CẬP NHẬT v0.0.8 – Yomi-Applied Astrology (Yomi-Tử Vi Ứng Dụng) – BẢN DỊCH THƯ VIỆN TẢI KHI CẦN, CUỘN WINDOWS MƯỢT HƠN
+
+- **Ngày thực hiện:** 07/12/2026 (GMT+7), 09:46 → phát hành.
+- **Tác nhân:** Claude (mã nguồn Java/C#, công cụ đóng gói, chuỗi 68 ngôn ngữ, script, build, kiểm thử, tài liệu, phát hành) + Google Antigravity qua `/swarm` (dịch thư viện sang tiếng Anh; hết hạn mức lúc 10:21, Claude nhận lại phần dở dang).
+- **Mặc định đã chốt với Kiệt:** VPN tiếp tục bị gỡ (không kiểm thử VPN); bản dịch thư viện đóng gói thành gói tải khi cần, bài chưa dịch hiện tiếng Việt; dịch thêm tiếng Anh trong bản này; phát hành trước rồi đẩy dần bản dịch (Kiệt: "Đẩy dần lên thôi", 10:59).
+- **Nhật ký phiên (5 phút/lần):** `reports/work_progress/WORK_PROGRESS_v0.0.8.md` (cả Claude và Antigravity); báo cáo Antigravity: `AG_REPORT_v0.0.8.md`.
+
+## 1. Phạm vi (Project – Applied Astrology.xlsx) → kết quả
+
+### Sheet "Feature Check"
+| # | Yêu cầu | Kết quả v0.0.8 |
+|---|---|---|
+| 1 | Thực hiện sheet *Creat & Update* | 8/8 mục đã xong ở 0.0.7 (đọc lại 07/12); mục "app lag, giật" được cải thiện thêm (cuộn Windows, §3). |
+| 2 | Rà sheet Project GitHub, tối ưu code | Không thêm thư viện ngoài. Tối ưu: cuộn Windows chỉ vẽ dải mới lộ ra; bản dịch thư viện không đóng vào app (APK chỉ tăng 2,89 MB ↔ 2,71 MB của 0.0.7, chủ yếu do chuỗi 68 ngôn ngữ và "Có gì mới" 68 ngôn ngữ) – nếu nhúng 4 MB gói dịch thì mỗi tệp cài tăng thêm ≈ 1,5 MB nén. |
+| 3 | Kiểm tra "App Feature Set" | Sheet không có trong tệp → dùng selftest 57 bước như các bản trước. |
+| 4 | Quét Flash/Runtime/Trình duyệt/Aniyomi…/SWF | Không đổi: app native hoàn toàn từ 0.0.4, nội dung SWF đã đủ (611 bài/13 chương). |
+| 5 | Đa ngôn ngữ, dịch toàn bộ văn bản/tệp | **Trọng tâm 0.0.8:** thư viện đọc được bằng ngôn ngữ đang chọn (gói tải khi cần); tiếng Anh 109 → 396/611 bài; "Có gì mới" 68 ngôn ngữ; 8 khóa mới × 68 ngôn ngữ (`0 filled from en/vi`). |
+| 6 | Đủ mục/tệp từ SWF | Không đổi (selftest 07 `chapters=13`). |
+| 7 | Âm lịch ổn định | Unit test + selftest 24–28, 52 (73.018 ngày, 0 lỗi); JS↔Java 4000/4000 ngày, 1608/1608 Âm→Dương; C#↔Java trùng byte. |
+| 8 | Kiểm tra cập nhật | Selftest 29–31, 56 đạt trên mọi máy; Setup.exe/APK nâng cấp tại chỗ từ 0.0.7 (versionCode 7001–7003 → 8001–8003). |
+| 9 | Liquid Glass ổn định | Selftest 32–42, 45, 50 đạt; kính Java↔C# trùng byte (8.828.016 byte). |
+
+## 2. Hạng mục đã làm (tệp, công cụ)
+| Hạng mục | Tệp | Ghi chú |
+|---|---|---|
+| Công cụ đóng gói bản dịch | `tools/build_lib_packs.js` (mới) | `translations/lib/<mã>/*.json` → `translations/packs/index.json` + `<mã>/NN.json`; kiểm từng bài `[chuỗi, chuỗi]`, vị trí theo quy ước tên tệp (thêm `NN_rS` cho chương dịch dở). Lần 1: 67 ngôn ngữ, 78 gói, 853 bài; cuối: 87 gói, 1140 bài, 0 cảnh báo. |
+| Tải/kiểm/cache bản dịch – Android | `core/LibTr.java` (mới), `core/Library.java`, `Host.java` (`httpBytes`, giới hạn 8 MB, TlsCompat), `MainActivity.java` (`applyLibTr`, luồng nền `aa-libtr`), `Screens.java` | Index làm mới tối đa 1 lần/24 giờ; SHA-256 sai → làm mới index 1 lần rồi kiểm lại; ghi `.tmp` rồi đổi tên. |
+| Tải/kiểm/cache bản dịch – Windows | `Core2.cs` (`LibTr`, lớp phủ `Library`), `WinHost.cs` (`HttpBytes`), `WinMain.cs` (`ApplyLibTr`), `WinScreens.cs` | Cùng thuật toán Java. |
+| Giao diện | Màn đọc: nút `rTrToggle`, ghi chú, trạng thái `rTrState`; danh sách chương dùng `displayTitle` + tải trước; Cài Đặt: `sLibTr`, `sLibTrClear` | "Dịch trực tuyến" (Google) dùng bản gốc. |
+| Cuộn Windows | `WinMain.cs` (`ScrollStep`, `ScrollFast`, đếm `FastScrolls`), `WinSelfTest.cs` (bước 46 ghi `fast=`) | Bước đầu của cử chỉ vẽ ngay như cũ; các bước sau chỉ `Scroll.Update()`; khi dừng vẽ lại đầy đủ. |
+| Chuỗi 68 ngôn ngữ | `tools/make_i18n_v8.js` → `tools/i18n_v8/*.json`; `tools/make_changelog_v8.js` → `tools/changelog_v8.json`; `tools/build_native_data.js` thêm v8 | Changelog app lấy theo `i18n.current()`, thiếu thì tiếng Anh. |
+| Selftest | `SelfTest.java`, `WinSelfTest.cs`: bước `57_lib_translation`; trả lại ngôn ngữ ban đầu khi kết thúc | |
+| Phiên bản | `AndroidManifest.xml`, `Host.java`, `WinHost.cs`, `Setup.cs`, `app.manifest`, `AppxManifest.template.xml` → 0.0.8 / 2026-12-07 | |
+| Script | `build_release_0.0.8.ps1` + 4 `.bat` | versionCode 8001–8003, `$PrevPre="Yomi-AppliedAstrology"`, thư mục tạm `D:\yh\aa008`, bước 01 dựng gói dịch + kiểm gói en/07 trên GitHub. |
+
+## 3. Lỗi phát hiện & cách sửa
+| # | Lỗi | Nguyên nhân | Cách sửa |
+|---|---|---|---|
+| 1 | Thư viện chỉ có tiếng Việt dù chọn ngôn ngữ khác (bản dịch nằm trong `translations/`, không vào app) | Tồn đọng từ 0.0.7 | Gói tải khi cần (§2). |
+| 2 | "Có gì mới" chỉ tiếng Việt/Anh | Tồn đọng từ 0.0.7 | `changelog_v8` 68 ngôn ngữ, app chọn theo ngôn ngữ đang dùng. |
+| 3 | Windows: mỗi bước cuộn vẽ lại toàn khung (0.0.6–0.0.7) | `ScrollPaintNow()` gọi `Refresh()` cả vùng | `ScrollFast()` chỉ vẽ dải mới lộ (§2). |
+| 4 | Selftest để máy kiểm thử ở tiếng Anh sau khi chạy (phát hiện ở vòng 2) | Bước 57 chuyển `en` không trả lại | Lưu ngôn ngữ trước bước 57, trả lại trong `finish()/Finish()`; chạy lại vòng 3. Không ảnh hưởng hiệu năng. (Số đo gfx 7,5% trên emulator Android 6 ban đầu bị nghi do lỗi này, nhưng log cũ cho thấy emulator này dao động hai mức ~0%/~7,7% ở mọi phiên bản – xem §5.) |
+| 5 | CS0111 `FindTag` trùng (khi viết `WinScreens.cs`) | Đã có sẵn hàm cùng tên | Bỏ hàm mới, dùng hàm có sẵn. |
+| 6 | Thiếu reference assemblies .NET 4.8 khi biên dịch thử | Máy chỉ có Framework64\v4.0.30319 | Dùng v4.0.30319 (script đã tự chọn từ 0.0.4). |
+| 7 | Bộ ghi nhật ký in giờ UTC | Git Bash bỏ qua `TZ=Asia/Ho_Chi_Minh` | Viết lại bằng Node (+7 giờ): `D:\yh\aa008_progress.js`. |
+| 8 | Antigravity hết hạn mức giữa chừng (3 chương dở) | Hạn mức tác nhân | Ghép các lô dở (`batch_*.json`) thành `NN_r0.json`, thêm quy ước `rS` vào `build_lib_packs.js`. |
+| 9 | appxbundle đã ký: `0x80073CF0` (thực chất `0x800B0109`) | Đã biết từ 0.0.3 (chứng chỉ tự ký) | Không đổi: kiểm thử cài layout developer; người dùng chạy `appx-install.bat`. |
+
+## 4. Dòng lệnh chính
+```
+node tools/make_i18n_v8.js          # 68 ngôn ngữ × 8 khóa
+node tools/make_changelog_v8.js     # 68 ngôn ngữ × 4 mục
+node tools/build_native_data.js     # library 13/611; langs 68 (281 keys, 0 filled from en/vi); changelog 8
+node tools/build_lib_packs.js       # 67 ngôn ngữ, 87 gói, 1140 bài, 0 cảnh báo
+git commit … && git push origin main  # đẩy gói dịch trước khi BUILD_TEST (c02bdba, 00e122f)
+powershell -File build_release_0.0.8.ps1 -Phase build           # BUILD_ONLY (10:11–10:30)
+powershell -File build_release_0.0.8.ps1 -Phase all -NoPublish  # BUILD_TEST vòng 1, 2, 3
+powershell -File build_release_0.0.8.ps1 -Phase publish         # PUBLISH
+```
+Công cụ: Claude Code (Bash/PowerShell/Edit), Node 2x, JDK + Android SDK/NDK (aapt2, d8, clang, zipalign, apksigner), Roslyn csc (VS 2022 Build Tools), makeappx/signtool (Windows SDK), WiX, ffmpeg (quay màn hình), adb + emulator, scrcpy, Google Antigravity (dịch), GitHub Desktop/git.
+
+## 5. Kiểm thử
+| Máy / gói | Vòng 1 (10:31–11:05) | Vòng 2 (11:06–11:40) | Vòng 3 – phát hành |
+|---|---|---|---|
+| Galaxy Note 9 (Android 10, USB, nâng cấp 0.0.7) | 57/57 | 57/57 | 57/57 |
+| Emulator Android 17 (API 37) | 57/57 | 57/57 | 57/57 |
+| Emulator Android 6.0 (API 23) | 57/57 | 57/57 | 57/57 |
+| Windows portable / chế độ Win7 | 57/57 / 57/57 | 57/57 / 57/57 | 57/57 / 57/57 |
+| Setup.exe (nâng cấp) / MSI x64 / appxbundle | 57/57 ×3 | 57/57 ×3 | 57/57 / 55/57 → chạy lại riêng Windows: 57/57 / 57/57 |
+| 0.0.7 portable đối chứng | 56/56 | 56/56 | 56/56 |
+
+- **Bước 57 – mạng thật:** tải en/07 từ GitHub 445–816 ms trên Android (cả Android 6 qua TlsCompat).
+- **Cuộn Windows (46):** vòng 1: 0.0.8 35,3–35,6 ms ↔ 0.0.7 37,2 ms; vòng 2: 34,6–35,9 ms ↔ 36,5 ms; `fast=59/60`.
+- **Android (46):** 16,7–17,9 ms/khung, 0–1% khung giật.
+- **gfxinfo vòng 2** (0.0.7 ↔ 0.0.8, cùng máy): Note 9 0,74% ↔ 0,59%; Android 17 2,18% ↔ 2,2%; Android 6 0% ↔ 7,46% (đo lại ở vòng 3: 0% ↔ 7,74%; 0.0.7 cũng dao động 0,16%↔7,72% ở bản phát hành trước, nên là nhiễu emulator).
+
+## 6. So sánh với v0.0.7
+| Hạng mục | 0.0.7 | 0.0.8 |
+|---|---|---|
+| Tính năng mới | – | 4 (bản dịch thư viện tải khi cần; nút bản gốc/bản dịch; cài đặt bật/tắt + xóa cache; "Có gì mới" theo ngôn ngữ) |
+| Lỗi/tồn đọng đã sửa | – | 4 (thư viện chỉ tiếng Việt; changelog 2 ngôn ngữ; cuộn Windows vẽ lại toàn khung; selftest kẹt tiếng Anh) |
+| Bài thư viện tiếng Anh | 109/611 | 396/611 (+287) |
+| Ngôn ngữ có bản dịch thư viện trong app | 0 (chưa đóng gói) | 67 (tải khi cần) |
+| Selftest | 56 bước | 57 bước |
+| Mã nguồn app (src) | – | 15 tệp, +489/−28 dòng (1 tệp mới `LibTr.java`) |
+| APK | 2,71 MB | 2,89 MB |
+| Setup.exe / portable | 2,68 / 2,61 MB | 2,86 / 2,79 MB |
+| appxbundle | 9,18 MB | 9,77 MB |
+| Cuộn Windows (cùng máy, cùng lượt) | 36,5–37,2 ms | 34,6–35,9 ms |

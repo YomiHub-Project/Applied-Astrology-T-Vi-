@@ -1,0 +1,103 @@
+﻿--------- beginning of main
+12-07 11:53:26.028  4004  4004 I AppliedAstrology: start v0.0.8 native abi=x86_64 sdk=37 device=Google sdk_gphone64_x86_64 selftest=false
+12-07 11:53:26.090  4027  4027 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-07 11:53:26.097  4027  4027 I AndroidRuntime: Using default boot image
+12-07 11:53:26.098  4027  4027 I AndroidRuntime: Leaving lock profiling enabled
+12-07 11:53:26.313  4027  4027 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+12-07 11:53:26.329  4027  4027 D AndroidRuntime: Shutting down VM
+12-07 11:53:26.514  4004  4044 I AppliedAstrology: library warm 557ms
+12-07 11:53:30.281  4131  4131 I AppliedAstrology: start v0.0.8 native abi=x86_64 sdk=37 device=Google sdk_gphone64_x86_64 selftest=true
+12-07 11:53:30.407  4131  4131 I AppliedAstrology: insets l=0 t=63 r=0 b=63
+12-07 11:53:30.766  4131  4148 I AppliedAstrology: library warm 517ms
+12-07 11:53:31.879  4131  4131 I AppliedAstrology: SELFTEST start 57 steps
+12-07 11:53:31.892  4131  4131 I AppliedAstrology: build solar,15,8,1995,6
+12-07 11:53:31.899  4131  4131 I AppliedAstrology: SELFTEST PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+12-07 11:53:34.398  4131  4131 I AppliedAstrology: SELFTEST PASS 02_palace_detail related=4
+12-07 11:53:36.789  4131  4131 I AppliedAstrology: build lunar,1,2,2023,3
+12-07 11:53:36.794  4131  4131 I AppliedAstrology: SELFTEST PASS 03_lunar_input solar=22/3/2023
+12-07 11:53:39.201  4131  4131 I AppliedAstrology: SELFTEST PASS 04_qr size=29
+12-07 11:53:43.743  4131  4131 I AppliedAstrology: saved Download/AppliedAstrology/LaSo-Nguyễn_Văn_An-2023.png
+12-07 11:53:43.767  4131  4131 I AppliedAstrology: SELFTEST PASS 05_png bytes=401212
+12-07 11:53:48.186  4131  4131 I AppliedAstrology: toast Đã lưu lá số.
+12-07 11:53:48.187  4131  4131 I AppliedAstrology: SELFTEST PASS 06_save_profile saved=1
+12-07 11:53:50.616  4131  4131 I AppliedAstrology: SELFTEST PASS 07_library_home chapters=13 articles=611
+12-07 11:53:53.066  4131  4131 I AppliedAstrology: SELFTEST PASS 08_library_chapter items=10
+12-07 11:53:55.479  4131  4131 I AppliedAstrology: SELFTEST PASS 09_reader chars=21432
+12-07 11:53:57.931  4131  4131 I AppliedAstrology: search Hóa Kỵ
+12-07 11:53:58.061  4131  4131 I AppliedAstrology: SELFTEST PASS 10_search results=300 native=true 133ms
+12-07 11:54:00.527  4131  4131 I AppliedAstrology: search thien phu
+12-07 11:54:00.561  4131  4131 I AppliedAstrology: SELFTEST PASS 11_search_noaccent results=300
+12-07 11:54:03.024  4131  4131 I AppliedAstrology: SELFTEST PASS 12_assistant_overview chars=1379
+12-07 11:54:05.470  4131  4131 I AppliedAstrology: SELFTEST PASS 13_assistant_question chars=1322
+12-07 11:54:07.920  4131  4131 I AppliedAstrology: SELFTEST PASS 14_assistant_year chars=2330
+12-07 11:54:10.406  4131  4131 I AppliedAstrology: SELFTEST PASS 15_settings_theme ivory-light
+12-07 11:54:12.855  4131  4131 I AppliedAstrology: setting lang=en
+12-07 11:54:12.875  4131  4131 I AppliedAstrology: SELFTEST PASS 16_settings_language_en Settings
+12-07 11:54:13.423  4131  4277 I AppliedAstrology: http 200 https://raw.githubusercontent.com/YomiHub-Project/Applied-Astrology-T-Vi-/main/translations/packs/index.json 9826B 567ms
+12-07 11:54:13.424  4131  4277 I AppliedAstrology: libtr index ok=true lang=en chapters=12
+12-07 11:54:15.250  4131  4131 I AppliedAstrology: setting lang=ja
+12-07 11:54:15.340  4131  4131 I AppliedAstrology: SELFTEST PASS 17_settings_language_ja ライブラリ
+12-07 11:54:17.722  4131  4131 I AppliedAstrology: SELFTEST PASS 18_settings_font_layout 
+12-07 11:54:20.174  4131  4131 I AppliedAstrology: SELFTEST PASS 19_chart_list_layout 
+12-07 11:54:22.560  4131  4131 I AppliedAstrology: SELFTEST PASS 20_desktop_dex wide=true dex=false
+12-07 11:54:24.965  4131  4131 I AppliedAstrology: saved Download/AppliedAstrology/AppliedAstrology-backup-2026-12-07.json
+12-07 11:54:24.966  4131  4131 I AppliedAstrology: toast バックアップを書き出し: Download/AppliedAstrology/AppliedAstrology-backup-2026-12-07.json
+12-07 11:54:24.966  4131  4131 I AppliedAstrology: SELFTEST PASS 21_backup_export 
+12-07 11:54:27.365  4131  4131 I AppliedAstrology: toast データを復元しました
+12-07 11:54:27.365  4131  4131 I AppliedAstrology: SELFTEST PASS 22_backup_import royal-gold
+12-07 11:54:29.863  4131  4131 I AppliedAstrology: SELFTEST PASS 23_no_network_tools networkCard=removed
+12-07 11:54:32.599  4131  4131 I AppliedAstrology: SELFTEST PASS 24_calendar_view days=31 today=7/12 detail=333 0-308@0/244 0-333@198/205 2col
+12-07 11:54:35.036  4131  4131 I AppliedAstrology: SELFTEST PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+12-07 11:54:37.461  4131  4131 I AppliedAstrology: SELFTEST PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+12-07 11:54:39.913  4131  4131 I AppliedAstrology: SELFTEST PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+12-07 11:54:42.381  4131  4131 I AppliedAstrology: SELFTEST PASS 28_paper_background paper=vangchanh
+12-07 11:54:44.829  4131  4131 I AppliedAstrology: SELFTEST PASS 29_about_view current=about
+12-07 11:54:47.275  4131  4131 I AppliedAstrology: update check https://api.github.com/repos/YomiHub-Project/Applied-Astrology-T-Vi-/releases/latest
+12-07 11:54:47.841  4131  4131 I AppliedAstrology: update latest=0.0.7 current=0.0.8 newer=false asset=Yomi-AppliedAstrology-0.0.7-x86_64.apk
+12-07 11:54:47.841  4131  4131 I AppliedAstrology: SELFTEST PASS 30_update_check latest=0.0.7 current=0.0.8 newer=false assets=17 asset=Yomi-AppliedAstrology-0.0.7-x86_64.apk
+12-07 11:54:53.270  4131  4399 I AppliedAstrology: update downloaded /storage/emulated/0/Android/data/com.appliedastrology.tuvi/cache/updates/Yomi-AppliedAstrology-0.0.7-x86_64.apk 2846430
+12-07 11:54:53.821  4131  4131 I AppliedAstrology: SELFTEST PASS 31_update_download Yomi-AppliedAstrology-0.0.7-x86_64.apk done 2846430/2846430 3510ms 
+12-07 11:54:56.361  4131  4131 I AppliedAstrology: SELFTEST-LOG-1796619296361
+12-07 11:54:56.362  4131  4131 I AppliedAstrology: SELFTEST PASS 32_app_logs native=4287 chars
+12-07 11:54:58.827  4131  4131 I AppliedAstrology: SELFTEST PASS 33_error_report crash files=1 url=1903 chars
+12-07 11:55:02.198  4131  4131 I AppliedAstrology: SELFTEST PASS 34_safe_area nav 2162-2316 / root 2400 insets t=63 b=63 header.top=79 sdk=37
+12-07 11:55:04.607  4131  4131 I AppliedAstrology: setting lang=fr
+12-07 11:55:04.619  4131  4131 I AppliedAstrology: SELFTEST PASS 35_language_fr_new Calendrier
+12-07 11:55:07.038  4131  4131 I AppliedAstrology: build solar,15,8,1995,6
+12-07 11:55:07.045  4131  4131 I AppliedAstrology: SELFTEST PASS 36_restore_defaults 
+12-07 11:55:09.582  4131  4131 I AppliedAstrology: SELFTEST PASS 37_glass_liquid blur=270x600 band=1038x148 a=255 ready=132ms render=4ms
+12-07 11:55:12.008  4131  4131 I AppliedAstrology: SELFTEST PASS 38_glass_frost frost
+12-07 11:55:14.441  4131  4131 I AppliedAstrology: SELFTEST PASS 39_glass_off off
+12-07 11:55:16.788  4131  4131 I AppliedAstrology: SELFTEST PASS 40_glass_sliders blur=30.0 refr=0.9 spec=0.8
+12-07 11:55:19.284  4131  4131 I AppliedAstrology: SELFTEST PASS 41_glass_bg_aurora aurora
+12-07 11:55:21.722  4131  4131 I AppliedAstrology: toast Khôi phục Liquid Glass mặc định
+12-07 11:55:21.723  4131  4131 I AppliedAstrology: SELFTEST PASS 42_glass_reset bg=nebula blur=18
+12-07 11:55:24.138  4131  4131 I AppliedAstrology: SELFTEST PASS 43_native_no_webview webviews=0 engine=Native Android Views (no WebView)
+12-07 11:55:26.562  4131  4131 I AppliedAstrology: SELFTEST PASS 44_lang_all_68 68/68 
+12-07 11:55:28.967  4131  4131 I AppliedAstrology: setting lgOn=false
+12-07 11:55:28.981  4131  4131 I AppliedAstrology: setting lgOn=true
+12-07 11:55:29.020  4131  4131 I AppliedAstrology: SELFTEST PASS 45_glass_toggle off=true saved=true on=true i18n68=true mode=liquid
+12-07 11:55:31.507  4131  4131 I AppliedAstrology: search Hóa Kỵ
+12-07 11:55:34.552  4131  4131 I AppliedAstrology: SELFTEST PASS 46_perf_scroll frames=179 avg=16.8ms p90=16.7ms max=33.3ms jank(>33ms)=0% cards=124 redraws=1555/ticks=175
+12-07 11:55:37.203  4131  4131 I AppliedAstrology: SELFTEST PASS 47_perf_modal open=0ms (UI) bandReady=139ms render=60ms size=1006x2005
+12-07 11:55:41.717  4131  4131 I AppliedAstrology: SELFTEST PASS 48_perf_tabs max=12ms chart=7ms calendar=12ms library=6ms assistant=1ms saved=0ms settings=12ms about=7ms 
+12-07 11:55:44.115  4131  4131 I AppliedAstrology: SELFTEST PASS 49_perf_settings applySettings=7ms / 6ms bgBuild=75ms (luồng nền)
+12-07 11:55:46.682  4131  4131 I AppliedAstrology: toast Khôi phục Liquid Glass mặc định
+12-07 11:55:46.960  4131  4131 I AppliedAstrology: SELFTEST PASS 50_glass_stability errors=0 bgReady=true band=true crashes=0 settle=264ms
+12-07 11:55:49.356  4131  4131 I AppliedAstrology: SELFTEST PASS 51_perf_memory heap=38/192 MB bands=60 frames=15
+12-07 11:55:52.011  4131  4131 I AppliedAstrology: SELFTEST PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 266ms
+12-07 11:55:54.398  4131  4131 I AppliedAstrology: search Hóa Kỵ
+12-07 11:55:54.425  4131  4131 I AppliedAstrology: SELFTEST PASS 53_results_paging results=300 firstPage=40 showMore=true afterMore=80
+12-07 11:55:56.840  4131  4131 I AppliedAstrology: SELFTEST PASS 54_library_warm chapters=13/13 lastArticleOfEach=0ms
+12-07 11:55:59.672  4131  4131 I AppliedAstrology: SELFTEST PASS 55_safe_area visible=[0,63][1080,2337] header=79..227 nav=2171..2316 insets=0,63,0,63 api=37 narrow
+12-07 11:56:02.113  4131  4131 I AppliedAstrology: SELFTEST PASS 56_branding app_name Yomi-=68/68 repo=true label=Yomi-Applied Astrology
+12-07 11:56:04.588  4131  4615 I AppliedAstrology: http 200 https://raw.githubusercontent.com/YomiHub-Project/Applied-Astrology-T-Vi-/main/translations/packs/index.json 9826B 64ms
+12-07 11:56:05.099  4131  4615 I AppliedAstrology: http 200 https://raw.githubusercontent.com/YomiHub-Project/Applied-Astrology-T-Vi-/main/translations/packs/en/07.json 24034B 510ms
+12-07 11:56:05.100  4131  4131 I AppliedAstrology: setting lang=en
+12-07 11:56:05.111  4131  4131 I AppliedAstrology: SELFTEST PASS 57_lib_translation offline=true (idx=true fetch=true null=orig:true cache=true shaReject=true noPack=true clear=true) | net=true index=true en/07=8 fetch=true 576ms title="Characteristics of the 12 Palaces (Five " | reader toggle=true | lib_tr strings=68/68
+12-07 11:56:07.522  4131  4131 I AppliedAstrology: setting lang=vi
+12-07 11:56:07.526  4131  4131 I AppliedAstrology: SELFTEST_DONE 57/57
+12-07 11:56:11.476  4131  4131 I AppliedAstrology: insets l=0 t=63 r=0 b=63
+12-07 11:56:16.011  4131  4131 I AppliedAstrology: insets l=0 t=63 r=0 b=63
+12-07 11:56:23.912  4708  4708 I AppliedAstrology: start v0.0.8 native abi=x86_64 sdk=37 device=Google sdk_gphone64_x86_64 selftest=false
+12-07 11:56:24.144  4708  4725 I AppliedAstrology: library warm 266ms

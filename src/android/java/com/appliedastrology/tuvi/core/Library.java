@@ -47,6 +47,27 @@ public final class Library {
         }
     }
     public void setNativeSearch(NativeSearch ns) { nativeSearch = ns; }
+
+    // ---------------- v0.0.8: bản dịch thư viện tải khi cần (LibTr) ----------------
+    private LibTr tr; private String trLang;
+    /** Bật lớp bản dịch cho ngôn ngữ lang (null / "vi" = tắt, hiện bản gốc) */
+    public void setTranslation(LibTr t, String lang) { tr = t; trLang = lang == null || "vi".equals(lang) ? null : lang; }
+    public LibTr translator() { return tr; }
+    public String trLang() { return trLang; }
+    /** Bài đã dịch (từ cache) hoặc null – không dùng mạng */
+    public Article trGet(String id, int i) {
+        Chapter c = byId.get(id); if (tr == null || trLang == null || c == null) return null;
+        String[] x = tr.article(trLang, c.n, i); if (x == null) return null;
+        Article r = new Article(); r.ch = id; r.i = i; r.title = x[0]; r.body = x[1]; return r;
+    }
+    /** Tiêu đề hiển thị: bản dịch nếu đã có trong cache, ngược lại bản gốc */
+    public String displayTitle(String id, int i) { Article a = trGet(id, i); return a != null ? a.title : title(id, i); }
+    /** Số bài đã dịch của chương (theo index), 0 nếu không có */
+    public int trAvailable(String id) { Chapter c = byId.get(id); return tr == null || trLang == null || c == null ? 0 : tr.available(trLang, c.n); }
+    /** Bản dịch chương đã nằm trong cache chưa */
+    public boolean trCached(String id) { Chapter c = byId.get(id); return tr != null && trLang != null && c != null && tr.cached(trLang, c.n) != null; }
+    /** Luồng nền: tải bản dịch chương (true nếu xong) */
+    public boolean trFetch(String id) { Chapter c = byId.get(id); return tr != null && trLang != null && c != null && tr.fetch(trLang, c.n) != null; }
     public Chapter chapter(String id) { return byId.get(id); }
     public Chapter chapterByNo(int n) { for (Chapter c : chapters) if (c.n == n) return c; return null; }
     public int totalArticles() { int n = 0; for (Chapter c : chapters) n += c.count; return n; }

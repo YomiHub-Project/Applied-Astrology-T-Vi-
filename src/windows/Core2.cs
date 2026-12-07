@@ -13,6 +13,83 @@ namespace AppliedAstrology.Core
     public sealed class Article { public string Ch, Title, Body; public int I; }
     public sealed class Hit { public string Ch, Title, Snippet, Why; public int I, Score; }
 
+    /// <summary>
+    /// Yomi-Applied Astrology v0.0.8 – bản dịch thư viện tải khi cần (cùng thuật toán với Java LibTr).
+    /// translations/packs trên GitHub: index.json + &lt;mã&gt;/NN.json (mảng đủ số bài, null = chưa dịch → hiện bản gốc).
+    /// Tải về được kiểm SHA-256 theo index rồi lưu cache; không gọi mạng trên luồng giao diện (Fetch/RefreshIndex chạy nền).
+    /// </summary>
+    public sealed class LibTr
+    {
+        public const string BASE = "https://raw.githubusercontent.com/YomiHub-Project/Applied-Astrology-T-Vi-/main/translations/packs/";
+        static readonly TimeSpan INDEX_TTL = TimeSpan.FromHours(24);
+        readonly string dir; readonly Func<string, int, byte[]> http; string baseUrl = BASE;
+        Dictionary<string, object> index; DateTime indexAt;
+        readonly Dictionary<string, List<object>> mem = new Dictionary<string, List<object>>();
+        readonly object sync = new object();
+        public string LastError = "";
+        public LibTr(string cacheDir, Func<string, int, byte[]> http) { dir = cacheDir; this.http = http; try { System.IO.Directory.CreateDirectory(dir); } catch { } LoadIndexFromDisk(); }
+        public void SetBase(string b) { if (b != null && b.StartsWith("https://")) baseUrl = b.EndsWith("/") ? b : b + "/"; }
+        static string NN(int n) { return n.ToString("00"); }
+        static string Safe(string lang) { return Regex.Replace(lang ?? "", "[^A-Za-z0-9\\-]", "_"); }
+        string IdxFile { get { return System.IO.Path.Combine(dir, "index.json"); } }
+        string PackFile(string lang, int n) { return System.IO.Path.Combine(System.IO.Path.Combine(dir, Safe(lang)), NN(n) + ".json"); }
+        void LoadIndexFromDisk()
+        {
+            try { if (!System.IO.File.Exists(IdxFile)) return; var m = Json.Obj(Json.Parse(System.IO.File.ReadAllText(IdxFile, Encoding.UTF8))); if (m != null && m.ContainsKey("langs")) lock (sync) { index = m; indexAt = System.IO.File.GetLastWriteTimeUtc(IdxFile); } } catch { }
+        }
+        public bool HasIndex { get { lock (sync) return index != null; } }
+        public bool IndexFresh { get { lock (sync) return index != null && DateTime.UtcNow - indexAt < INDEX_TTL; } }
+        /// <summary>Luồng nền: tải lại index nếu cũ hơn 24 giờ (hoặc force)</summary>
+        public bool RefreshIndex(bool force)
+        {
+            if (!force && IndexFresh) return true;
+            var b = http(baseUrl + "index.json", 15000); if (b == null) { LastError = "index download failed"; return HasIndex; }
+            try
+            {
+                var m = Json.Obj(Json.Parse(Encoding.UTF8.GetString(b))); if (m == null || !m.ContainsKey("langs")) { LastError = "index invalid"; return HasIndex; }
+                Write(IdxFile, b); lock (sync) { index = m; indexAt = DateTime.UtcNow; } return true;
+            }
+            catch (Exception e) { LastError = e.Message; return HasIndex; }
+        }
+        Dictionary<string, object> LangMap(string lang) { lock (sync) { if (index == null) return null; var langs = Json.Obj(index.ContainsKey("langs") ? index["langs"] : null); object l; return langs != null && langs.TryGetValue(lang ?? "", out l) ? Json.Obj(l) : null; } }
+        Dictionary<string, object> Entry(string lang, int n) { var l = LangMap(lang); object e; return l != null && l.TryGetValue(NN(n), out e) ? Json.Obj(e) : null; }
+        public int Available(string lang, int n) { var e = Entry(lang, n); return e == null || !e.ContainsKey("n") ? 0 : Json.Num(e["n"], 0); }
+        public int AvailableChapters(string lang) { var l = LangMap(lang); return l == null ? 0 : l.Count; }
+        static string Sha(Dictionary<string, object> e) { return e != null && e.ContainsKey("sha") ? Json.Str(e["sha"], "") : ""; }
+        /// <summary>Bản dịch chương n trong cache (đúng SHA của index) – không dùng mạng</summary>
+        public List<object> Cached(string lang, int n)
+        {
+            string key = lang + "/" + n; lock (mem) { List<object> a; if (mem.TryGetValue(key, out a)) return a; }
+            string f = PackFile(lang, n); if (!System.IO.File.Exists(f)) return null;
+            byte[] b; try { b = System.IO.File.ReadAllBytes(f); } catch { return null; }
+            var e = Entry(lang, n); if (e != null && !string.Equals(Sha(e), Sha256(b), StringComparison.OrdinalIgnoreCase)) return null;
+            var arr = Parse(b); if (arr == null) return null; lock (mem) mem[key] = arr; return arr;
+        }
+        /// <summary>Luồng nền: bảo đảm có bản dịch chương n (tải + kiểm SHA-256 + lưu cache)</summary>
+        public List<object> Fetch(string lang, int n)
+        {
+            var a = Cached(lang, n); if (a != null) return a;
+            if (!HasIndex) RefreshIndex(true);
+            var e = Entry(lang, n); if (e == null) { LastError = "no pack " + lang + "/" + NN(n); return null; }
+            var b = http(baseUrl + Safe(lang) + "/" + NN(n) + ".json", 20000); if (b == null) { LastError = "download failed " + lang + "/" + NN(n); return null; }
+            string h = Sha256(b);
+            if (!string.Equals(Sha(e), h, StringComparison.OrdinalIgnoreCase)) { if (RefreshIndex(true)) e = Entry(lang, n); if (e == null || !string.Equals(Sha(e), h, StringComparison.OrdinalIgnoreCase)) { LastError = "sha256 mismatch " + lang + "/" + NN(n); return null; } }
+            a = Parse(b); if (a == null) { LastError = "pack invalid " + lang + "/" + NN(n); return null; }
+            Write(PackFile(lang, n), b); lock (mem) mem[lang + "/" + n] = a; return a;
+        }
+        /// <summary>Bài i chương n: {tiêu đề, nội dung} nếu đã dịch và có trong cache, ngược lại null</summary>
+        public string[] Article(string lang, int n, int i)
+        {
+            var a = Cached(lang, n); if (a == null || i < 0 || i >= a.Count) return null;
+            var x = Json.Arr(a[i]); if (x == null || x.Count < 2) return null; return new[] { Json.Str(x[0], ""), Json.Str(x[1], "") };
+        }
+        public long CacheBytes() { try { return System.IO.Directory.Exists(dir) ? new System.IO.DirectoryInfo(dir).GetFiles("*", System.IO.SearchOption.AllDirectories).Sum(f => f.Length) : 0; } catch { return 0; } }
+        public void Clear() { lock (mem) mem.Clear(); try { foreach (var d in System.IO.Directory.GetDirectories(dir)) System.IO.Directory.Delete(d, true); } catch { } }
+        static List<object> Parse(byte[] b) { try { return Json.Arr(Json.Parse(Encoding.UTF8.GetString(b))); } catch { return null; } }
+        public static string Sha256(byte[] b) { using (var s = System.Security.Cryptography.SHA256.Create()) return string.Concat(s.ComputeHash(b).Select(x => x.ToString("x2"))); }
+        static void Write(string f, byte[] b) { try { System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(f)); string tmp = f + ".tmp"; System.IO.File.WriteAllBytes(tmp, b); if (System.IO.File.Exists(f)) System.IO.File.Delete(f); System.IO.File.Move(tmp, f); } catch { } }
+    }
+
     /// <summary>Thư viện Bửu Đình: 611 bài / 13 chương, nạp lười theo chương, tìm kiếm có/không dấu, bài liên quan theo cung.</summary>
     public sealed class Library
     {
@@ -34,6 +111,17 @@ namespace AppliedAstrology.Core
         public Chapter Get(string id) { Chapter c; return id != null && byId.TryGetValue(id, out c) ? c : null; }
         public int TotalArticles() { return Chapters.Sum(c => c.Count); }
         public string Title(string id, int i) { var c = Get(id); return c != null && i >= 0 && i < c.Titles.Count ? c.Titles[i] : ""; }
+        // ---------------- v0.0.8: lớp bản dịch (LibTr) ----------------
+        LibTr tr; string trLang;
+        /// <summary>Bật lớp bản dịch cho ngôn ngữ lang (null / "vi" = tắt)</summary>
+        public void SetTranslation(LibTr t, string lang) { tr = t; trLang = lang == null || lang == "vi" ? null : lang; }
+        public LibTr Translator { get { return tr; } }
+        public string TrLang { get { return tr == null ? null : trLang; } }
+        public Article TrArt(string id, int i) { var c = Get(id); if (tr == null || trLang == null || c == null) return null; var x = tr.Article(trLang, c.N, i); return x == null ? null : new Article { Ch = id, I = i, Title = x[0], Body = x[1] }; }
+        public string DisplayTitle(string id, int i) { var a = TrArt(id, i); return a != null ? a.Title : Title(id, i); }
+        public int TrAvailable(string id) { var c = Get(id); return tr == null || trLang == null || c == null ? 0 : tr.Available(trLang, c.N); }
+        public bool TrCached(string id) { var c = Get(id); return tr != null && trLang != null && c != null && tr.Cached(trLang, c.N) != null; }
+        public bool TrFetch(string id) { var c = Get(id); return tr != null && trLang != null && c != null && tr.Fetch(trLang, c.N) != null; }
         List<object> Load(string id)
         {
             lock (loaded)

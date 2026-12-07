@@ -1,4 +1,4 @@
-// Yomi-Applied Astrology v0.0.7 - Bộ cài đặt .exe (ứng dụng native, không WebView) (một tệp cho x86 / x64 / ARM64, Windows 7 SP1+)
+// Yomi-Applied Astrology v0.0.8 - Bộ cài đặt .exe (ứng dụng native, không WebView) (một tệp cho x86 / x64 / ARM64, Windows 7 SP1+)
 // Cài theo người dùng (không cần quyền Administrator) vào %LOCALAPPDATA%\Programs\Applied Astrology,
 // tạo lối tắt, đăng ký "Apps & features" (HKCU) và tự làm trình gỡ cài đặt (uninstall.exe /uninstall).
 // Dòng lệnh: /S (cài im lặng)  /D=<thư mục>  /uninstall  /uninstall /S
@@ -23,7 +23,7 @@ namespace AppliedAstrologySetup
     {
         internal const string AppName = "Applied Astrology";          // tên thư mục cài – giữ nguyên để nâng cấp tại chỗ
         internal const string Title = "Yomi-Applied Astrology";       // v0.0.7: tên hiển thị (lối tắt, Apps & features)
-        internal const string Version = "0.0.7";
+        internal const string Version = "0.0.8";
         internal const string RegKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\AppliedAstrology";
         internal static string DefaultDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", AppName);
 

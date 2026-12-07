@@ -25,6 +25,7 @@ import com.appliedastrology.tuvi.core.Engine;
 import com.appliedastrology.tuvi.core.I18n;
 import com.appliedastrology.tuvi.core.Json;
 import com.appliedastrology.tuvi.core.Library;
+import com.appliedastrology.tuvi.core.LibTr;
 import com.appliedastrology.tuvi.core.Theme;
 
 import java.util.Calendar;
@@ -38,7 +39,7 @@ import java.util.Map;
  * Vùng an toàn: đệm WindowInsets (thanh trạng thái, thanh điều hướng, tai thỏ, bàn phím) trên mọi phiên bản 6.0 → 17.
  */
 public class MainActivity extends Activity {
-    Host host; Library lib; I18n i18n; Assistant asst; Ui ui;
+    Host host; Library lib; LibTr libtr; I18n i18n; Assistant asst; Ui ui;
     final GlassViews.Cfg gcfg = new GlassViews.Cfg();
     GlassViews.Bg bg; FrameLayout root, content, overlay; LinearLayout shell; GlassViews.Frame header, nav, toastBox;
     Map<String, Object> S; Screens sc; SelfTest selftest;
@@ -50,6 +51,8 @@ public class MainActivity extends Activity {
     static Map<String, Object> defaults() {
         return Json.map("lang", "vi", "theme", "celestial-dark", "font", "normal", "layout", "auto", "desktop", null, "ts", true, "bs", false, "tt", true, "luu", true,
             "leap", "same", "paper", "none", "autoUpdate", true, "autoInstall", true, "logs", true,
+            // v0.0.8 – bản dịch thư viện tải khi cần
+            "libTr", true,
             // v0.0.4 – Liquid Glass
             "lgOn", true, "lgMode", "liquid", "lgBg", "nebula", "lgBlur", 18L, "lgRefr", 60L, "lgBezel", 18L, "lgTint", 35L, "lgSpec", 55L, "lgSat", 135L, "lgCards", true, "lgChart", false);
     }
@@ -78,6 +81,7 @@ public class MainActivity extends Activity {
         lib = new Library(host);
         lib.setNativeSearch(new Library.NativeSearch() { public String search(String f, int max) { return NativeCore.search(getAssets(), f, max); } });
         i18n = new I18n(host); i18n.setLang(s("lang"));
+        libtr = new LibTr(host.libTrDir(), new LibTr.Http() { public byte[] get(String url, int ms) { return host.httpBytes(url, ms); } });
         asst = new Assistant(lib, i18n);
         // v0.0.6: nạp sẵn thư viện ở luồng nền ưu tiên thấp (mở chương / bài liên quan lần đầu không phải chờ đọc JSON)
         Thread warm = new Thread(new Runnable() { public void run() { try { android.os.Process.setThreadPriority(android.os.Process.THREAD_PRIORITY_BACKGROUND); long t0 = System.currentTimeMillis(); lib.warm(); host.log("library warm " + (System.currentTimeMillis() - t0) + "ms"); } catch (Throwable e) { host.log("library warm failed " + e); } } }, "aa-warm");
@@ -176,8 +180,21 @@ public class MainActivity extends Activity {
         setBars(gcfg.th.bg2, !gcfg.th.dark);
         getWindow().getDecorView().setBackgroundColor(gcfg.th.bg);
         bg.ensure(); bg.invalidate();
+        applyLibTr();
         buildShell();
         show(current);
+    }
+
+    /** v0.0.8: bật/tắt lớp bản dịch thư viện theo ngôn ngữ đang chọn; làm mới index ở luồng nền (tối đa 1 lần/24 giờ) */
+    void applyLibTr() {
+        boolean on = b("libTr") && !"vi".equals(i18n.current());
+        lib.setTranslation(on ? libtr : null, i18n.current());
+        if (on && !libtr.indexFresh()) {
+            Thread t = new Thread(new Runnable() { public void run() {
+                boolean ok = libtr.refreshIndex(false);
+                host.log("libtr index ok=" + ok + " lang=" + i18n.current() + " chapters=" + libtr.availableChapters(i18n.current()) + (ok ? "" : " err=" + libtr.lastError));
+            } }, "aa-libtr"); t.setDaemon(true); t.start();
+        }
     }
 
     void buildShell() {

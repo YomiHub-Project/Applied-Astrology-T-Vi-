@@ -37,6 +37,7 @@ import com.appliedastrology.tuvi.core.Engine;
 import com.appliedastrology.tuvi.core.Fold;
 import com.appliedastrology.tuvi.core.Json;
 import com.appliedastrology.tuvi.core.Library;
+import com.appliedastrology.tuvi.core.LibTr;
 import com.appliedastrology.tuvi.core.Lunar;
 import com.appliedastrology.tuvi.core.Theme;
 import com.appliedastrology.tuvi.GlassViews.Frame;
@@ -483,13 +484,30 @@ public final class Screens {
         f.addView(ui.h2(c.n + ". " + a.i18n.chapterName(a.lib, id)));
         for (int i = 0; i < c.titles.size(); i++) {
             boolean bm = isBookmarked(id, i);
-            f.addView(tag(listItem((i + 1) + ". " + c.titles.get(i), String.format("%,d", c.lens.get(i)) + " " + t("chars") + (bm ? " · ★" : ""), null, open(id, i)), "art:" + i), ui.margins(Ui.fill(), 0, 4, 0, 0));
+            f.addView(tag(listItem((i + 1) + ". " + a.lib.displayTitle(id, i), String.format("%,d", c.lens.get(i)) + " " + t("chars") + (bm ? " · ★" : ""), null, open(id, i)), "art:" + i), ui.margins(Ui.fill(), 0, 4, 0, 0));
         }
+        trPrefetch(id, "chapter:" + id);
+    }
+    // ---------------- v0.0.8: bản dịch thư viện ----------------
+    boolean trShowOrig; String trBusy;
+    /** Ngôn ngữ ≠ vi, bật bản dịch, chương có bản dịch (hoặc chưa có index) nhưng chưa nằm trong cache → tải ở luồng nền rồi vẽ lại nếu người dùng vẫn ở đúng màn hình */
+    boolean trPrefetch(final String ch, final String mode) {
+        if (a.lib.trLang() == null || a.lib.trCached(ch)) return false;
+        LibTr tr = a.lib.translator(); if (tr.hasIndex() && a.lib.trAvailable(ch) == 0) return false;
+        if (ch.equals(trBusy)) return true;
+        trBusy = ch;
+        Thread th = new Thread(new Runnable() { public void run() {
+            final boolean ok = a.lib.trFetch(ch);
+            a.host.log("libtr fetch " + a.lib.trLang() + "/" + ch + " ok=" + ok + (ok ? "" : " err=" + a.lib.translator().lastError));
+            a.h.post(new Runnable() { public void run() { trBusy = null; if (ok && "library".equals(a.current) && (libMode.equals("chapter:" + ch) || libMode.startsWith("read:" + ch + ":"))) a.show("library"); else if (!ok) { View s = a.root.findViewWithTag("rTrState"); if (s instanceof TextView) ((TextView) s).setText(t("lib_tr_none")); } } });
+        } }, "aa-libtr-fetch"); th.setDaemon(true); th.start();
+        return true;
     }
     void openArticle(String ch, int i) { prevMode = libMode.startsWith("search:") ? "search" : "chapter"; libMode = "read:" + ch + ":" + i; a.show("library"); a.scrollTop(); }
     TextView readerBody;
     Library.Article reader(LinearLayout p, final String ch, final int i) {
-        final Library.Article art = a.lib.get(ch, i); Library.Chapter c = a.lib.chapter(ch);
+        final Library.Article orig = a.lib.get(ch, i), tra = a.lib.trGet(ch, i); Library.Chapter c = a.lib.chapter(ch);
+        final Library.Article art = tra != null && !trShowOrig ? tra : orig;
         Frame f = card(p); f.setTag("reader");
         if (art == null) { f.addView(ui.body(t("no_related"))); return null; }
         Ui.Flow tools = ui.flow();
@@ -502,10 +520,15 @@ public final class Screens {
         tools.addView(tag(ui.small("A−", new View.OnClickListener() { public void onClick(View v) { font(-0.08); } }), "rFontM"));
         tools.addView(tag(ui.small("A+", new View.OnClickListener() { public void onClick(View v) { font(0.08); } }), "rFontP"));
         if (!"vi".equals(a.i18n.current())) tools.addView(tag(ui.small(t("btn_translate"), new View.OnClickListener() { public void onClick(View v) {
-            try { a.host.openUrl("https://translate.google.com/?sl=vi&tl=" + java.net.URLEncoder.encode(a.i18n.current().replace("-BR", "").replace("-419", ""), "UTF-8") + "&op=translate&text=" + java.net.URLEncoder.encode(art.body.substring(0, Math.min(4500, art.body.length())), "UTF-8")); } catch (Exception ignored) { } } }), "rTr"));
+            try { a.host.openUrl("https://translate.google.com/?sl=vi&tl=" + java.net.URLEncoder.encode(a.i18n.current().replace("-BR", "").replace("-419", ""), "UTF-8") + "&op=translate&text=" + java.net.URLEncoder.encode(orig.body.substring(0, Math.min(4500, orig.body.length())), "UTF-8")); } catch (Exception ignored) { } } }), "rTr"));
+        if (tra != null) tools.addView(tag(ui.small(t(trShowOrig ? "lib_tr_show_tr" : "lib_tr_show_orig"), new View.OnClickListener() { public void onClick(View v) { trShowOrig = !trShowOrig; a.show("library"); } }), "rTrToggle"));
         f.addView(tools, Ui.fill());
         f.addView(ui.text(art.title, 19, th().gold2, true), ui.margins(Ui.fill(), 0, 8, 0, 2));
-        f.addView(ui.hint(a.i18n.chapterName(a.lib, ch) + " · " + (i + 1) + "/" + c.count + " · " + t("reader_original_note")));
+        f.addView(ui.hint(a.i18n.chapterName(a.lib, ch) + " · " + (i + 1) + "/" + c.count + " · " + t(art == tra ? "lib_tr_note" : "reader_original_note")));
+        if (a.lib.trLang() != null && tra == null) {
+            boolean busy = trPrefetch(ch, "read:" + ch + ":" + i);
+            TextView st = ui.hint(t(busy ? "lib_tr_loading" : "lib_tr_none")); st.setTag("rTrState"); f.addView(st);
+        }
         readerBody = ui.text(art.body, 15.3f, th().text, false); readerBody.setTag("rBody"); readerBody.setTextIsSelectable(true);
         double fsz = Json.dbl(a.host.get("aa.readerFont"), 1.02); readerBody.setTextSize(TypedValue.COMPLEX_UNIT_SP, (float) (15 * fsz) * ui.fs); readerBody.setLineSpacing(0, 1.42f);
         f.addView(readerBody, ui.margins(Ui.fill(), 0, 10, 0, 6));
@@ -656,6 +679,10 @@ public final class Screens {
         final List<String> names = new ArrayList<String>(); final List<String> codes = new ArrayList<String>(); int sel = 0;
         for (int i = 0; i < a.i18n.langs.size(); i++) { names.add(a.i18n.langs.get(i).name + " (" + a.i18n.langs.get(i).code + ")"); codes.add(a.i18n.langs.get(i).code); if (codes.get(i).equals(a.s("lang"))) sel = i; }
         f.addView(tag(ui.spinner(names, sel, new Ui.OnPick() { public void pick(int pos) { setLang(codes.get(pos)); } }), "sLang"), Ui.fill());
+        f.addView(tag(ui.toggle(t("lib_tr_setting"), a.b("libTr"), new Ui.OnBool() { public void set(boolean v) { setS("libTr", v); a.applyLibTr(); } }), "sLibTr"), ui.margins(Ui.fill(), 0, 8, 0, 0));
+        f.addView(ui.hint(t("lib_tr_setting_d")));
+        final long trBytes = a.libtr.cacheBytes();
+        f.addView(tag(ui.small(t("lib_tr_clear") + " (" + String.format(java.util.Locale.US, "%.1f MB", trBytes / 1048576.0) + ")", new View.OnClickListener() { public void onClick(View v) { a.libtr.clear(); a.toast(t("deleted")); a.show("settings"); } }), "sLibTrClear"), ui.margins(Ui.wrap(), 0, 4, 0, 0));
         // giao diện
         final String[] themes = {"celestial-dark", "royal-gold", "ivory-light", "imperial-red"};
         f = setting(p, t("s_theme"), null);
@@ -795,7 +822,7 @@ public final class Screens {
         // có gì mới
         Frame wn = setting(p, t("ab_whats_new"), null);
         List<Object> cl = Json.arr(Json.parse(a.host.read("data/changelog.json")));
-        String lang = "vi".equals(a.i18n.current()) ? "vi" : "en";
+        String lang = a.i18n.current();   // v0.0.8: mục mới có đủ 68 ngôn ngữ; bản cũ không có thì dùng tiếng Anh
         if (cl != null) for (int k = 0; k < cl.size(); k++) {
             Map<String, Object> e = Json.obj(cl.get(k));
             wn.addView(ui.text(Json.str(e.get("v"), "") + " · " + Json.str(e.get("d"), ""), 14, th().gold2, true), ui.margins(Ui.fill(), 0, 6, 0, 2));

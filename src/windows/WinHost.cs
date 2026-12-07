@@ -20,15 +20,15 @@ using Microsoft.Win32;
 [assembly: AssemblyDescription("Applied Astrology - Tử Vi Ứng Dụng (Bửu Đình) - native Windows app")]
 [assembly: AssemblyCompany("Applied Astrology")]
 [assembly: AssemblyCopyright("Applied Astrology contributors (GPL-3.0)")]
-[assembly: AssemblyVersion("0.0.7.0")]
-[assembly: AssemblyFileVersion("0.0.7.0")]
+[assembly: AssemblyVersion("0.0.8.0")]
+[assembly: AssemblyFileVersion("0.0.8.0")]
 [assembly: ComVisible(false)]
 
 namespace AppliedAstrology
 {
     static class Program
     {
-        internal const string Version = "0.0.7", BuildDate = "2026-11-26";
+        internal const string Version = "0.0.8", BuildDate = "2026-12-07";
         internal static string BaseDir = AppDomain.CurrentDomain.BaseDirectory, DataDir, TestOut, Compat = "";
         internal static bool SelfTest;
         [STAThread]
@@ -152,6 +152,26 @@ namespace AppliedAstrology
             catch (WebException we) { var hr = we.Response as HttpWebResponse; r.Status = hr != null ? (int)hr.StatusCode : 0; r.Body = we.Message; }
             catch (Exception e) { r.Body = e.Message; }
             r.Ms = sw.ElapsedMilliseconds; return r;
+        }
+        /// <summary>v0.0.8: tải nhị phân (gói bản dịch thư viện) – null nếu lỗi hoặc mã HTTP khác 200; tối đa 8 MB</summary>
+        public static byte[] HttpBytes(string url, int timeout)
+        {
+            var sw = Stopwatch.StartNew();
+            try
+            {
+                var req = (HttpWebRequest)WebRequest.Create(url); req.Timeout = timeout; req.ReadWriteTimeout = timeout;
+                req.UserAgent = "AppliedAstrology/" + Program.Version + " (Windows; native)";
+                using (var resp = (HttpWebResponse)req.GetResponse())
+                {
+                    if ((int)resp.StatusCode != 200) { Log("http " + (int)resp.StatusCode + " " + url); return null; }
+                    using (var s = resp.GetResponseStream()) using (var ms = new MemoryStream())
+                    {
+                        var buf = new byte[16384]; int n; while ((n = s.Read(buf, 0, buf.Length)) > 0) { ms.Write(buf, 0, n); if (ms.Length > 8388608) return null; }
+                        Log("http 200 " + url + " " + ms.Length + "B " + sw.ElapsedMilliseconds + "ms"); return ms.ToArray();
+                    }
+                }
+            }
+            catch (Exception e) { Log("http fail " + url + " " + e.Message); return null; }
         }
         public static string SaveFile(string name, byte[] data)
         {

@@ -257,21 +257,39 @@ namespace AppliedAstrology
         {
             var c = Lib.Get(id); var f = Card(p, "chapterList");
             f.Add(Flow(Btn("← " + T("btn_back"), false, () => { LibMode = "home"; Show("library"); }, null, true))); f.Add(H2(c.N + ". " + I18n.ChapterName(Lib, id)));
-            for (int i = 0; i < c.Titles.Count; i++) { int ii = i; f.Add(Item((i + 1) + ". " + c.Titles[i], c.Lens[i].ToString("N0") + " " + T("chars") + (IsBookmarked(id, i) ? " · ★" : ""), null, () => OpenArticle(id, ii), "art:" + i)); }
+            for (int i = 0; i < c.Titles.Count; i++) { int ii = i; f.Add(Item((i + 1) + ". " + Lib.DisplayTitle(id, i), c.Lens[i].ToString("N0") + " " + T("chars") + (IsBookmarked(id, i) ? " · ★" : ""), null, () => OpenArticle(id, ii), "art:" + i)); }
+            TrPrefetch(id);
+        }
+        // ---------------- v0.0.8: bản dịch thư viện ----------------
+        internal bool TrShowOrig; string trBusy;
+        /// <summary>Ngôn ngữ ≠ vi, bật bản dịch, chương có bản dịch (hoặc chưa có index) nhưng chưa có trong cache → tải nền rồi vẽ lại nếu vẫn ở chương/bài đó</summary>
+        internal bool TrPrefetch(string ch)
+        {
+            if (Lib.TrLang == null || Lib.TrCached(ch)) return false;
+            if (LibTr.HasIndex && Lib.TrAvailable(ch) == 0) return false;
+            if (ch == trBusy) return true; trBusy = ch; string lang = Lib.TrLang;
+            var th = new System.Threading.Thread(() =>
+            {
+                bool ok = Lib.TrFetch(ch); Host.Log("libtr fetch " + lang + "/" + ch + " ok=" + ok + (ok ? "" : " err=" + LibTr.LastError));
+                try { BeginInvoke((Action)(() => { trBusy = null; if (ok && Current == "library" && (LibMode == "chapter:" + ch || LibMode.StartsWith("read:" + ch + ":"))) Show("library"); else if (!ok) { var s = FindTag(this, "rTrState") as TextBlock; if (s != null) s.Text = T("lib_tr_none"); } })); } catch { }
+            }) { IsBackground = true, Name = "aa-libtr-fetch" };
+            th.Start(); return true;
         }
         internal void OpenArticle(string ch, int i) { PrevMode = LibMode.StartsWith("search:") ? "search" : "chapter"; LibMode = "read:" + ch + ":" + i; Show("library"); }
         internal TextBlock ReaderBody;
         internal Article Reader(Box p, string ch, int i)
         {
-            var art = Lib.Art(ch, i); var c = Lib.Get(ch); var f = Card(p, "reader");
+            var orig = Lib.Art(ch, i); var tra = Lib.TrArt(ch, i); var art = tra != null && !TrShowOrig ? tra : orig; var c = Lib.Get(ch); var f = Card(p, "reader");
             if (art == null) { f.Add(Body(T("no_related"))); return null; }
             var tools = Flow(Btn("← " + I18n.ChapterName(Lib, ch), false, () => { LibMode = "chapter:" + ch; Show("library"); }, null, true));
             if (i > 0) tools.Add(Btn(T("btn_prev"), false, () => OpenArticle(ch, i - 1), "rPrev", true));
             if (i < c.Count - 1) tools.Add(Btn(T("btn_next"), false, () => OpenArticle(ch, i + 1), "rNext", true));
             GButton bm = null; bm = Btn((IsBookmarked(ch, i) ? "★ " : "☆ ") + T("btn_bookmark"), false, () => { bool on = ToggleBookmark(ch, i); bm.Text = (on ? "★ " : "☆ ") + T("btn_bookmark"); bm.Invalidate(); }, "rBm", true); tools.Add(bm);
             tools.Add(Btn("A−", false, () => FontStep(-0.08), "rFontM", true)); tools.Add(Btn("A+", false, () => FontStep(0.08), "rFontP", true));
-            if (I18n.Current != "vi") tools.Add(Btn(T("btn_translate"), false, () => Host.OpenUrl("https://translate.google.com/?sl=vi&tl=" + Uri.EscapeDataString(I18n.Current.Replace("-BR", "").Replace("-419", "")) + "&op=translate&text=" + Uri.EscapeDataString(art.Body.Substring(0, Math.Min(4500, art.Body.Length)))), "rTr", true));
-            f.Add(tools); f.Add(Txt(art.Title, 15, G.Th.Gold2, true)); f.Add(Hint(I18n.ChapterName(Lib, ch) + " · " + (i + 1) + "/" + c.Count + " · " + T("reader_original_note")));
+            if (I18n.Current != "vi") tools.Add(Btn(T("btn_translate"), false, () => Host.OpenUrl("https://translate.google.com/?sl=vi&tl=" + Uri.EscapeDataString(I18n.Current.Replace("-BR", "").Replace("-419", "")) + "&op=translate&text=" + Uri.EscapeDataString(orig.Body.Substring(0, Math.Min(4500, orig.Body.Length)))), "rTr", true));
+            if (tra != null) tools.Add(Btn(T(TrShowOrig ? "lib_tr_show_tr" : "lib_tr_show_orig"), false, () => { TrShowOrig = !TrShowOrig; Show("library"); }, "rTrToggle", true));
+            f.Add(tools); f.Add(Txt(art.Title, 15, G.Th.Gold2, true)); f.Add(Hint(I18n.ChapterName(Lib, ch) + " · " + (i + 1) + "/" + c.Count + " · " + T(art == tra ? "lib_tr_note" : "reader_original_note")));
+            if (Lib.TrLang != null && tra == null) { var st = Hint(T(TrPrefetch(ch) ? "lib_tr_loading" : "lib_tr_none")); st.Tag = "rTrState"; f.Add(st); }
             double fsz = Json.Dbl(Host.Get("aa.readerFont"), 1.02);
             ReaderBody = Txt(art.Body, (float)(11.5 * fsz), G.Th.Text, false); ReaderBody.Tag = "rBody"; ReaderBody.Margin = new Padding(0, D(8), 0, D(6)); f.Add(ReaderBody);
             if (i < c.Count - 1) f.Add(Flow(Btn(T("btn_next") + " →", true, () => OpenArticle(ch, i + 1))));
@@ -380,6 +398,8 @@ namespace AppliedAstrology
             var f = Setting(p, T("s_language"), null);
             var codes = I18n.Langs.Select(l => l.Code).ToArray();
             f.Add(Combo(I18n.Langs.Select(l => l.Name + " (" + l.Code + ")"), IdxOf(codes, S("lang")), i => SetLang(codes[i]), "sLang"));
+            f.Add(Check(T("lib_tr_setting"), B("libTr"), v => { SetS("libTr", v); ApplyLibTr(); }, "sLibTr")); f.Add(Hint(T("lib_tr_setting_d")));
+            f.Add(Flow(Btn(T("lib_tr_clear") + " (" + (LibTr.CacheBytes() / 1048576.0).ToString("0.0", System.Globalization.CultureInfo.InvariantCulture) + " MB)", false, () => { LibTr.Clear(); Toast(T("deleted")); Show("settings"); }, "sLibTrClear", true)));
             var themes = new[] { "celestial-dark", "royal-gold", "ivory-light", "imperial-red" };
             f = Setting(p, T("s_theme"), null); f.Add(Combo(new[] { T("th_celestial"), T("th_gold"), T("th_ivory"), T("th_red") }, IdxOf(themes, S("theme")), i => { SetS("theme", themes[i]); ApplySettings(); }, "sTheme"));
             GlassSettings(p);
@@ -496,7 +516,7 @@ namespace AppliedAstrology
                 else outB.Add(Hint(T("ab_no_asset")));
             }
             up.Add(outB);
-            var wn = Setting(p, T("ab_whats_new"), null); var cl = Json.Arr(Json.Parse(new Host.Src().Read("data/changelog.json"))); string lang = I18n.Current == "vi" ? "vi" : "en";
+            var wn = Setting(p, T("ab_whats_new"), null); var cl = Json.Arr(Json.Parse(new Host.Src().Read("data/changelog.json"))); string lang = I18n.Current;   // v0.0.8: mục mới có đủ 68 ngôn ngữ; bản cũ không có thì dùng tiếng Anh
             if (cl != null) for (int k = 0; k < cl.Count; k++) { var e = Json.Obj(cl[k]); wn.Add(Txt(Json.Str(e["v"], "") + " · " + Json.Str(e["d"], ""), 10.5f, G.Th.Gold2, true)); var items = Json.Arr(e.ContainsKey(lang) ? e[lang] : e["en"]); if (items != null) foreach (var it in items.Take(k == 0 ? 99 : 3)) wn.Add(Body("• " + it)); }
             var dg = Setting(p, T("ab_diag"), null, "abDiag");
             dg.Add(Check(T("ab_logs_on"), B("logs"), v => SetS("logs", v), "abLogOn"));

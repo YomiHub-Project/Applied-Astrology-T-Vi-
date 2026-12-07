@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.0.8 – 07/12/2026 · Yomi-Applied Astrology
+### Bản dịch thư viện tải khi cần
+- **Gói dịch trên GitHub** (`translations/packs/`, nhánh `main`): `index.json` (số bài đã dịch, SHA-256, dung lượng từng chương) + `<mã>/NN.json` (mảng đúng số bài của chương, `null` = chưa dịch). Sinh bằng `tools/build_lib_packs.js` từ `translations/lib/` (hỗ trợ tệp cả chương, `part1/part2/part1a/part1b/part1b_k/subk` và mới `NN_rS` cho chương dịch dở).
+- **Android `core/LibTr.java`, Windows `Core2.cs › LibTr`** (cùng thuật toán): tải index (tối đa 1 lần/24 giờ, luồng nền), tải chương khi mở, kiểm SHA-256 (sai thì làm mới index 1 lần rồi kiểm lại), ghi tạm + đổi tên, cache trong bộ nhớ; `Library` có lớp phủ bản dịch (`trGet/TrArt`, `displayTitle`).
+- Màn đọc: hiện bản dịch, nút *Xem bản gốc/Xem bản dịch*, dòng ghi chú "Bản dịch – nguyên tác tiếng Việt của Bửu Đình"; bài chưa dịch hiện bản gốc kèm thông báo. Danh sách chương: tên bài dịch, tải trước chương khi mở.
+- Cài Đặt: công tắc *Bản dịch thư viện (tải khi cần)*, nút *Xóa bản dịch đã tải* (hiện dung lượng).
+- Dịch thêm (Antigravity + Claude): tiếng Anh 109 → **396/611 bài** (thêm đủ chương 02, 03, 04, 05, 06, 08; một phần 01, 10, 11). Tổng 67 ngôn ngữ, 1140 bài.
+### Cải thiện
+- **Windows cuộn mượt hơn**: từ bước thứ hai của một lần cuộn chỉ gọi `Scroll.Update()` vẽ dải mới lộ ra (WinForms đã chép khối bằng `ScrollWindowEx`), vẽ lại đầy đủ khi dừng (`WinMain.ScrollFast`). Selftest 46 ghi `fast=59` (59/60 khung).
+- **"Có gì mới" theo ngôn ngữ đang chọn** (`tools/changelog_v8.json` đủ 68 ngôn ngữ; thiếu thì dùng tiếng Anh).
+- 8 khóa giao diện mới × 68 ngôn ngữ (`tools/i18n_v8/`, sinh bằng `tools/make_i18n_v8.js`; build: `0 filled from en/vi`).
+### Kiểm thử
+- Tự kiểm thử **57 bước**: thêm `57_lib_translation` (máy chủ giả: tải/SHA/cache/từ chối gói sai/xóa; tải thật en/07 từ GitHub – kiểm TLS Android 6; màn đọc có nút chuyển; 8 chuỗi × 68 ngôn ngữ). Selftest trả lại ngôn ngữ ban đầu khi kết thúc.
+- 3 vòng trên Note 9, Android 17, Android 6.0, Windows portable/Win7/Setup.exe/MSI x64/appxbundle: tất cả 57/57.
+### Script
+- `build_release_0.0.8.ps1` + `BUILD/BUILD_ONLY/BUILD_TEST/PUBLISH_v0.0.8.bat`: versionCode 8001–8003, thư mục tạm `D:\yh\aa008`, bước 01 dựng lại gói dịch và cảnh báo nếu GitHub chưa có gói en/07.
+
 ## Website – 27/11/2026 (không đổi ứng dụng, vẫn v0.0.7)
 - **Website chuyển sang repo [YomiHub-Project/Yomi-Website](https://github.com/YomiHub-Project/Yomi-Website)**, thư mục `applied-astrology/`: https://yomihub-project.github.io/Yomi-Website/applied-astrology/
 - **Trang Tải Xuống mới** (`download.html`): toàn bộ 12 link tải v0.0.7 + bản cũ chuyển từ Trang Chủ sang; thêm bảng "Chọn bản nào?" và cách kiểm tra SHA-256.

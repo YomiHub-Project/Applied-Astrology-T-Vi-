@@ -76,3 +76,8 @@
 - `55_safe_area`: Android – thanh tiêu đề + thanh tab nằm trong `getWindowVisibleDisplayFrame` (không bị thanh trạng thái/điều hướng/tai thỏ che); Windows – thanh tiêu đề/thanh tab/vùng cuộn trong cửa sổ, không chồng nhau, ở cỡ thường **và** cửa sổ hẹp (`MinimumSize + 40`), hộp thoại vừa khung.
 - `56_branding`: `app_name` bắt đầu bằng `Yomi-` ở 68/68 ngôn ngữ, nhãn launcher / tiêu đề cửa sổ có `Yomi-`, `API_LATEST`/`REPO_URL` trỏ `YomiHub-Project`.
 - Kiểm thử Windows thêm `windows_setup_shortcuts`: sau khi cài đè 0.0.6 → bản mới phải có lối tắt "Yomi-Applied Astrology", lối tắt "Applied Astrology" cũ đã bị dọn, ARP `DisplayName` bắt đầu bằng `Yomi-`.
+## Bổ sung v0.0.8 – selftest 57 bước
+- `57_lib_translation`: máy chủ giả (index, xx/01, xx/02 sai SHA) kiểm idx/fetch/null→bản gốc/cache/từ chối SHA/không có gói/xóa; mạng thật `refreshIndex` + tải en/07 (445–816 ms, cả Android 6 qua TlsCompat); màn đọc có `rTrToggle`; 8 chuỗi mới ở 68 ngôn ngữ.
+- **gfxinfo emulator Android 6 dao động hai mức** (~0% hoặc ~7,7%, 49/~630 khung) ở **mọi** phiên bản (0.0.7 cũng 0,16%↔7,72%). Đừng kết luận hồi quy từ một lần đo; so nhiều vòng và so cả bản trước.
+- **MSI x64 55/57** (bước 30/31 kiểm tra cập nhật quá 12 s) = mạng tạm thời; chạy lại `-Phase test -WindowsOnly -NoPublish -ReportTag _windows_retest` trên đúng tệp phát hành → 57/57.
+- Từ 0.0.8 kết quả kiểm thử (ảnh, video, log, mọi vòng) đưa lên `tests/test app/<ver>/` (round1, round2, round3_release, round3_windows_retest, build_logs), lọc bằng `scrub_008.js <serial> <pcname> <dir>` (serial lấy từ `adb devices`, tên máy từ `$env:COMPUTERNAME`, không ghi cứng).

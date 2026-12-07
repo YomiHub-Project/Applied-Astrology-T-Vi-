@@ -1,0 +1,88 @@
+﻿12:20:33 start v0.0.8 native os=Microsoft Windows NT 10.0.26300.0 arch=x64 install=portable compat=win7 selftest=True
+12:20:34 SELFTEST start 57 steps
+12:20:34 library warm 213ms
+12:20:35 build solar,15,8,1995,6
+12:20:35 SELFTEST PASS 01_chart_build lunar=20/7/1995 cuc=Thổ Ngũ Cục menh=Dần
+12:20:37 SELFTEST PASS 02_palace_detail related=4
+12:20:38 build lunar,1,2,2023,3
+12:20:39 SELFTEST PASS 03_lunar_input solar=22/3/2023
+12:20:40 SELFTEST PASS 04_qr size=29
+12:20:43 saved D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\test_reports\0.0.8_windows_retest\windows\portable_compat_win7\exports\LaSo-Nguyễn_Văn_An-2023.png
+12:20:43 SELFTEST PASS 05_png bytes=203715
+12:20:46 toast Đã lưu lá số.
+12:20:46 SELFTEST PASS 06_save_profile saved=2
+12:20:48 SELFTEST PASS 07_library_home chapters=13 articles=611
+12:20:49 SELFTEST PASS 08_library_chapter items=10
+12:20:51 SELFTEST PASS 09_reader chars=21432
+12:20:53 search Hóa Kỵ
+12:20:53 SELFTEST PASS 10_search results=599 439ms
+12:20:54 search thien phu
+12:20:55 SELFTEST PASS 11_search_noaccent results=604
+12:20:56 SELFTEST PASS 12_assistant_overview chars=1379
+12:20:58 SELFTEST PASS 13_assistant_question chars=1322
+12:21:00 SELFTEST PASS 14_assistant_year chars=2330
+12:21:02 SELFTEST PASS 15_settings_theme ivory-light
+12:21:03 setting lang=en
+12:21:03 SELFTEST PASS 16_settings_language_en Settings
+12:21:05 setting lang=ja
+12:21:05 SELFTEST PASS 17_settings_language_ja ライブラリ
+12:21:07 SELFTEST PASS 18_settings_font_layout 
+12:21:09 SELFTEST PASS 19_chart_list_layout 
+12:21:11 SELFTEST PASS 20_desktop_dex desktop=True
+12:21:13 saved D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\test_reports\0.0.8_windows_retest\windows\portable_compat_win7\exports\AppliedAstrology-backup-2026-12-07.json
+12:21:13 toast バックアップを書き出し: D:\A.I Project\A.I Project - Applied Astrology (Tử Vi Ứng Dụng)\Applied Astrology (Tử Vi)\Applied Astrology (Tử Vi)\test_reports\0.0.8_windows_retest\windows\portable_compat_win7\exports\AppliedAstrology-backup-2026-12-07.json
+12:21:13 SELFTEST PASS 21_backup_export 
+12:21:15 toast データを復元しました
+12:21:15 SELFTEST PASS 22_backup_import royal-gold
+12:21:16 SELFTEST PASS 23_no_network_tools networkCard=removed
+12:21:19 SELFTEST PASS 24_calendar_view days=31 today=7/12 detail=439 groups=0-156@0,174-353@0
+12:21:21 SELFTEST PASS 25_calendar_tet_2026 1/1/2026 Nhâm Tuất | Canh Dần | Bính Ngọ tiet=Lập Xuân Tư Mệnh truc=Thành ev=Tết Nguyên Đán
+12:21:22 SELFTEST PASS 26_calendar_convert Tet2027=6/2/2027 3/11/2026->25/9/2026
+12:21:24 SELFTEST PASS 27_calendar_sixty rows=60 1995=Ất Hợi Sơn Đầu Hỏa
+12:21:25 SELFTEST PASS 28_paper_background paper=vangchanh
+12:21:28 SELFTEST PASS 29_about_view current=about
+12:21:29 update check https://api.github.com/repos/YomiHub-Project/Applied-Astrology-T-Vi-/releases/latest
+12:21:30 update latest=0.0.7 current=0.0.8 newer=False asset=Yomi-AppliedAstrology-0.0.7-windows-portable.zip
+12:21:30 SELFTEST PASS 30_update_check latest=0.0.7 current=0.0.8 newer=False assets=17 asset=Yomi-AppliedAstrology-0.0.7-windows-portable.zip
+12:21:35 update downloaded C:\Users\<user>\AppData\Local\Temp\AppliedAstrology-update\Yomi-AppliedAstrology-0.0.7-windows-portable.zip 2740965
+12:21:35 SELFTEST PASS 31_update_download Yomi-AppliedAstrology-0.0.7-windows-portable.zip done 2740965/2740965 2808ms 
+12:21:36 SELFTEST-LOG-639322428968317024
+12:21:36 SELFTEST PASS 32_app_logs native=12065 chars
+12:21:38 CRASH SELFTEST SELFTEST synthetic error
+12:21:38 SELFTEST PASS 33_error_report crash files=1 url=1221 chars
+12:21:40 SELFTEST PASS 34_safe_area client={Width=1264, Height=821} header={X=8,Y=6,Width=1248,Height=87} nav={X=8,Y=97,Width=1248,Height=52} content={X=0,Y=153,Width=1264,Height=668}
+12:21:42 setting lang=fr
+12:21:42 SELFTEST PASS 35_language_fr_new Calendrier
+12:21:44 build solar,15,8,1995,6
+12:21:44 SELFTEST PASS 36_restore_defaults 
+12:21:46 SELFTEST PASS 37_glass_liquid blur=480x272 header={Width=1248, Height=78}
+12:21:48 SELFTEST PASS 38_glass_frost frost
+12:21:50 SELFTEST PASS 39_glass_off off
+12:21:52 SELFTEST PASS 40_glass_sliders blur=30 refr=0,9 spec=0,8
+12:21:54 SELFTEST PASS 41_glass_bg_aurora aurora
+12:21:56 toast Khôi phục Liquid Glass mặc định
+12:21:56 SELFTEST PASS 42_glass_reset bg=nebula blur=18
+12:21:58 SELFTEST PASS 43_native_no_webview webview assemblies=0 WebBrowser=0 msedgewebview2 children=0 engine=Native WinForms + GDI+ (no WebView2/IE) [compat win7] process=AppliedAstrology
+12:21:59 SELFTEST PASS 44_lang_all_68 68/68 
+12:22:01 setting lgOn=False
+12:22:01 setting lgOn=True
+12:22:02 SELFTEST PASS 45_glass_toggle off=True saved=True on=True i18n68=True mode=liquid
+12:22:04 search Hóa Kỵ
+12:22:07 SELFTEST PASS 46_perf_scroll frames=60 avg=36.8ms p90=49.0ms max=52.3ms settle=74.5ms bgBuilds=194 held=1044 range=11740px cards=120 fast=59
+12:22:09 SELFTEST PASS 47_perf_modal open+paint=118ms size=620x712 liquid=True
+12:22:13 SELFTEST PASS 48_perf_tabs max=470ms chart=219ms calendar=470ms library=268ms assistant=138ms saved=71ms settings=220ms about=241ms 
+12:22:16 SELFTEST PASS 49_perf_settings applySettings=234ms/246ms resize=358ms nebula=24ms builds=10
+12:22:20 toast Khôi phục Liquid Glass mặc định
+12:22:21 SELFTEST PASS 50_glass_stability errors=0 mode=liquid crashes=0 liquidBuilds=51
+12:22:22 SELFTEST PASS 51_perf_memory managed=36MB workingSet=135MB private=111MB bgBuilds=558
+12:22:24 SELFTEST PASS 52_lunar_full_range days=73018 invalid=0 roundtripFail=0 7/5/2054=30/3/2054 589ms
+12:22:26 search Hóa Kỵ
+12:22:27 SELFTEST PASS 53_results_paging results=599 firstPage=40 showMore=True afterMore=80
+12:22:28 SELFTEST PASS 54_library_warm warm=True search=16ms results=382
+12:22:30 SELFTEST PASS 55_safe_area normal: OK 1264x821 header=6..84/1256 nav=88..140/1256 scroll=144..821 wide | narrow: OK 444x821 header=6..84/436 nav=755..813/436 scroll=88..751 narrow | modalFits=True
+12:22:32 SELFTEST PASS 56_branding app_name Yomi-=68/68 repo=True title=Yomi-Applied Astrology 0.0.8 – Yomi-Tử Vi Ứng Dụng
+12:22:34 http 200 https://raw.githubusercontent.com/YomiHub-Project/Applied-Astrology-T-Vi-/main/translations/packs/index.json 9826B 571ms
+12:22:34 setting lang=en
+12:22:34 SELFTEST PASS 57_lib_translation offline=True (idx=True fetch=True null=orig:True cache=True shaReject=True noPack=True clear=True) | net=True index=True en/07=8 fetch=True 583ms title="Characteristics of the 12 Palaces (Five " | reader toggle=True | lib_tr strings=68/68
+12:22:36 setting lang=vi
+12:22:36 SELFTEST_DONE 57/57

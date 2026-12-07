@@ -14,3 +14,6 @@ AG_DRAFT_*.md
 # 02/12/2026: video kiểm thử được đưa vào test_reports/<ver>/videos/
 !test_reports/**/*.mp4
 !test_reports/build_logs/
+
+# v0.0.8: kết quả kiểm thử (ảnh, video, log) nằm trong tests/test app/<ver>/
+!tests/**/*.mp4

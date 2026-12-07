@@ -48,7 +48,8 @@ for (const f of fs.readdirSync(path.join(WEB, 'data', 'lang'))) vm.runInContext(
 const extra = {};
 // v0.0.6: thêm tools/i18n_v6/<mã>.json (nút "Xem thêm" của kết quả phân trang)
 // v0.0.7: thêm tools/i18n_v7/<mã>.json (tên "Yomi-" + các câu nhắc tên ứng dụng)
-for (const dirName of ['i18n_v4', 'i18n_v5', 'i18n_v6', 'i18n_v7']) {
+// v0.0.8: tools/i18n_v8 (bản dịch thư viện tải khi cần)
+for (const dirName of ['i18n_v4', 'i18n_v5', 'i18n_v6', 'i18n_v7', 'i18n_v8']) {
   const extraDir = path.join(ROOT, 'tools', dirName);
   if (fs.existsSync(extraDir)) for (const f of fs.readdirSync(extraDir)) if (f.endsWith('.json')) { const c = f.replace(/\.json$/, ''); extra[c] = Object.assign(extra[c] || {}, JSON.parse(fs.readFileSync(path.join(extraDir, f), 'utf8'))); }
 }
@@ -67,12 +68,13 @@ fs.writeFileSync(path.join(OUT, 'langs.json'), JSON.stringify(langs));
 // ---- Có gì mới ----
 const cctx = sandbox();
 vm.runInContext(fs.readFileSync(path.join(WEB, 'data', 'changelog.js'), 'utf8') + '\nwindow.__cl = AA_CHANGELOG;', cctx);
-const v4 = path.join(ROOT, 'tools', 'changelog_v4.json'), v5 = path.join(ROOT, 'tools', 'changelog_v5.json'), v6 = path.join(ROOT, 'tools', 'changelog_v6.json'), v7 = path.join(ROOT, 'tools', 'changelog_v7.json');
+const v4 = path.join(ROOT, 'tools', 'changelog_v4.json'), v5 = path.join(ROOT, 'tools', 'changelog_v5.json'), v6 = path.join(ROOT, 'tools', 'changelog_v6.json'), v7 = path.join(ROOT, 'tools', 'changelog_v7.json'), v8 = path.join(ROOT, 'tools', 'changelog_v8.json');
 let cl = cctx.__cl;
 if (fs.existsSync(v4)) cl = JSON.parse(fs.readFileSync(v4, 'utf8')).concat(cl.filter(x => x.v !== '0.0.4'));
 if (fs.existsSync(v5)) cl = JSON.parse(fs.readFileSync(v5, 'utf8')).concat(cl.filter(x => x.v !== '0.0.5'));
 if (fs.existsSync(v6)) cl = JSON.parse(fs.readFileSync(v6, 'utf8')).concat(cl.filter(x => x.v !== '0.0.6'));
 if (fs.existsSync(v7)) cl = JSON.parse(fs.readFileSync(v7, 'utf8')).concat(cl.filter(x => x.v !== '0.0.7'));
+if (fs.existsSync(v8)) cl = JSON.parse(fs.readFileSync(v8, 'utf8')).concat(cl.filter(x => x.v !== '0.0.8'));
 fs.writeFileSync(path.join(OUT, 'changelog.json'), JSON.stringify(cl));
 
 console.log('library: ' + idx.chapters.length + ' chapters, ' + total + ' articles; langs: ' + langs.length + ' (' + keysVi.length + ' keys, ' + missing + ' filled from en/vi); changelog: ' + cl.length);
